@@ -1,0 +1,13 @@
+design,group,weight_format,weight_bits,cells,transistors,depth,seconds,equivalence_proved
+prod_int8,product,INT8,8,392,2790,29,0.4,
+prod_int4,product,INT4,4,154,1120,21,0.3,
+prod_tern_sm,product,ternary sign-magnitude,2,44,244,10,0.2,True
+prod_tern_tc,product,ternary two's complement,2,57,318,10,0.3,True
+prod_mul24,product,FP32 mantissa multiplier only (lower bound),32,3422,24160,90,0.9,
+mac_int8,mac,INT8,8,736,5438,49,0.4,
+mac_int4,mac,INT4,4,443,3272,46,0.3,
+mac_tern_sm,mac,ternary sign-magnitude,2,153,1156,38,0.3,True
+mac_tern_tc,mac,ternary two's complement,2,157,1194,37,0.3,True
+dot16_int8,dot,INT8,8,9084,65106,65,1.9,
+dot16_int4,dot,INT4,4,4543,32604,66,1.2,
+dot16_tern_sm,dot,ternary sign-magnitude,2,1497,11304,62,0.7,True

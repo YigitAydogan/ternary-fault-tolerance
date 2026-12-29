@@ -1,0 +1,131 @@
+{
+ "dataset": "radioml",
+ "tag": "FP32_DC_p0.05",
+ "arm": "FP32_DC",
+ "seed": 4,
+ "lr": 0.016,
+ "wd": 0.001,
+ "init": "scratch",
+ "p_max": 0.05,
+ "layer_overrides": {},
+ "epochs": 15,
+ "diverged": false,
+ "curve": [
+  {
+   "epoch": 1,
+   "p": 0.0,
+   "train_loss": 1.76487,
+   "val_acc": 0.44992
+  },
+  {
+   "epoch": 2,
+   "p": 0.0,
+   "train_loss": 1.38359,
+   "val_acc": 0.53179
+  },
+  {
+   "epoch": 3,
+   "p": 0.0056,
+   "train_loss": 1.30705,
+   "val_acc": 0.52636
+  },
+  {
+   "epoch": 4,
+   "p": 0.0111,
+   "train_loss": 1.27425,
+   "val_acc": 0.55196
+  },
+  {
+   "epoch": 5,
+   "p": 0.0167,
+   "train_loss": 1.25401,
+   "val_acc": 0.56163
+  },
+  {
+   "epoch": 6,
+   "p": 0.0222,
+   "train_loss": 1.24144,
+   "val_acc": 0.57851
+  },
+  {
+   "epoch": 7,
+   "p": 0.0278,
+   "train_loss": 1.22852,
+   "val_acc": 0.57766
+  },
+  {
+   "epoch": 8,
+   "p": 0.0333,
+   "train_loss": 1.21556,
+   "val_acc": 0.58262
+  },
+  {
+   "epoch": 9,
+   "p": 0.0389,
+   "train_loss": 1.20534,
+   "val_acc": 0.58702
+  },
+  {
+   "epoch": 10,
+   "p": 0.0444,
+   "train_loss": 1.1949,
+   "val_acc": 0.58612
+  },
+  {
+   "epoch": 11,
+   "p": 0.05,
+   "train_loss": 1.18459,
+   "val_acc": 0.5897
+  },
+  {
+   "epoch": 12,
+   "p": 0.05,
+   "train_loss": 1.17226,
+   "val_acc": 0.59204
+  },
+  {
+   "epoch": 13,
+   "p": 0.05,
+   "train_loss": 1.16139,
+   "val_acc": 0.5967
+  },
+  {
+   "epoch": 14,
+   "p": 0.05,
+   "train_loss": 1.15407,
+   "val_acc": 0.59707
+  },
+  {
+   "epoch": 15,
+   "p": 0.05,
+   "train_loss": 1.14986,
+   "val_acc": 0.59858
+  }
+ ],
+ "all_zero_layers_any_epoch": [],
+ "val_acc_raw": 0.5985785080855504,
+ "test_acc_raw": 0.5993500464252554,
+ "val_acc": 0.6006651017214397,
+ "test_acc": 0.6025476510907327,
+ "sparsity": {
+  "blocks.0.c1": 0.0,
+  "blocks.0.c2": 0.0,
+  "blocks.0.short.0": 0.0,
+  "blocks.1.c1": 0.0,
+  "blocks.1.c2": 0.0,
+  "blocks.1.short.0": 0.0,
+  "blocks.2.c1": 0.0,
+  "blocks.2.c2": 0.0,
+  "blocks.2.short.0": 0.0,
+  "blocks.3.c1": 0.0,
+  "blocks.3.c2": 0.0,
+  "blocks.3.short.0": 0.0,
+  "blocks.4.c1": 0.0,
+  "blocks.4.c2": 0.0,
+  "blocks.4.short.0": 0.0,
+  "fc1": 0.0
+ },
+ "mean_sparsity": 0.0,
+ "all_zero_layers_final": [],
+ "seconds": 148.4
+}

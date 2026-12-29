@@ -1,0 +1,49 @@
+dataset,fault_rate,contrast,diff,p,p_holm
+Fashion-MNIST,5%,"STL, p = 0.2 minus TWN",0.0033 +/- 0.0011,<0.001,0.004
+Fashion-MNIST,5%,"TWN with Gaussian noise, p = 0.2 minus TWN",0.0037 +/- 0.0023,0.009,0.129
+Fashion-MNIST,5%,"FP32 DropConnect, p = 0.2 minus FP32",0.0021 +/- 0.0020,0.045,0.492
+Fashion-MNIST,5%,"STL, p = 0.2 minus TWN with Gaussian noise, p = 0.2",-0.0003 +/- 0.0023,0.735,1.000
+Fashion-MNIST,5%,"STL, p = 0.2 minus FP32 DropConnect, p = 0.2",-0.0009 +/- 0.0018,0.268,1.000
+Fashion-MNIST,5%,TWN minus FP32,-0.0022 +/- 0.0017,0.020,0.259
+Fashion-MNIST,5%,"STL, p = 0.05 minus TWN",0.0008 +/- 0.0016,0.288,1.000
+Fashion-MNIST,5%,"FP32 DropConnect, p = 0.05 minus FP32",0.0003 +/- 0.0024,0.763,1.000
+Fashion-MNIST,10%,"STL, p = 0.2 minus TWN",0.0051 +/- 0.0025,0.002,0.025
+Fashion-MNIST,10%,"TWN with Gaussian noise, p = 0.2 minus TWN",0.0045 +/- 0.0037,0.024,0.284
+Fashion-MNIST,10%,"FP32 DropConnect, p = 0.2 minus FP32",0.0033 +/- 0.0036,0.065,0.646
+Fashion-MNIST,10%,"STL, p = 0.2 minus TWN with Gaussian noise, p = 0.2",0.0006 +/- 0.0038,0.727,1.000
+Fashion-MNIST,10%,"STL, p = 0.2 minus FP32 DropConnect, p = 0.2",0.0014 +/- 0.0031,0.322,1.000
+Fashion-MNIST,10%,TWN minus FP32,-0.0004 +/- 0.0032,0.797,1.000
+Fashion-MNIST,10%,"STL, p = 0.05 minus TWN",0.0009 +/- 0.0027,0.469,1.000
+Fashion-MNIST,10%,"FP32 DropConnect, p = 0.05 minus FP32",0.0014 +/- 0.0033,0.335,1.000
+CIFAR-10,5%,"STL, p = 0.2 minus TWN",0.0056 +/- 0.0017,<0.001,0.001
+CIFAR-10,5%,"TWN with Gaussian noise, p = 0.2 minus TWN",0.0009 +/- 0.0018,0.284,1.000
+CIFAR-10,5%,"FP32 DropConnect, p = 0.2 minus FP32",0.0025 +/- 0.0014,0.005,0.066
+CIFAR-10,5%,"STL, p = 0.2 minus TWN with Gaussian noise, p = 0.2",0.0048 +/- 0.0019,<0.001,0.007
+CIFAR-10,5%,"STL, p = 0.2 minus FP32 DropConnect, p = 0.2",0.0014 +/- 0.0016,0.071,0.785
+CIFAR-10,5%,TWN minus FP32,-0.0017 +/- 0.0016,0.037,0.438
+CIFAR-10,5%,"STL, p = 0.05 minus TWN",0.0027 +/- 0.0016,0.005,0.066
+CIFAR-10,5%,"FP32 DropConnect, p = 0.05 minus FP32",0.0004 +/- 0.0016,0.630,1.000
+CIFAR-10,10%,"STL, p = 0.2 minus TWN",0.0074 +/- 0.0086,0.083,0.818
+CIFAR-10,10%,"TWN with Gaussian noise, p = 0.2 minus TWN",0.0055 +/- 0.0075,0.124,0.989
+CIFAR-10,10%,"FP32 DropConnect, p = 0.2 minus FP32",0.0026 +/- 0.0037,0.136,0.989
+CIFAR-10,10%,"STL, p = 0.2 minus TWN with Gaussian noise, p = 0.2",0.0019 +/- 0.0074,0.563,1.000
+CIFAR-10,10%,"STL, p = 0.2 minus FP32 DropConnect, p = 0.2",-0.0015 +/- 0.0071,0.615,1.000
+CIFAR-10,10%,TWN minus FP32,-0.0062 +/- 0.0073,0.082,0.818
+CIFAR-10,10%,"STL, p = 0.05 minus TWN",0.0047 +/- 0.0077,0.193,1.000
+CIFAR-10,10%,"FP32 DropConnect, p = 0.05 minus FP32",0.0008 +/- 0.0036,0.613,1.000
+RadioML 2018.01A,5%,"STL, p = 0.2 minus TWN",0.0850 +/- 0.0404,0.001,0.022
+RadioML 2018.01A,5%,"TWN with Gaussian noise, p = 0.2 minus TWN",0.0771 +/- 0.0387,0.003,0.035
+RadioML 2018.01A,5%,"FP32 DropConnect, p = 0.2 minus FP32",0.1035 +/- 0.0592,0.007,0.092
+RadioML 2018.01A,5%,"STL, p = 0.2 minus TWN with Gaussian noise, p = 0.2",0.0079 +/- 0.0301,0.558,1.000
+RadioML 2018.01A,5%,"STL, p = 0.2 minus FP32 DropConnect, p = 0.2",-0.0032 +/- 0.0282,0.792,1.000
+RadioML 2018.01A,5%,TWN minus FP32,0.0153 +/- 0.0611,0.572,1.000
+RadioML 2018.01A,5%,"STL, p = 0.05 minus TWN",0.0309 +/- 0.0518,0.205,1.000
+RadioML 2018.01A,5%,"FP32 DropConnect, p = 0.05 minus FP32",0.0488 +/- 0.0590,0.087,0.784
+RadioML 2018.01A,10%,"STL, p = 0.2 minus TWN",0.0496 +/- 0.0367,0.014,0.172
+RadioML 2018.01A,10%,"TWN with Gaussian noise, p = 0.2 minus TWN",0.0584 +/- 0.0471,0.022,0.224
+RadioML 2018.01A,10%,"FP32 DropConnect, p = 0.2 minus FP32",0.0887 +/- 0.0345,<0.001,0.006
+RadioML 2018.01A,10%,"STL, p = 0.2 minus TWN with Gaussian noise, p = 0.2",-0.0087 +/- 0.0474,0.676,1.000
+RadioML 2018.01A,10%,"STL, p = 0.2 minus FP32 DropConnect, p = 0.2",-0.0149 +/- 0.0344,0.344,1.000
+RadioML 2018.01A,10%,TWN minus FP32,0.0242 +/- 0.0369,0.169,1.000
+RadioML 2018.01A,10%,"STL, p = 0.05 minus TWN",0.0090 +/- 0.0326,0.539,1.000
+RadioML 2018.01A,10%,"FP32 DropConnect, p = 0.05 minus FP32",0.0429 +/- 0.0341,0.020,0.224

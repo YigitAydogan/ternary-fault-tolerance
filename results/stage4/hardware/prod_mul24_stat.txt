@@ -1,0 +1,141 @@
+
+5. Printing statistics.
+
+=== prod_mul24 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     3377 wires
+     3470 wire bits
+        3 public wires
+       96 public wire bits
+        3 ports
+       96 port bits
+     3422 cells
+        3   $_ANDNOT_
+      670   $_AND_
+     1592   $_NAND_
+        2   $_NOR_
+       10   $_ORNOT_
+        9   $_OR_
+       46   $_XNOR_
+     1090   $_XOR_
+
+6. Printing statistics.
+
+=== prod_mul24 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     3377 wires
+     3470 wire bits
+        3 public wires
+       96 public wire bits
+        3 ports
+       96 port bits
+     3422 cells
+        3   $_ANDNOT_
+      670   $_AND_
+     1592   $_NAND_
+        2   $_NOR_
+       10   $_ORNOT_
+        9   $_OR_
+       46   $_XNOR_
+     1090   $_XOR_
+
+   Estimated number of transistors:      24160
+
+7. Executing LTP pass (find longest path).
+
+Longest topological path in prod_mul24 (length=90):
+    0: \x [4]
+    1: $abc$7433$new_n127 (via $abc$7433$blif$7433$30)
+    2: $abc$7433$new_n130 (via $abc$7433$blif$7433$33)
+    3: $abc$7433$new_n131 (via $abc$7433$blif$7433$34)
+    4: $abc$7433$new_n155 (via $abc$7433$blif$7433$58)
+    5: $abc$7433$new_n164 (via $abc$7433$blif$7433$67)
+    6: $abc$7433$new_n165 (via $abc$7433$blif$7433$68)
+    7: $abc$7433$new_n180 (via $abc$7433$blif$7433$83)
+    8: $abc$7433$new_n201 (via $abc$7433$blif$7433$104)
+    9: $abc$7433$new_n202 (via $abc$7433$blif$7433$105)
+   10: $abc$7433$new_n210 (via $abc$7433$blif$7433$113)
+   11: $abc$7433$new_n244 (via $abc$7433$blif$7433$147)
+   12: $abc$7433$new_n245 (via $abc$7433$blif$7433$148)
+   13: $abc$7433$new_n248 (via $abc$7433$blif$7433$151)
+   14: $abc$7433$new_n291 (via $abc$7433$blif$7433$194)
+   15: $abc$7433$new_n405 (via $abc$7433$blif$7433$308)
+   16: $abc$7433$new_n408 (via $abc$7433$blif$7433$311)
+   17: $abc$7433$new_n409 (via $abc$7433$blif$7433$312)
+   18: $abc$7433$new_n410 (via $abc$7433$blif$7433$313)
+   19: $abc$7433$new_n412 (via $abc$7433$blif$7433$315)
+   20: $abc$7433$new_n415 (via $abc$7433$blif$7433$318)
+   21: $abc$7433$new_n416 (via $abc$7433$blif$7433$319)
+   22: $abc$7433$new_n484 (via $abc$7433$blif$7433$387)
+   23: $abc$7433$new_n634 (via $abc$7433$blif$7433$537)
+   24: $abc$7433$new_n636 (via $abc$7433$blif$7433$539)
+   25: $abc$7433$new_n637 (via $abc$7433$blif$7433$540)
+   26: $abc$7433$new_n639 (via $abc$7433$blif$7433$542)
+   27: $abc$7433$new_n640 (via $abc$7433$blif$7433$543)
+   28: $abc$7433$new_n723 (via $abc$7433$blif$7433$626)
+   29: $abc$7433$new_n1227 (via $abc$7433$blif$7433$1130)
+   30: $abc$7433$new_n1229 (via $abc$7433$blif$7433$1132)
+   31: $abc$7433$new_n1230 (via $abc$7433$blif$7433$1133)
+   32: $abc$7433$new_n1232 (via $abc$7433$blif$7433$1135)
+   33: $abc$7433$new_n1233 (via $abc$7433$blif$7433$1136)
+   34: $abc$7433$new_n1234 (via $abc$7433$blif$7433$1137)
+   35: $abc$7433$new_n1235 (via $abc$7433$blif$7433$1138)
+   36: $abc$7433$new_n1236 (via $abc$7433$blif$7433$1139)
+   37: $abc$7433$new_n1237 (via $abc$7433$blif$7433$1140)
+   38: $abc$7433$new_n1239 (via $abc$7433$blif$7433$1142)
+   39: $abc$7433$new_n1240 (via $abc$7433$blif$7433$1143)
+   40: $abc$7433$new_n1357 (via $abc$7433$blif$7433$1260)
+   41: $abc$7433$new_n1492 (via $abc$7433$blif$7433$1395)
+   42: $abc$7433$new_n1494 (via $abc$7433$blif$7433$1397)
+   43: $abc$7433$new_n1495 (via $abc$7433$blif$7433$1398)
+   44: $abc$7433$new_n1625 (via $abc$7433$blif$7433$1528)
+   45: $abc$7433$new_n1764 (via $abc$7433$blif$7433$1667)
+   46: $abc$7433$new_n1767 (via $abc$7433$blif$7433$1670)
+   47: $abc$7433$new_n1901 (via $abc$7433$blif$7433$1804)
+   48: $abc$7433$new_n1903 (via $abc$7433$blif$7433$1806)
+   49: $abc$7433$new_n2031 (via $abc$7433$blif$7433$1934)
+   50: $abc$7433$new_n2033 (via $abc$7433$blif$7433$1936)
+   51: $abc$7433$new_n2158 (via $abc$7433$blif$7433$2061)
+   52: $abc$7433$new_n2281 (via $abc$7433$blif$7433$2184)
+   53: $abc$7433$new_n2284 (via $abc$7433$blif$7433$2187)
+   54: $abc$7433$new_n2397 (via $abc$7433$blif$7433$2300)
+   55: $abc$7433$new_n2399 (via $abc$7433$blif$7433$2302)
+   56: $abc$7433$new_n2612 (via $abc$7433$blif$7433$2515)
+   57: $abc$7433$new_n2613 (via $abc$7433$blif$7433$2516)
+   58: $abc$7433$new_n2614 (via $abc$7433$blif$7433$2517)
+   59: $abc$7433$new_n2712 (via $abc$7433$blif$7433$2615)
+   60: $abc$7433$new_n2806 (via $abc$7433$blif$7433$2709)
+   61: $abc$7433$new_n2807 (via $abc$7433$blif$7433$2710)
+   62: $abc$7433$new_n2808 (via $abc$7433$blif$7433$2711)
+   63: $abc$7433$new_n2810 (via $abc$7433$blif$7433$2713)
+   64: $abc$7433$new_n2896 (via $abc$7433$blif$7433$2799)
+   65: $abc$7433$new_n2898 (via $abc$7433$blif$7433$2801)
+   66: $abc$7433$new_n2976 (via $abc$7433$blif$7433$2879)
+   67: $abc$7433$new_n3053 (via $abc$7433$blif$7433$2956)
+   68: $abc$7433$new_n3123 (via $abc$7433$blif$7433$3026)
+   69: $abc$7433$new_n3124 (via $abc$7433$blif$7433$3027)
+   70: $abc$7433$new_n3125 (via $abc$7433$blif$7433$3028)
+   71: $abc$7433$new_n3191 (via $abc$7433$blif$7433$3094)
+   72: $abc$7433$new_n3194 (via $abc$7433$blif$7433$3097)
+   73: $abc$7433$new_n3251 (via $abc$7433$blif$7433$3154)
+   74: $abc$7433$new_n3304 (via $abc$7433$blif$7433$3207)
+   75: $abc$7433$new_n3349 (via $abc$7433$blif$7433$3252)
+   76: $abc$7433$new_n3350 (via $abc$7433$blif$7433$3253)
+   77: $abc$7433$new_n3351 (via $abc$7433$blif$7433$3254)
+   78: $abc$7433$new_n3353 (via $abc$7433$blif$7433$3256)
+   79: $abc$7433$new_n3394 (via $abc$7433$blif$7433$3297)
+   80: $abc$7433$new_n3396 (via $abc$7433$blif$7433$3299)
+   81: $abc$7433$new_n3431 (via $abc$7433$blif$7433$3334)
+   82: $abc$7433$new_n3433 (via $abc$7433$blif$7433$3336)
+   83: $abc$7433$new_n3461 (via $abc$7433$blif$7433$3364)
+   84: $abc$7433$new_n3463 (via $abc$7433$blif$7433$3366)
+   85: $abc$7433$new_n3485 (via $abc$7433$blif$7433$3388)
+   86: $abc$7433$new_n3500 (via $abc$7433$blif$7433$3403)
+   87: $abc$7433$new_n3502 (via $abc$7433$blif$7433$3405)
+   88: $abc$7433$new_n3503 (via $abc$7433$blif$7433$3406)
+   89: $abc$7433$new_n3510 (via $abc$7433$blif$7433$3413)
+   90: \p [47] (via $abc$7433$blif$7433$3417)

@@ -1,0 +1,13 @@
+datapath,weight_format,weight_bits,gates,transistors,logic_depth,gates_vs_INT8,transistors_vs_INT8,depth_vs_INT8,formally_verified
+Product stage,INT8,8,392,2790,29,1.000,1.000,1.000,reference
+Product stage,INT4,4,154,1120,21,0.393,0.401,0.724,reference
+Product stage,ternary sign-magnitude,2,44,244,10,0.112,0.087,0.345,yes
+Product stage,ternary two's complement,2,57,318,10,0.145,0.114,0.345,yes
+Product stage,FP32 mantissa multiplier only (lower bound),32,3422,24160,90,8.730,8.659,3.103,reference
+Multiply-accumulate,INT8,8,736,5438,49,1.000,1.000,1.000,reference
+Multiply-accumulate,INT4,4,443,3272,46,0.602,0.602,0.939,reference
+Multiply-accumulate,ternary sign-magnitude,2,153,1156,38,0.208,0.213,0.776,yes
+Multiply-accumulate,ternary two's complement,2,157,1194,37,0.213,0.220,0.755,yes
+16-lane dot product,INT8,8,9084,65106,65,1.000,1.000,1.000,reference
+16-lane dot product,INT4,4,4543,32604,66,0.500,0.501,1.015,reference
+16-lane dot product,ternary sign-magnitude,2,1497,11304,62,0.165,0.174,0.954,yes

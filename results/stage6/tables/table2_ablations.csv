@@ -1,0 +1,25 @@
+dataset,model,configuration,n,clean_before_recalibration,clean_after_recalibration,saz10_norecal,saz10_diff_vs_main_STL,saz10_recal
+Fashion-MNIST,"STL, p = 0.2","rescaled, unmasked backward, ramp",3,0.9370 +/- 0.0013,0.9380 +/- 0.0025,0.9244 +/- 0.0030,reference,0.9354 +/- 0.0020
+Fashion-MNIST,"STL, masked backward pass","rescaled, masked backward, ramp",3,0.9352 +/- 0.0019,0.9358 +/- 0.0052,0.9213 +/- 0.0055,-0.0031 +/- 0.0046,0.9340 +/- 0.0044
+Fashion-MNIST,"STL, no rescaling","not rescaled, unmasked backward, ramp",3,0.9238 +/- 0.0021,0.9380 +/- 0.0024,0.9226 +/- 0.0041,-0.0018 +/- 0.0034,0.9359 +/- 0.0011
+Fashion-MNIST,"STL, no rescaling, masked backward pass","not rescaled, masked backward, ramp",3,0.9235 +/- 0.0081,0.9376 +/- 0.0045,0.9243 +/- 0.0071,-0.0002 +/- 0.0061,0.9354 +/- 0.0028
+Fashion-MNIST,"STL, constant p","rescaled, unmasked backward, constant p",3,0.9375 +/- 0.0019,0.9377 +/- 0.0047,0.9253 +/- 0.0040,0.0009 +/- 0.0033,0.9364 +/- 0.0027
+Fashion-MNIST,"TWN with Gaussian noise, p = 0.2","Gaussian noise, ramp",3,0.9373 +/- 0.0011,0.9372 +/- 0.0044,0.9255 +/- 0.0038,0.0011 +/- 0.0032,0.9358 +/- 0.0039
+Fashion-MNIST,"FP32 DropConnect, p = 0.2","FP32 DropConnect, ramp",3,0.9389 +/- 0.0024,0.9395 +/- 0.0036,0.9252 +/- 0.0046,0.0008 +/- 0.0038,0.9369 +/- 0.0022
+Fashion-MNIST,TWN,no perturbation,3,0.9352 +/- 0.0026,0.9352 +/- 0.0023,0.9199 +/- 0.0052,-0.0045 +/- 0.0043,0.9334 +/- 0.0027
+CIFAR-10,"STL, p = 0.2","rescaled, unmasked backward, ramp",3,0.9346 +/- 0.0035,0.9350 +/- 0.0017,0.9067 +/- 0.0178,reference,0.9316 +/- 0.0013
+CIFAR-10,"STL, masked backward pass","rescaled, masked backward, ramp",3,0.9346 +/- 0.0006,0.9362 +/- 0.0027,0.9084 +/- 0.0055,0.0018 +/- 0.0161,0.9331 +/- 0.0034
+CIFAR-10,"STL, no rescaling","not rescaled, unmasked backward, ramp",3,0.8548 +/- 0.0080,0.9342 +/- 0.0025,0.9084 +/- 0.0042,0.0017 +/- 0.0167,0.9307 +/- 0.0038
+CIFAR-10,"STL, no rescaling, masked backward pass","not rescaled, masked backward, ramp",3,0.8549 +/- 0.0270,0.9336 +/- 0.0039,0.9070 +/- 0.0107,0.0003 +/- 0.0147,0.9320 +/- 0.0047
+CIFAR-10,"STL, constant p","rescaled, unmasked backward, constant p",3,0.9348 +/- 0.0009,0.9353 +/- 0.0009,0.9096 +/- 0.0022,0.0029 +/- 0.0175,0.9326 +/- 0.0007
+CIFAR-10,"TWN with Gaussian noise, p = 0.2","Gaussian noise, ramp",3,0.9308 +/- 0.0026,0.9319 +/- 0.0045,0.9048 +/- 0.0060,-0.0019 +/- 0.0159,0.9283 +/- 0.0029
+CIFAR-10,"FP32 DropConnect, p = 0.2","FP32 DropConnect, ramp",3,0.9326 +/- 0.0019,0.9331 +/- 0.0022,0.9061 +/- 0.0064,-0.0005 +/- 0.0157,0.9307 +/- 0.0017
+CIFAR-10,TWN,no perturbation,3,0.9312 +/- 0.0037,0.9312 +/- 0.0041,0.8983 +/- 0.0156,-0.0084 +/- 0.0154,0.9274 +/- 0.0012
+RadioML 2018.01A,"STL, p = 0.2","rescaled, unmasked backward, ramp",3,0.5808 +/- 0.0065,0.5948 +/- 0.0033,0.2098 +/- 0.0738,reference,0.5865 +/- 0.0060
+RadioML 2018.01A,"STL, masked backward pass","rescaled, masked backward, ramp",3,0.5819 +/- 0.0107,0.5937 +/- 0.0044,0.2204 +/- 0.0895,0.0106 +/- 0.0759,0.5854 +/- 0.0055
+RadioML 2018.01A,"STL, no rescaling","not rescaled, unmasked backward, ramp",3,0.0586 +/- 0.0285,0.5950 +/- 0.0034,0.2103 +/- 0.0909,0.0006 +/- 0.0768,0.5868 +/- 0.0054
+RadioML 2018.01A,"STL, no rescaling, masked backward pass","not rescaled, masked backward, ramp",3,0.0585 +/- 0.0074,0.5939 +/- 0.0043,0.2268 +/- 0.0745,0.0170 +/- 0.0677,0.5847 +/- 0.0057
+RadioML 2018.01A,"STL, constant p","rescaled, unmasked backward, constant p",3,0.5734 +/- 0.0049,0.5906 +/- 0.0013,0.2130 +/- 0.1074,0.0032 +/- 0.0886,0.5809 +/- 0.0031
+RadioML 2018.01A,"TWN with Gaussian noise, p = 0.2","Gaussian noise, ramp",3,0.5834 +/- 0.0046,0.5946 +/- 0.0044,0.2158 +/- 0.0857,0.0060 +/- 0.0736,0.5862 +/- 0.0048
+RadioML 2018.01A,"FP32 DropConnect, p = 0.2","FP32 DropConnect, ramp",3,0.5851 +/- 0.0087,0.5968 +/- 0.0031,0.2228 +/- 0.0310,0.0131 +/- 0.0633,0.5893 +/- 0.0044
+RadioML 2018.01A,TWN,no perturbation,3,0.6051 +/- 0.0059,0.6051 +/- 0.0059,0.1695 +/- 0.0828,-0.0402 +/- 0.0719,0.5689 +/- 0.0118

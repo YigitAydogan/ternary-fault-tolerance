@@ -1,0 +1,74 @@
+
+5. Printing statistics.
+
+=== prod_int4 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      145 wires
+      166 wire bits
+        3 public wires
+       24 public wire bits
+        3 ports
+       24 port bits
+      154 cells
+        7   $_ANDNOT_
+       32   $_AND_
+        4   $_MUX_
+       57   $_NAND_
+        1   $_NOR_
+        2   $_ORNOT_
+        3   $_OR_
+        7   $_XNOR_
+       41   $_XOR_
+
+6. Printing statistics.
+
+=== prod_int4 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      145 wires
+      166 wire bits
+        3 public wires
+       24 public wire bits
+        3 ports
+       24 port bits
+      154 cells
+        7   $_ANDNOT_
+       32   $_AND_
+        4   $_MUX_
+       57   $_NAND_
+        1   $_NOR_
+        2   $_ORNOT_
+        3   $_OR_
+        7   $_XNOR_
+       41   $_XOR_
+
+   Estimated number of transistors:       1120
+
+7. Executing LTP pass (find longest path).
+
+Longest topological path in prod_int4 (length=21):
+    0: \a [2]
+    1: $abc$471$new_n31 (via $abc$471$blif$471$6)
+    2: $abc$471$new_n34 (via $abc$471$blif$471$9)
+    3: $abc$471$new_n35 (via $abc$471$blif$471$10)
+    4: $abc$471$new_n39 (via $abc$471$blif$471$14)
+    5: $abc$471$new_n47 (via $abc$471$blif$471$22)
+    6: $abc$471$new_n82 (via $abc$471$blif$471$57)
+    7: $abc$471$new_n85 (via $abc$471$blif$471$60)
+    8: $abc$471$new_n86 (via $abc$471$blif$471$61)
+    9: $abc$471$new_n87 (via $abc$471$blif$471$62)
+   10: $abc$471$new_n89 (via $abc$471$blif$471$64)
+   11: $abc$471$new_n91 (via $abc$471$blif$471$66)
+   12: $abc$471$new_n92 (via $abc$471$blif$471$67)
+   13: $abc$471$new_n111 (via $abc$471$blif$471$86)
+   14: $abc$471$new_n145 (via $abc$471$blif$471$120)
+   15: $abc$471$new_n147 (via $abc$471$blif$471$122)
+   16: $abc$471$new_n148 (via $abc$471$blif$471$123)
+   17: $abc$471$new_n150 (via $abc$471$blif$471$125)
+   18: $abc$471$new_n151 (via $abc$471$blif$471$126)
+   19: $abc$471$new_n164 (via $abc$471$blif$471$139)
+   20: $abc$471$new_n173 (via $abc$471$blif$471$148)
+   21: \p [10] (via $abc$471$blif$471$150)

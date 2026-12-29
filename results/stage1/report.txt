@@ -1,0 +1,523 @@
+==============================================================================
+STAGE 1 | hyperparameter tuning (validation split, final epoch, seed 0)
+==============================================================================
+{"gpu": "NVIDIA GeForce RTX 4080 SUPER", "torch": "2.5.1+cu118", "amp": "torch.bfloat16"}
+runs per dataset: {'fashion': 147, 'cifar': 147, 'radioml': 147} | epochs {'fashion': 30, 'cifar': 60, 'radioml': 15} | wd (0.0, 0.001)
+lr grids: {'fashion': (0.0005, 0.001, 0.002, 0.004, 0.008, 0.016), 'cifar': (0.00025, 0.0005, 0.001, 0.002, 0.004, 0.008), 'radioml': (0.0005, 0.001, 0.002, 0.004, 0.008, 0.016)}
+
+------------------------------------------------------------------------------
+[fashion] loading data
+  [fashion]   1/147 FP32    lr=0.0005 wd=0 init=scratch                                          val=0.9284 recal=0.9284 robust=0.9041  (cached) | ETA   nan min
+  [fashion]   2/147 FP32    lr=0.0005 wd=0.001 init=scratch                                          val=0.9274 recal=0.9278 robust=0.9045  (cached) | ETA   nan min
+  [fashion]   3/147 FP32    lr=0.001 wd=0 init=scratch                                          val=0.9350 recal=0.9342 robust=0.9237  (cached) | ETA   nan min
+  [fashion]   4/147 FP32    lr=0.001 wd=0.001 init=scratch                                          val=0.9334 recal=0.9334 robust=0.9232  (cached) | ETA   nan min
+  [fashion]   5/147 FP32    lr=0.002 wd=0 init=scratch                                          val=0.9400 recal=0.9390 robust=0.9320  (cached) | ETA   nan min
+  [fashion]   6/147 FP32    lr=0.002 wd=0.001 init=scratch                                          val=0.9386 recal=0.9384 robust=0.9316  (cached) | ETA   nan min
+  [fashion]   7/147 FP32    lr=0.004 wd=0 init=scratch                                          val=0.9398 recal=0.9396 robust=0.9343  (cached) | ETA   nan min
+  [fashion]   8/147 FP32    lr=0.004 wd=0.001 init=scratch                                          val=0.9372 recal=0.9368 robust=0.9311  (cached) | ETA   nan min
+  [fashion]   9/147 FP32    lr=0.008 wd=0 init=scratch                                          val=0.9432 recal=0.9426 robust=0.9391  (cached) | ETA   nan min
+  [fashion]  10/147 FP32    lr=0.008 wd=0.001 init=scratch                                          val=0.9416 recal=0.9420 robust=0.9375  (cached) | ETA   nan min
+  [fashion]  11/147 FP32    lr=0.016 wd=0 init=scratch                                          val=0.9412 recal=0.9410 robust=0.9370  | ETA  80.5 min
+  [fashion]  12/147 FP32    lr=0.016 wd=0.001 init=scratch                                          val=0.9448 recal=0.9438 robust=0.9387  | ETA  72.5 min
+  [fashion]  13/147 FP32_DC lr=0.0005 wd=0 init=scratch {"p_max": 0.2}                           val=0.9350 recal=0.9364 robust=0.9249  (cached) | ETA  72.0 min
+  [fashion]  14/147 FP32_DC lr=0.0005 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9360 recal=0.9390 robust=0.9280  (cached) | ETA  71.4 min
+  [fashion]  15/147 FP32_DC lr=0.001 wd=0 init=scratch {"p_max": 0.2}                           val=0.9386 recal=0.9396 robust=0.9327  (cached) | ETA  70.9 min
+  [fashion]  16/147 FP32_DC lr=0.001 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9398 recal=0.9408 robust=0.9331  (cached) | ETA  70.4 min
+  [fashion]  17/147 FP32_DC lr=0.002 wd=0 init=scratch {"p_max": 0.2}                           val=0.9412 recal=0.9412 robust=0.9350  (cached) | ETA  69.8 min
+  [fashion]  18/147 FP32_DC lr=0.002 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9408 recal=0.9422 robust=0.9364  (cached) | ETA  69.3 min
+  [fashion]  19/147 FP32_DC lr=0.004 wd=0 init=scratch {"p_max": 0.2}                           val=0.9424 recal=0.9426 robust=0.9378  (cached) | ETA  68.8 min
+  [fashion]  20/147 FP32_DC lr=0.004 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9430 recal=0.9450 robust=0.9357  (cached) | ETA  68.2 min
+  [fashion]  21/147 FP32_DC lr=0.008 wd=0 init=scratch {"p_max": 0.2}                           val=0.9474 recal=0.9472 robust=0.9405  (cached) | ETA  67.7 min
+  [fashion]  22/147 FP32_DC lr=0.008 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9462 recal=0.9466 robust=0.9393  (cached) | ETA  67.2 min
+  [fashion]  23/147 FP32_DC lr=0.016 wd=0 init=scratch {"p_max": 0.2}                           val=0.9440 recal=0.9442 robust=0.9403  | ETA  65.6 min
+  [fashion]  24/147 FP32_DC lr=0.016 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9438 recal=0.9446 robust=0.9388  | ETA  64.5 min
+  [fashion]  25/147 TWN     lr=0.0005 wd=0 init=scratch                                          val=0.9292 recal=0.9298 robust=0.9090  (cached) | ETA  64.0 min
+  [fashion]  26/147 TWN     lr=0.0005 wd=0.001 init=scratch                                          val=0.9296 recal=0.9286 robust=0.9143  (cached) | ETA  63.5 min
+  [fashion]  27/147 TWN     lr=0.001 wd=0 init=scratch                                          val=0.9340 recal=0.9348 robust=0.9230  (cached) | ETA  63.0 min
+  [fashion]  28/147 TWN     lr=0.001 wd=0.001 init=scratch                                          val=0.9382 recal=0.9386 robust=0.9281  (cached) | ETA  62.4 min
+  [fashion]  29/147 TWN     lr=0.002 wd=0 init=scratch                                          val=0.9410 recal=0.9414 robust=0.9331  (cached) | ETA  61.9 min
+  [fashion]  30/147 TWN     lr=0.002 wd=0.001 init=scratch                                          val=0.9370 recal=0.9368 robust=0.9307  (cached) | ETA  61.4 min
+  [fashion]  31/147 TWN     lr=0.004 wd=0 init=scratch                                          val=0.9406 recal=0.9406 robust=0.9358  (cached) | ETA  60.9 min
+  [fashion]  32/147 TWN     lr=0.004 wd=0.001 init=scratch                                          val=0.9394 recal=0.9396 robust=0.9351  (cached) | ETA  60.4 min
+  [fashion]  33/147 TWN     lr=0.008 wd=0 init=scratch                                          val=0.9362 recal=0.9360 robust=0.9332  (cached) | ETA  59.8 min
+  [fashion]  34/147 TWN     lr=0.008 wd=0.001 init=scratch                                          val=0.9448 recal=0.9448 robust=0.9389  (cached) | ETA  59.3 min
+  [fashion]  35/147 TWN     lr=0.016 wd=0 init=scratch                                          val=0.9434 recal=0.9430 robust=0.9388  | ETA  61.8 min
+  [fashion]  36/147 TWN     lr=0.016 wd=0.001 init=scratch                                          val=0.9426 recal=0.9422 robust=0.9352  | ETA  63.0 min
+  [fashion]  37/147 TWN     lr=0.0005 wd=0 init=fp32                                            val=0.9366 recal=0.9360 robust=0.9287  (cached) | ETA  62.4 min
+  [fashion]  38/147 TWN     lr=0.0005 wd=0.001 init=fp32                                            val=0.9382 recal=0.9376 robust=0.9294  (cached) | ETA  61.8 min
+  [fashion]  39/147 TWN     lr=0.001 wd=0 init=fp32                                            val=0.9380 recal=0.9374 robust=0.9311  (cached) | ETA  61.3 min
+  [fashion]  40/147 TWN     lr=0.001 wd=0.001 init=fp32                                            val=0.9384 recal=0.9390 robust=0.9302  (cached) | ETA  60.7 min
+  [fashion]  41/147 TWN     lr=0.002 wd=0 init=fp32                                            val=0.9390 recal=0.9384 robust=0.9312  (cached) | ETA  60.1 min
+  [fashion]  42/147 TWN     lr=0.002 wd=0.001 init=fp32                                            val=0.9366 recal=0.9364 robust=0.9300  (cached) | ETA  59.6 min
+  [fashion]  43/147 TWN     lr=0.004 wd=0 init=fp32                                            val=0.9384 recal=0.9394 robust=0.9334  (cached) | ETA  59.0 min
+  [fashion]  44/147 TWN     lr=0.004 wd=0.001 init=fp32                                            val=0.9354 recal=0.9352 robust=0.9316  (cached) | ETA  58.4 min
+  [fashion]  45/147 TWN     lr=0.008 wd=0 init=fp32                                            val=0.9440 recal=0.9444 robust=0.9370  (cached) | ETA  57.9 min
+  [fashion]  46/147 TWN     lr=0.008 wd=0.001 init=fp32                                            val=0.9408 recal=0.9420 robust=0.9340  (cached) | ETA  57.3 min
+  [fashion]  47/147 TWN     lr=0.016 wd=0 init=fp32                                            val=0.9416 recal=0.9414 robust=0.9364  | ETA  58.5 min
+  [fashion]  48/147 TWN     lr=0.016 wd=0.001 init=fp32                                            val=0.9418 recal=0.9410 robust=0.9355  | ETA  58.8 min
+  [fashion]  49/147 TTQ     lr=0.0005 wd=0 init=scratch                                          val=0.9246 recal=0.9246 robust=0.8697  (cached) | ETA  58.2 min
+  [fashion]  50/147 TTQ     lr=0.0005 wd=0.001 init=scratch                                          val=0.9186 recal=0.9190 robust=0.8363  (cached) | ETA  57.6 min
+  [fashion]  51/147 TTQ     lr=0.001 wd=0 init=scratch                                          val=0.9206 recal=0.9196 robust=0.8843  (cached) | ETA  57.0 min
+  [fashion]  52/147 TTQ     lr=0.001 wd=0.001 init=scratch                                          val=0.9214 recal=0.9220 robust=0.8635  (cached) | ETA  56.4 min
+  [fashion]  53/147 TTQ     lr=0.002 wd=0 init=scratch                                          val=0.9304 recal=0.9302 robust=0.8924  (cached) | ETA  55.8 min
+  [fashion]  54/147 TTQ     lr=0.002 wd=0.001 init=scratch                                          val=0.9316 recal=0.9308 robust=0.8911  (cached) | ETA  55.2 min
+  [fashion]  55/147 TTQ     lr=0.004 wd=0 init=scratch                                          val=0.9346 recal=0.9344 robust=0.9100  (cached) | ETA  54.6 min
+  [fashion]  56/147 TTQ     lr=0.004 wd=0.001 init=scratch                                          val=0.9324 recal=0.9314 robust=0.9081  (cached) | ETA  54.0 min
+  [fashion]  57/147 TTQ     lr=0.008 wd=0 init=scratch                                          val=0.9378 recal=0.9378 robust=0.9197  (cached) | ETA  53.4 min
+  [fashion]  58/147 TTQ     lr=0.008 wd=0.001 init=scratch                                          val=0.9340 recal=0.9344 robust=0.9181  (cached) | ETA  52.8 min
+  [fashion]  59/147 TTQ     lr=0.016 wd=0 init=scratch                                          val=0.9378 recal=0.9374 robust=0.9271  | ETA  52.7 min
+  [fashion]  60/147 TTQ     lr=0.016 wd=0.001 init=scratch                                          val=0.9376 recal=0.9374 robust=0.9282  | ETA  52.4 min
+  [fashion]  61/147 TTQ     lr=0.0005 wd=0 init=fp32                                            val=0.9306 recal=0.9300 robust=0.9199  (cached) | ETA  51.8 min
+  [fashion]  62/147 TTQ     lr=0.0005 wd=0.001 init=fp32                                            val=0.9300 recal=0.9306 robust=0.9207  (cached) | ETA  51.2 min
+  [fashion]  63/147 TTQ     lr=0.001 wd=0 init=fp32                                            val=0.9284 recal=0.9292 robust=0.9191  (cached) | ETA  50.6 min
+  [fashion]  64/147 TTQ     lr=0.001 wd=0.001 init=fp32                                            val=0.9314 recal=0.9308 robust=0.9213  (cached) | ETA  50.0 min
+  [fashion]  65/147 TTQ     lr=0.002 wd=0 init=fp32                                            val=0.9340 recal=0.9348 robust=0.9234  (cached) | ETA  49.4 min
+  [fashion]  66/147 TTQ     lr=0.002 wd=0.001 init=fp32                                            val=0.9358 recal=0.9358 robust=0.9257  (cached) | ETA  48.8 min
+  [fashion]  67/147 TTQ     lr=0.004 wd=0 init=fp32                                            val=0.9404 recal=0.9404 robust=0.9302  (cached) | ETA  48.2 min
+  [fashion]  68/147 TTQ     lr=0.004 wd=0.001 init=fp32                                            val=0.9338 recal=0.9340 robust=0.9206  (cached) | ETA  47.6 min
+  [fashion]  69/147 TTQ     lr=0.008 wd=0 init=fp32                                            val=0.9410 recal=0.9422 robust=0.9335  (cached) | ETA  47.0 min
+  [fashion]  70/147 TTQ     lr=0.008 wd=0.001 init=fp32                                            val=0.9440 recal=0.9436 robust=0.9344  (cached) | ETA  46.4 min
+  [fashion]  71/147 TTQ     lr=0.016 wd=0 init=fp32                                            val=0.9452 recal=0.9430 robust=0.9358  | ETA  46.2 min
+  [fashion]  72/147 TTQ     lr=0.016 wd=0.001 init=fp32                                            val=0.9408 recal=0.9408 robust=0.9340  | ETA  45.8 min
+  [fashion]  73/147 LSQ     lr=0.0005 wd=0 init=scratch                                          val=0.9308 recal=0.9302 robust=0.9110  (cached) | ETA  45.2 min
+  [fashion]  74/147 LSQ     lr=0.0005 wd=0.001 init=scratch                                          val=0.9368 recal=0.9362 robust=0.9188  (cached) | ETA  44.6 min
+  [fashion]  75/147 LSQ     lr=0.001 wd=0 init=scratch                                          val=0.9388 recal=0.9390 robust=0.9238  (cached) | ETA  44.0 min
+  [fashion]  76/147 LSQ     lr=0.001 wd=0.001 init=scratch                                          val=0.9372 recal=0.9374 robust=0.9257  (cached) | ETA  43.4 min
+  [fashion]  77/147 LSQ     lr=0.002 wd=0 init=scratch                                          val=0.9410 recal=0.9408 robust=0.9302  (cached) | ETA  42.8 min
+  [fashion]  78/147 LSQ     lr=0.002 wd=0.001 init=scratch                                          val=0.9356 recal=0.9350 robust=0.9288  (cached) | ETA  42.2 min
+  [fashion]  79/147 LSQ     lr=0.004 wd=0 init=scratch                                          val=0.9440 recal=0.9440 robust=0.9346  (cached) | ETA  41.6 min
+  [fashion]  80/147 LSQ     lr=0.004 wd=0.001 init=scratch                                          val=0.9364 recal=0.9372 robust=0.9308  (cached) | ETA  41.0 min
+  [fashion]  81/147 LSQ     lr=0.008 wd=0 init=scratch                                          val=0.9404 recal=0.9406 robust=0.9343  (cached) | ETA  40.3 min
+  [fashion]  82/147 LSQ     lr=0.008 wd=0.001 init=scratch                                          val=0.9420 recal=0.9418 robust=0.9345  (cached) | ETA  39.7 min
+  [fashion]  83/147 LSQ     lr=0.016 wd=0 init=scratch                                          val=0.9378 recal=0.9380 robust=0.9283  | ETA  39.4 min
+  [fashion]  84/147 LSQ     lr=0.016 wd=0.001 init=scratch                                          val=0.9382 recal=0.9386 robust=0.9301  | ETA  39.0 min
+  [fashion]  85/147 LSQ     lr=0.0005 wd=0 init=fp32                                            val=0.9352 recal=0.9354 robust=0.9276  (cached) | ETA  38.4 min
+  [fashion]  86/147 LSQ     lr=0.0005 wd=0.001 init=fp32                                            val=0.9358 recal=0.9354 robust=0.9288  (cached) | ETA  37.7 min
+  [fashion]  87/147 LSQ     lr=0.001 wd=0 init=fp32                                            val=0.9376 recal=0.9376 robust=0.9298  (cached) | ETA  37.1 min
+  [fashion]  88/147 LSQ     lr=0.001 wd=0.001 init=fp32                                            val=0.9374 recal=0.9376 robust=0.9309  (cached) | ETA  36.5 min
+  [fashion]  89/147 LSQ     lr=0.002 wd=0 init=fp32                                            val=0.9388 recal=0.9386 robust=0.9306  (cached) | ETA  35.9 min
+  [fashion]  90/147 LSQ     lr=0.002 wd=0.001 init=fp32                                            val=0.9394 recal=0.9386 robust=0.9326  (cached) | ETA  35.3 min
+  [fashion]  91/147 LSQ     lr=0.004 wd=0 init=fp32                                            val=0.9392 recal=0.9388 robust=0.9333  (cached) | ETA  34.6 min
+  [fashion]  92/147 LSQ     lr=0.004 wd=0.001 init=fp32                                            val=0.9380 recal=0.9384 robust=0.9326  (cached) | ETA  34.0 min
+  [fashion]  93/147 LSQ     lr=0.008 wd=0 init=fp32                                            val=0.9408 recal=0.9410 robust=0.9352  (cached) | ETA  33.4 min
+  [fashion]  94/147 LSQ     lr=0.008 wd=0.001 init=fp32                                            val=0.9418 recal=0.9428 robust=0.9358  (cached) | ETA  32.8 min
+  [fashion]  95/147 LSQ     lr=0.016 wd=0 init=fp32                                            val=0.9434 recal=0.9438 robust=0.9363  | ETA  32.4 min
+  [fashion]  96/147 LSQ     lr=0.016 wd=0.001 init=fp32                                            val=0.9426 recal=0.9424 robust=0.9371  | ETA  31.9 min
+  [fashion]  97/147 TWN_GN  lr=0.0005 wd=0 init=scratch {"p_max": 0.2}                           val=0.9328 recal=0.9392 robust=0.9210  (cached) | ETA  31.3 min
+  [fashion]  98/147 TWN_GN  lr=0.0005 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9358 recal=0.9374 robust=0.9262  (cached) | ETA  30.7 min
+  [fashion]  99/147 TWN_GN  lr=0.001 wd=0 init=scratch {"p_max": 0.2}                           val=0.9406 recal=0.9400 robust=0.9327  (cached) | ETA  30.1 min
+  [fashion] 100/147 TWN_GN  lr=0.001 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9378 recal=0.9414 robust=0.9338  (cached) | ETA  29.4 min
+  [fashion] 101/147 TWN_GN  lr=0.002 wd=0 init=scratch {"p_max": 0.2}                           val=0.9426 recal=0.9426 robust=0.9375  (cached) | ETA  28.8 min
+  [fashion] 102/147 TWN_GN  lr=0.002 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9412 recal=0.9428 robust=0.9362  (cached) | ETA  28.2 min
+  [fashion] 103/147 TWN_GN  lr=0.004 wd=0 init=scratch {"p_max": 0.2}                           val=0.9396 recal=0.9412 robust=0.9356  (cached) | ETA  27.6 min
+  [fashion] 104/147 TWN_GN  lr=0.004 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9442 recal=0.9442 robust=0.9381  (cached) | ETA  26.9 min
+  [fashion] 105/147 TWN_GN  lr=0.008 wd=0 init=scratch {"p_max": 0.2}                           val=0.9404 recal=0.9420 robust=0.9360  (cached) | ETA  26.3 min
+  [fashion] 106/147 TWN_GN  lr=0.008 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9434 recal=0.9444 robust=0.9382  (cached) | ETA  25.7 min
+  [fashion] 107/147 TWN_GN  lr=0.016 wd=0 init=scratch {"p_max": 0.2}                           val=0.9452 recal=0.9452 robust=0.9399  | ETA  25.2 min
+  [fashion] 108/147 TWN_GN  lr=0.016 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9408 recal=0.9398 robust=0.9356  | ETA  24.7 min
+  [fashion] 109/147 TWN_GN  lr=0.0005 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9386 recal=0.9400 robust=0.9309  (cached) | ETA  24.0 min
+  [fashion] 110/147 TWN_GN  lr=0.0005 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9390 recal=0.9376 robust=0.9327  (cached) | ETA  23.4 min
+  [fashion] 111/147 TWN_GN  lr=0.001 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9440 recal=0.9430 robust=0.9357  (cached) | ETA  22.8 min
+  [fashion] 112/147 TWN_GN  lr=0.001 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9400 recal=0.9436 robust=0.9339  (cached) | ETA  22.1 min
+  [fashion] 113/147 TWN_GN  lr=0.002 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9404 recal=0.9426 robust=0.9335  (cached) | ETA  21.5 min
+  [fashion] 114/147 TWN_GN  lr=0.002 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9402 recal=0.9436 robust=0.9324  (cached) | ETA  20.9 min
+  [fashion] 115/147 TWN_GN  lr=0.004 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9438 recal=0.9448 robust=0.9353  (cached) | ETA  20.2 min
+  [fashion] 116/147 TWN_GN  lr=0.004 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9382 recal=0.9384 robust=0.9332  (cached) | ETA  19.6 min
+  [fashion] 117/147 TWN_GN  lr=0.008 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9452 recal=0.9454 robust=0.9387  (cached) | ETA  19.0 min
+  [fashion] 118/147 TWN_GN  lr=0.008 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9454 recal=0.9452 robust=0.9387  (cached) | ETA  18.3 min
+  [fashion] 119/147 TWN_GN  lr=0.016 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9428 recal=0.9448 robust=0.9365  | ETA  17.8 min
+  [fashion] 120/147 TWN_GN  lr=0.016 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9422 recal=0.9442 robust=0.9372  | ETA  17.2 min
+  [fashion] 121/147 STL     lr=0.0005 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9376 recal=0.9380 robust=0.9286  (cached) | ETA  16.6 min
+  [fashion] 122/147 STL     lr=0.0005 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9338 recal=0.9418 robust=0.9257  (cached) | ETA  15.9 min
+  [fashion] 123/147 STL     lr=0.001 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9384 recal=0.9404 robust=0.9320  (cached) | ETA  15.3 min
+  [fashion] 124/147 STL     lr=0.001 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9402 recal=0.9434 robust=0.9319  (cached) | ETA  14.7 min
+  [fashion] 125/147 STL     lr=0.002 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9414 recal=0.9400 robust=0.9348  (cached) | ETA  14.0 min
+  [fashion] 126/147 STL     lr=0.002 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9428 recal=0.9430 robust=0.9365  (cached) | ETA  13.4 min
+  [fashion] 127/147 STL     lr=0.004 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9402 recal=0.9412 robust=0.9362  (cached) | ETA  12.8 min
+  [fashion] 128/147 STL     lr=0.004 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9434 recal=0.9438 robust=0.9355  (cached) | ETA  12.1 min
+  [fashion] 129/147 STL     lr=0.008 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9460 recal=0.9448 robust=0.9392  (cached) | ETA  11.5 min
+  [fashion] 130/147 STL     lr=0.008 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9448 recal=0.9474 robust=0.9389  (cached) | ETA  10.8 min
+  [fashion] 131/147 STL     lr=0.016 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9418 recal=0.9424 robust=0.9361  | ETA  10.2 min
+  [fashion] 132/147 STL     lr=0.016 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9438 recal=0.9464 robust=0.9394  | ETA   9.7 min
+  [fashion] 133/147 STL     lr=0.0005 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9402 recal=0.9434 robust=0.9318  (cached) | ETA   9.0 min
+  [fashion] 134/147 STL     lr=0.0005 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9408 recal=0.9442 robust=0.9314  (cached) | ETA   8.4 min
+  [fashion] 135/147 STL     lr=0.001 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9388 recal=0.9412 robust=0.9335  (cached) | ETA   7.7 min
+  [fashion] 136/147 STL     lr=0.001 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9390 recal=0.9422 robust=0.9325  (cached) | ETA   7.1 min
+  [fashion] 137/147 STL     lr=0.002 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9408 recal=0.9428 robust=0.9357  (cached) | ETA   6.4 min
+  [fashion] 138/147 STL     lr=0.002 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9398 recal=0.9406 robust=0.9327  (cached) | ETA   5.8 min
+  [fashion] 139/147 STL     lr=0.004 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9392 recal=0.9428 robust=0.9346  (cached) | ETA   5.2 min
+  [fashion] 140/147 STL     lr=0.004 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9412 recal=0.9436 robust=0.9348  (cached) | ETA   4.5 min
+  [fashion] 141/147 STL     lr=0.008 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9468 recal=0.9466 robust=0.9397  (cached) | ETA   3.9 min
+  [fashion] 142/147 STL     lr=0.008 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9424 recal=0.9430 robust=0.9362  (cached) | ETA   3.2 min
+  [fashion] 143/147 STL     lr=0.016 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9428 recal=0.9466 robust=0.9368  | ETA   2.6 min
+  [fashion] 144/147 STL     lr=0.016 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9418 recal=0.9432 robust=0.9377  | ETA   1.9 min
+  [fashion] 144/147 STL     lr=0.008 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9448 recal=0.9474 robust=0.9389  (cached) | ETA   1.9 min
+  [fashion] 145/147 STL     lr=0.008 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": true} val=0.9424 recal=0.9450 robust=0.9364  (cached) | ETA   1.3 min
+  [fashion] 146/147 STL     lr=0.008 wd=0.001 init=scratch {"p_max": 0.2, "rescale": false, "masked_bwd": false} val=0.9304 recal=0.9454 robust=0.9316  (cached) | ETA   0.6 min
+  [fashion] 147/147 STL     lr=0.008 wd=0.001 init=scratch {"p_max": 0.2, "rescale": false, "masked_bwd": true} val=0.9252 recal=0.9464 robust=0.9296  (cached) | ETA   0.0 min
+
+------------------------------------------------------------------------------
+[cifar] loading data
+  [cifar]   1/147 FP32    lr=0.00025 wd=0 init=scratch                                          val=0.9022 recal=0.9026 robust=0.8061  | ETA 407.5 min
+  [cifar]   2/147 FP32    lr=0.00025 wd=0.001 init=scratch                                          val=0.9032 recal=0.9030 robust=0.8053  | ETA 403.2 min
+  [cifar]   3/147 FP32    lr=0.0005 wd=0 init=scratch                                          val=0.9180 recal=0.9186 robust=0.8659  (cached) | ETA 400.5 min
+  [cifar]   4/147 FP32    lr=0.0005 wd=0.001 init=scratch                                          val=0.9212 recal=0.9218 robust=0.8660  (cached) | ETA 397.7 min
+  [cifar]   5/147 FP32    lr=0.001 wd=0 init=scratch                                          val=0.9326 recal=0.9330 robust=0.9019  (cached) | ETA 394.9 min
+  [cifar]   6/147 FP32    lr=0.001 wd=0.001 init=scratch                                          val=0.9292 recal=0.9288 robust=0.9008  (cached) | ETA 392.1 min
+  [cifar]   7/147 FP32    lr=0.002 wd=0 init=scratch                                          val=0.9300 recal=0.9310 robust=0.9129  (cached) | ETA 389.4 min
+  [cifar]   8/147 FP32    lr=0.002 wd=0.001 init=scratch                                          val=0.9350 recal=0.9346 robust=0.9149  (cached) | ETA 386.6 min
+  [cifar]   9/147 FP32    lr=0.004 wd=0 init=scratch                                          val=0.9390 recal=0.9392 robust=0.9277  (cached) | ETA 383.8 min
+  [cifar]  10/147 FP32    lr=0.004 wd=0.001 init=scratch                                          val=0.9350 recal=0.9360 robust=0.9231  (cached) | ETA 381.0 min
+  [cifar]  11/147 FP32    lr=0.008 wd=0 init=scratch                                          val=0.9324 recal=0.9328 robust=0.9234  (cached) | ETA 378.2 min
+  [cifar]  12/147 FP32    lr=0.008 wd=0.001 init=scratch                                          val=0.9360 recal=0.9354 robust=0.9277  (cached) | ETA 375.4 min
+  [cifar]  13/147 FP32_DC lr=0.00025 wd=0 init=scratch {"p_max": 0.2}                           val=0.9024 recal=0.9088 robust=0.8697  | ETA 373.1 min
+  [cifar]  14/147 FP32_DC lr=0.00025 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.8996 recal=0.9098 robust=0.8688  | ETA 370.7 min
+  [cifar]  15/147 FP32_DC lr=0.0005 wd=0 init=scratch {"p_max": 0.2}                           val=0.9244 recal=0.9276 robust=0.9005  (cached) | ETA 368.0 min
+  [cifar]  16/147 FP32_DC lr=0.0005 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9220 recal=0.9274 robust=0.9006  (cached) | ETA 365.2 min
+  [cifar]  17/147 FP32_DC lr=0.001 wd=0 init=scratch {"p_max": 0.2}                           val=0.9346 recal=0.9358 robust=0.9129  (cached) | ETA 362.4 min
+  [cifar]  18/147 FP32_DC lr=0.001 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9294 recal=0.9316 robust=0.9084  (cached) | ETA 359.6 min
+  [cifar]  19/147 FP32_DC lr=0.002 wd=0 init=scratch {"p_max": 0.2}                           val=0.9336 recal=0.9384 robust=0.9204  (cached) | ETA 356.8 min
+  [cifar]  20/147 FP32_DC lr=0.002 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9360 recal=0.9354 robust=0.9225  (cached) | ETA 354.0 min
+  [cifar]  21/147 FP32_DC lr=0.004 wd=0 init=scratch {"p_max": 0.2}                           val=0.9388 recal=0.9392 robust=0.9293  (cached) | ETA 351.2 min
+  [cifar]  22/147 FP32_DC lr=0.004 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9346 recal=0.9352 robust=0.9255  (cached) | ETA 348.5 min
+  [cifar]  23/147 FP32_DC lr=0.008 wd=0 init=scratch {"p_max": 0.2}                           val=0.9366 recal=0.9366 robust=0.9265  (cached) | ETA 345.7 min
+  [cifar]  24/147 FP32_DC lr=0.008 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9382 recal=0.9374 robust=0.9290  (cached) | ETA 342.9 min
+  [cifar]  25/147 TWN     lr=0.00025 wd=0 init=scratch                                          val=0.8992 recal=0.8992 robust=0.8249  | ETA 343.9 min
+  [cifar]  26/147 TWN     lr=0.00025 wd=0.001 init=scratch                                          val=0.9042 recal=0.9040 robust=0.8156  | ETA 343.7 min
+  [cifar]  27/147 TWN     lr=0.0005 wd=0 init=scratch                                          val=0.9206 recal=0.9210 robust=0.8730  (cached) | ETA 340.8 min
+  [cifar]  28/147 TWN     lr=0.0005 wd=0.001 init=scratch                                          val=0.9200 recal=0.9190 robust=0.8798  (cached) | ETA 338.0 min
+  [cifar]  29/147 TWN     lr=0.001 wd=0 init=scratch                                          val=0.9244 recal=0.9246 robust=0.9025  (cached) | ETA 335.1 min
+  [cifar]  30/147 TWN     lr=0.001 wd=0.001 init=scratch                                          val=0.9278 recal=0.9284 robust=0.9046  (cached) | ETA 332.3 min
+  [cifar]  31/147 TWN     lr=0.002 wd=0 init=scratch                                          val=0.9326 recal=0.9322 robust=0.9179  (cached) | ETA 329.5 min
+  [cifar]  32/147 TWN     lr=0.002 wd=0.001 init=scratch                                          val=0.9346 recal=0.9352 robust=0.9204  (cached) | ETA 326.6 min
+  [cifar]  33/147 TWN     lr=0.004 wd=0 init=scratch                                          val=0.9338 recal=0.9338 robust=0.9216  (cached) | ETA 323.8 min
+  [cifar]  34/147 TWN     lr=0.004 wd=0.001 init=scratch                                          val=0.9338 recal=0.9332 robust=0.9231  (cached) | ETA 321.0 min
+  [cifar]  35/147 TWN     lr=0.008 wd=0 init=scratch                                          val=0.9304 recal=0.9296 robust=0.9204  (cached) | ETA 318.1 min
+  [cifar]  36/147 TWN     lr=0.008 wd=0.001 init=scratch                                          val=0.9308 recal=0.9310 robust=0.9199  (cached) | ETA 315.3 min
+  [cifar]  37/147 TWN     lr=0.00025 wd=0 init=fp32                                            val=0.9378 recal=0.9374 robust=0.9243  | ETA 314.0 min
+  [cifar]  38/147 TWN     lr=0.00025 wd=0.001 init=fp32                                            val=0.9380 recal=0.9382 robust=0.9254  | ETA 312.5 min
+  [cifar]  39/147 TWN     lr=0.0005 wd=0 init=fp32                                            val=0.9378 recal=0.9372 robust=0.9258  (cached) | ETA 309.6 min
+  [cifar]  40/147 TWN     lr=0.0005 wd=0.001 init=fp32                                            val=0.9354 recal=0.9348 robust=0.9247  (cached) | ETA 306.8 min
+  [cifar]  41/147 TWN     lr=0.001 wd=0 init=fp32                                            val=0.9364 recal=0.9362 robust=0.9238  (cached) | ETA 303.9 min
+  [cifar]  42/147 TWN     lr=0.001 wd=0.001 init=fp32                                            val=0.9430 recal=0.9434 robust=0.9286  (cached) | ETA 301.0 min
+  [cifar]  43/147 TWN     lr=0.002 wd=0 init=fp32                                            val=0.9340 recal=0.9334 robust=0.9230  (cached) | ETA 298.2 min
+  [cifar]  44/147 TWN     lr=0.002 wd=0.001 init=fp32                                            val=0.9370 recal=0.9364 robust=0.9257  (cached) | ETA 295.3 min
+  [cifar]  45/147 TWN     lr=0.004 wd=0 init=fp32                                            val=0.9386 recal=0.9384 robust=0.9259  (cached) | ETA 292.4 min
+  [cifar]  46/147 TWN     lr=0.004 wd=0.001 init=fp32                                            val=0.9408 recal=0.9404 robust=0.9254  (cached) | ETA 289.6 min
+  [cifar]  47/147 TWN     lr=0.008 wd=0 init=fp32                                            val=0.9386 recal=0.9374 robust=0.9268  (cached) | ETA 286.7 min
+  [cifar]  48/147 TWN     lr=0.008 wd=0.001 init=fp32                                            val=0.9366 recal=0.9368 robust=0.9226  (cached) | ETA 283.8 min
+  [cifar]  49/147 TTQ     lr=0.00025 wd=0 init=scratch                                          val=0.8640 recal=0.8638 robust=0.7177  | ETA 281.0 min
+  [cifar]  50/147 TTQ     lr=0.00025 wd=0.001 init=scratch                                          val=0.8674 recal=0.8678 robust=0.7084  | ETA 278.3 min
+  [cifar]  51/147 TTQ     lr=0.0005 wd=0 init=scratch                                          val=0.8836 recal=0.8832 robust=0.7352  (cached) | ETA 275.4 min
+  [cifar]  52/147 TTQ     lr=0.0005 wd=0.001 init=scratch                                          val=0.8840 recal=0.8836 robust=0.7674  (cached) | ETA 272.6 min
+  [cifar]  53/147 TTQ     lr=0.001 wd=0 init=scratch                                          val=0.8966 recal=0.8968 robust=0.7917  (cached) | ETA 269.7 min
+  [cifar]  54/147 TTQ     lr=0.001 wd=0.001 init=scratch                                          val=0.8996 recal=0.8992 robust=0.8134  (cached) | ETA 266.8 min
+  [cifar]  55/147 TTQ     lr=0.002 wd=0 init=scratch                                          val=0.9062 recal=0.9052 robust=0.8492  (cached) | ETA 264.0 min
+  [cifar]  56/147 TTQ     lr=0.002 wd=0.001 init=scratch                                          val=0.9056 recal=0.9060 robust=0.8483  (cached) | ETA 261.1 min
+  [cifar]  57/147 TTQ     lr=0.004 wd=0 init=scratch                                          val=0.9118 recal=0.9116 robust=0.8818  (cached) | ETA 258.2 min
+  [cifar]  58/147 TTQ     lr=0.004 wd=0.001 init=scratch                                          val=0.9092 recal=0.9098 robust=0.8706  (cached) | ETA 255.4 min
+  [cifar]  59/147 TTQ     lr=0.008 wd=0 init=scratch                                          val=0.9130 recal=0.9130 robust=0.8849  (cached) | ETA 252.5 min
+  [cifar]  60/147 TTQ     lr=0.008 wd=0.001 init=scratch                                          val=0.9200 recal=0.9204 robust=0.8845  (cached) | ETA 249.6 min
+  [cifar]  61/147 TTQ     lr=0.00025 wd=0 init=fp32                                            val=0.9392 recal=0.9398 robust=0.9245  | ETA 246.8 min
+  [cifar]  62/147 TTQ     lr=0.00025 wd=0.001 init=fp32                                            val=0.9402 recal=0.9396 robust=0.9246  | ETA 244.1 min
+  [cifar]  63/147 TTQ     lr=0.0005 wd=0 init=fp32                                            val=0.9388 recal=0.9396 robust=0.9238  (cached) | ETA 241.2 min
+  [cifar]  64/147 TTQ     lr=0.0005 wd=0.001 init=fp32                                            val=0.9418 recal=0.9420 robust=0.9257  (cached) | ETA 238.3 min
+  [cifar]  65/147 TTQ     lr=0.001 wd=0 init=fp32                                            val=0.9402 recal=0.9412 robust=0.9232  (cached) | ETA 235.5 min
+  [cifar]  66/147 TTQ     lr=0.001 wd=0.001 init=fp32                                            val=0.9380 recal=0.9380 robust=0.9235  (cached) | ETA 232.6 min
+  [cifar]  67/147 TTQ     lr=0.002 wd=0 init=fp32                                            val=0.9364 recal=0.9354 robust=0.9217  (cached) | ETA 229.7 min
+  [cifar]  68/147 TTQ     lr=0.002 wd=0.001 init=fp32                                            val=0.9356 recal=0.9358 robust=0.9199  (cached) | ETA 226.8 min
+  [cifar]  69/147 TTQ     lr=0.004 wd=0 init=fp32                                            val=0.9362 recal=0.9358 robust=0.9156  (cached) | ETA 224.0 min
+  [cifar]  70/147 TTQ     lr=0.004 wd=0.001 init=fp32                                            val=0.9306 recal=0.9304 robust=0.9180  (cached) | ETA 221.1 min
+  [cifar]  71/147 TTQ     lr=0.008 wd=0 init=fp32                                            val=0.9340 recal=0.9338 robust=0.9124  (cached) | ETA 218.2 min
+  [cifar]  72/147 TTQ     lr=0.008 wd=0.001 init=fp32                                            val=0.9350 recal=0.9348 robust=0.9165  (cached) | ETA 215.4 min
+  [cifar]  73/147 LSQ     lr=0.00025 wd=0 init=scratch                                          val=0.9064 recal=0.9064 robust=0.8350  | ETA 212.5 min
+  [cifar]  74/147 LSQ     lr=0.00025 wd=0.001 init=scratch                                          val=0.9050 recal=0.9048 robust=0.8264  | ETA 209.7 min
+  [cifar]  75/147 LSQ     lr=0.0005 wd=0 init=scratch                                          val=0.9138 recal=0.9142 robust=0.8754  (cached) | ETA 206.9 min
+  [cifar]  76/147 LSQ     lr=0.0005 wd=0.001 init=scratch                                          val=0.9132 recal=0.9128 robust=0.8798  (cached) | ETA 204.0 min
+  [cifar]  77/147 LSQ     lr=0.001 wd=0 init=scratch                                          val=0.9282 recal=0.9278 robust=0.9048  (cached) | ETA 201.1 min
+  [cifar]  78/147 LSQ     lr=0.001 wd=0.001 init=scratch                                          val=0.9212 recal=0.9216 robust=0.9019  (cached) | ETA 198.3 min
+  [cifar]  79/147 LSQ     lr=0.002 wd=0 init=scratch                                          val=0.9328 recal=0.9322 robust=0.9175  (cached) | ETA 195.4 min
+  [cifar]  80/147 LSQ     lr=0.002 wd=0.001 init=scratch                                          val=0.9296 recal=0.9300 robust=0.9144  (cached) | ETA 192.5 min
+  [cifar]  81/147 LSQ     lr=0.004 wd=0 init=scratch                                          val=0.9342 recal=0.9340 robust=0.9224  (cached) | ETA 189.6 min
+  [cifar]  82/147 LSQ     lr=0.004 wd=0.001 init=scratch                                          val=0.9354 recal=0.9350 robust=0.9232  (cached) | ETA 186.8 min
+  [cifar]  83/147 LSQ     lr=0.008 wd=0 init=scratch                                          val=0.9320 recal=0.9314 robust=0.9203  (cached) | ETA 183.9 min
+  [cifar]  84/147 LSQ     lr=0.008 wd=0.001 init=scratch                                          val=0.9278 recal=0.9268 robust=0.9138  (cached) | ETA 181.0 min
+  [cifar]  85/147 LSQ     lr=0.00025 wd=0 init=fp32                                            val=0.9362 recal=0.9368 robust=0.9242  | ETA 178.2 min
+  [cifar]  86/147 LSQ     lr=0.00025 wd=0.001 init=fp32                                            val=0.9360 recal=0.9360 robust=0.9248  | ETA 175.4 min
+  [cifar]  87/147 LSQ     lr=0.0005 wd=0 init=fp32                                            val=0.9396 recal=0.9386 robust=0.9265  (cached) | ETA 172.5 min
+  [cifar]  88/147 LSQ     lr=0.0005 wd=0.001 init=fp32                                            val=0.9360 recal=0.9352 robust=0.9253  (cached) | ETA 169.6 min
+  [cifar]  89/147 LSQ     lr=0.001 wd=0 init=fp32                                            val=0.9376 recal=0.9378 robust=0.9252  (cached) | ETA 166.7 min
+  [cifar]  90/147 LSQ     lr=0.001 wd=0.001 init=fp32                                            val=0.9374 recal=0.9372 robust=0.9257  (cached) | ETA 163.9 min
+  [cifar]  91/147 LSQ     lr=0.002 wd=0 init=fp32                                            val=0.9360 recal=0.9366 robust=0.9254  (cached) | ETA 161.0 min
+  [cifar]  92/147 LSQ     lr=0.002 wd=0.001 init=fp32                                            val=0.9376 recal=0.9382 robust=0.9261  (cached) | ETA 158.1 min
+  [cifar]  93/147 LSQ     lr=0.004 wd=0 init=fp32                                            val=0.9392 recal=0.9392 robust=0.9256  (cached) | ETA 155.2 min
+  [cifar]  94/147 LSQ     lr=0.004 wd=0.001 init=fp32                                            val=0.9390 recal=0.9378 robust=0.9271  (cached) | ETA 152.4 min
+  [cifar]  95/147 LSQ     lr=0.008 wd=0 init=fp32                                            val=0.9348 recal=0.9350 robust=0.9247  (cached) | ETA 149.5 min
+  [cifar]  96/147 LSQ     lr=0.008 wd=0.001 init=fp32                                            val=0.9376 recal=0.9382 robust=0.9234  (cached) | ETA 146.6 min
+  [cifar]  97/147 TWN_GN  lr=0.00025 wd=0 init=scratch {"p_max": 0.2}                           val=0.8946 recal=0.9016 robust=0.8555  | ETA 144.1 min
+  [cifar]  98/147 TWN_GN  lr=0.00025 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.8952 recal=0.9046 robust=0.8586  | ETA 141.6 min
+  [cifar]  99/147 TWN_GN  lr=0.0005 wd=0 init=scratch {"p_max": 0.2}                           val=0.9174 recal=0.9236 robust=0.8912  (cached) | ETA 138.7 min
+  [cifar] 100/147 TWN_GN  lr=0.0005 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9166 recal=0.9226 robust=0.8919  (cached) | ETA 135.8 min
+  [cifar] 101/147 TWN_GN  lr=0.001 wd=0 init=scratch {"p_max": 0.2}                           val=0.9276 recal=0.9302 robust=0.9082  (cached) | ETA 132.9 min
+  [cifar] 102/147 TWN_GN  lr=0.001 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9288 recal=0.9330 robust=0.9070  (cached) | ETA 130.0 min
+  [cifar] 103/147 TWN_GN  lr=0.002 wd=0 init=scratch {"p_max": 0.2}                           val=0.9358 recal=0.9368 robust=0.9203  (cached) | ETA 127.1 min
+  [cifar] 104/147 TWN_GN  lr=0.002 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9336 recal=0.9378 robust=0.9198  (cached) | ETA 124.2 min
+  [cifar] 105/147 TWN_GN  lr=0.004 wd=0 init=scratch {"p_max": 0.2}                           val=0.9336 recal=0.9340 robust=0.9247  (cached) | ETA 121.3 min
+  [cifar] 106/147 TWN_GN  lr=0.004 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9356 recal=0.9358 robust=0.9255  (cached) | ETA 118.4 min
+  [cifar] 107/147 TWN_GN  lr=0.008 wd=0 init=scratch {"p_max": 0.2}                           val=0.9332 recal=0.9338 robust=0.9250  (cached) | ETA 115.6 min
+  [cifar] 108/147 TWN_GN  lr=0.008 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.9322 recal=0.9336 robust=0.9211  (cached) | ETA 112.7 min
+  [cifar] 109/147 TWN_GN  lr=0.00025 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9396 recal=0.9414 robust=0.9261  | ETA 110.0 min
+  [cifar] 110/147 TWN_GN  lr=0.00025 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9380 recal=0.9384 robust=0.9264  | ETA 107.3 min
+  [cifar] 111/147 TWN_GN  lr=0.0005 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9392 recal=0.9410 robust=0.9260  (cached) | ETA 104.4 min
+  [cifar] 112/147 TWN_GN  lr=0.0005 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9394 recal=0.9408 robust=0.9275  (cached) | ETA 101.5 min
+  [cifar] 113/147 TWN_GN  lr=0.001 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9406 recal=0.9414 robust=0.9291  (cached) | ETA  98.6 min
+  [cifar] 114/147 TWN_GN  lr=0.001 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9388 recal=0.9408 robust=0.9276  (cached) | ETA  95.7 min
+  [cifar] 115/147 TWN_GN  lr=0.002 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9376 recal=0.9400 robust=0.9270  (cached) | ETA  92.8 min
+  [cifar] 116/147 TWN_GN  lr=0.002 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9392 recal=0.9400 robust=0.9273  (cached) | ETA  89.9 min
+  [cifar] 117/147 TWN_GN  lr=0.004 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9374 recal=0.9382 robust=0.9262  (cached) | ETA  87.0 min
+  [cifar] 118/147 TWN_GN  lr=0.004 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9380 recal=0.9388 robust=0.9286  (cached) | ETA  84.1 min
+  [cifar] 119/147 TWN_GN  lr=0.008 wd=0 init=fp32   {"p_max": 0.2}                           val=0.9354 recal=0.9384 robust=0.9230  (cached) | ETA  81.2 min
+  [cifar] 120/147 TWN_GN  lr=0.008 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.9378 recal=0.9390 robust=0.9254  (cached) | ETA  78.3 min
+  [cifar] 121/147 STL     lr=0.00025 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.8988 recal=0.9024 robust=0.8618  | ETA  75.5 min
+  [cifar] 122/147 STL     lr=0.00025 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.8998 recal=0.9040 robust=0.8669  | ETA  72.8 min
+  [cifar] 123/147 STL     lr=0.0005 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9210 recal=0.9248 robust=0.8949  (cached) | ETA  69.9 min
+  [cifar] 124/147 STL     lr=0.0005 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9202 recal=0.9226 robust=0.8907  (cached) | ETA  66.9 min
+  [cifar] 125/147 STL     lr=0.001 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9294 recal=0.9310 robust=0.9095  (cached) | ETA  64.0 min
+  [cifar] 126/147 STL     lr=0.001 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9298 recal=0.9336 robust=0.9128  (cached) | ETA  61.1 min
+  [cifar] 127/147 STL     lr=0.002 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9362 recal=0.9412 robust=0.9247  (cached) | ETA  58.2 min
+  [cifar] 128/147 STL     lr=0.002 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9330 recal=0.9350 robust=0.9219  (cached) | ETA  55.3 min
+  [cifar] 129/147 STL     lr=0.004 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9360 recal=0.9364 robust=0.9274  (cached) | ETA  52.4 min
+  [cifar] 130/147 STL     lr=0.004 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9348 recal=0.9358 robust=0.9245  (cached) | ETA  49.5 min
+  [cifar] 131/147 STL     lr=0.008 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9310 recal=0.9302 robust=0.9200  (cached) | ETA  46.6 min
+  [cifar] 132/147 STL     lr=0.008 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9330 recal=0.9334 robust=0.9225  (cached) | ETA  43.7 min
+  [cifar] 133/147 STL     lr=0.00025 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9362 recal=0.9378 robust=0.9252  | ETA  40.8 min
+  [cifar] 134/147 STL     lr=0.00025 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9382 recal=0.9382 robust=0.9262  | ETA  38.0 min
+  [cifar] 135/147 STL     lr=0.0005 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9398 recal=0.9402 robust=0.9263  (cached) | ETA  35.0 min
+  [cifar] 136/147 STL     lr=0.0005 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9378 recal=0.9400 robust=0.9266  (cached) | ETA  32.1 min
+  [cifar] 137/147 STL     lr=0.001 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9388 recal=0.9392 robust=0.9279  (cached) | ETA  29.2 min
+  [cifar] 138/147 STL     lr=0.001 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9394 recal=0.9376 robust=0.9284  (cached) | ETA  26.3 min
+  [cifar] 139/147 STL     lr=0.002 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9410 recal=0.9406 robust=0.9295  (cached) | ETA  23.4 min
+  [cifar] 140/147 STL     lr=0.002 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9394 recal=0.9406 robust=0.9275  (cached) | ETA  20.4 min
+  [cifar] 141/147 STL     lr=0.004 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9396 recal=0.9402 robust=0.9277  (cached) | ETA  17.5 min
+  [cifar] 142/147 STL     lr=0.004 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9368 recal=0.9358 robust=0.9267  (cached) | ETA  14.6 min
+  [cifar] 143/147 STL     lr=0.008 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9370 recal=0.9384 robust=0.9253  (cached) | ETA  11.7 min
+  [cifar] 144/147 STL     lr=0.008 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9418 recal=0.9424 robust=0.9289  (cached) | ETA   8.8 min
+  [cifar] 144/147 STL     lr=0.008 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.9418 recal=0.9424 robust=0.9289  (cached) | ETA   8.8 min
+  [cifar] 145/147 STL     lr=0.008 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": true} val=0.9372 recal=0.9384 robust=0.9262  (cached) | ETA   5.8 min
+  [cifar] 146/147 STL     lr=0.008 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": false, "masked_bwd": false} val=0.8670 recal=0.9380 robust=0.8850  (cached) | ETA   2.9 min
+  [cifar] 147/147 STL     lr=0.008 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": false, "masked_bwd": true} val=0.8692 recal=0.9394 robust=0.8883  (cached) | ETA   0.0 min
+
+------------------------------------------------------------------------------
+[radioml] loading data
+  [radioml]   1/147 FP32    lr=0.0005 wd=0 init=scratch                                          val=0.5337 recal=0.5334 robust=0.3165  (cached) | ETA   nan min
+  [radioml]   2/147 FP32    lr=0.0005 wd=0.001 init=scratch                                          val=0.5318 recal=0.5322 robust=0.3180  (cached) | ETA   nan min
+  [radioml]   3/147 FP32    lr=0.001 wd=0 init=scratch                                          val=0.5610 recal=0.5608 robust=0.3485  (cached) | ETA   nan min
+  [radioml]   4/147 FP32    lr=0.001 wd=0.001 init=scratch                                          val=0.5620 recal=0.5625 robust=0.3370  (cached) | ETA   nan min
+  [radioml]   5/147 FP32    lr=0.002 wd=0 init=scratch                                          val=0.5850 recal=0.5848 robust=0.3777  (cached) | ETA   nan min
+  [radioml]   6/147 FP32    lr=0.002 wd=0.001 init=scratch                                          val=0.5835 recal=0.5839 robust=0.3734  (cached) | ETA   nan min
+  [radioml]   7/147 FP32    lr=0.004 wd=0 init=scratch                                          val=0.5924 recal=0.5926 robust=0.4133  (cached) | ETA   nan min
+  [radioml]   8/147 FP32    lr=0.004 wd=0.001 init=scratch                                          val=0.5944 recal=0.5942 robust=0.4021  (cached) | ETA   nan min
+  [radioml]   9/147 FP32    lr=0.008 wd=0 init=scratch                                          val=0.5981 recal=0.5978 robust=0.4186  (cached) | ETA   nan min
+  [radioml]  10/147 FP32    lr=0.008 wd=0.001 init=scratch                                          val=0.5975 recal=0.5978 robust=0.4221  (cached) | ETA   nan min
+  [radioml]  11/147 FP32    lr=0.016 wd=0 init=scratch                                          val=0.6017 recal=0.6020 robust=0.4310  | ETA 350.5 min
+  [radioml]  12/147 FP32    lr=0.016 wd=0.001 init=scratch                                          val=0.6010 recal=0.6016 robust=0.4245  | ETA 345.3 min
+  [radioml]  13/147 FP32_DC lr=0.0005 wd=0 init=scratch {"p_max": 0.2}                           val=0.4673 recal=0.4975 robust=0.3639  (cached) | ETA 342.8 min
+  [radioml]  14/147 FP32_DC lr=0.0005 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.4684 recal=0.4968 robust=0.3627  (cached) | ETA 340.2 min
+  [radioml]  15/147 FP32_DC lr=0.001 wd=0 init=scratch {"p_max": 0.2}                           val=0.5098 recal=0.5294 robust=0.3878  (cached) | ETA 337.6 min
+  [radioml]  16/147 FP32_DC lr=0.001 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.5080 recal=0.5302 robust=0.3909  (cached) | ETA 335.1 min
+  [radioml]  17/147 FP32_DC lr=0.002 wd=0 init=scratch {"p_max": 0.2}                           val=0.5487 recal=0.5652 robust=0.4169  (cached) | ETA 332.5 min
+  [radioml]  18/147 FP32_DC lr=0.002 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.5499 recal=0.5645 robust=0.4216  (cached) | ETA 330.0 min
+  [radioml]  19/147 FP32_DC lr=0.004 wd=0 init=scratch {"p_max": 0.2}                           val=0.5730 recal=0.5860 robust=0.4385  (cached) | ETA 327.4 min
+  [radioml]  20/147 FP32_DC lr=0.004 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.5699 recal=0.5866 robust=0.4303  (cached) | ETA 324.9 min
+  [radioml]  21/147 FP32_DC lr=0.008 wd=0 init=scratch {"p_max": 0.2}                           val=0.5810 recal=0.5938 robust=0.4563  (cached) | ETA 322.3 min
+  [radioml]  22/147 FP32_DC lr=0.008 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.5863 recal=0.5938 robust=0.4580  (cached) | ETA 319.8 min
+  [radioml]  23/147 FP32_DC lr=0.016 wd=0 init=scratch {"p_max": 0.2}                           val=0.5832 recal=0.5950 robust=0.4659  | ETA 317.3 min
+  [radioml]  24/147 FP32_DC lr=0.016 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.5878 recal=0.5951 robust=0.4612  | ETA 314.8 min
+  [radioml]  25/147 TWN     lr=0.0005 wd=0 init=scratch                                          val=0.5239 recal=0.5239 robust=0.3527  (cached) | ETA 312.2 min
+  [radioml]  26/147 TWN     lr=0.0005 wd=0.001 init=scratch                                          val=0.5218 recal=0.5220 robust=0.3593  (cached) | ETA 309.7 min
+  [radioml]  27/147 TWN     lr=0.001 wd=0 init=scratch                                          val=0.5511 recal=0.5514 robust=0.3664  (cached) | ETA 307.1 min
+  [radioml]  28/147 TWN     lr=0.001 wd=0.001 init=scratch                                          val=0.5534 recal=0.5536 robust=0.3716  (cached) | ETA 304.6 min
+  [radioml]  29/147 TWN     lr=0.002 wd=0 init=scratch                                          val=0.5680 recal=0.5682 robust=0.3859  (cached) | ETA 302.0 min
+  [radioml]  30/147 TWN     lr=0.002 wd=0.001 init=scratch                                          val=0.5653 recal=0.5649 robust=0.3893  (cached) | ETA 299.4 min
+  [radioml]  31/147 TWN     lr=0.004 wd=0 init=scratch                                          val=0.5882 recal=0.5883 robust=0.3873  (cached) | ETA 296.9 min
+  [radioml]  32/147 TWN     lr=0.004 wd=0.001 init=scratch                                          val=0.5913 recal=0.5914 robust=0.3932  (cached) | ETA 294.3 min
+  [radioml]  33/147 TWN     lr=0.008 wd=0 init=scratch                                          val=0.5943 recal=0.5941 robust=0.4119  (cached) | ETA 291.8 min
+  [radioml]  34/147 TWN     lr=0.008 wd=0.001 init=scratch                                          val=0.5930 recal=0.5927 robust=0.4137  (cached) | ETA 289.2 min
+  [radioml]  35/147 TWN     lr=0.016 wd=0 init=scratch                                          val=0.5952 recal=0.5954 robust=0.4185  | ETA 299.2 min
+  [radioml]  36/147 TWN     lr=0.016 wd=0.001 init=scratch                                          val=0.5950 recal=0.5946 robust=0.4174  | ETA 305.0 min
+  [radioml]  37/147 TWN     lr=0.0005 wd=0 init=fp32                                            val=0.5899 recal=0.5902 robust=0.3949  (cached) | ETA 302.2 min
+  [radioml]  38/147 TWN     lr=0.0005 wd=0.001 init=fp32                                            val=0.5888 recal=0.5891 robust=0.3944  (cached) | ETA 299.5 min
+  [radioml]  39/147 TWN     lr=0.001 wd=0 init=fp32                                            val=0.5927 recal=0.5929 robust=0.4012  (cached) | ETA 296.7 min
+  [radioml]  40/147 TWN     lr=0.001 wd=0.001 init=fp32                                            val=0.5925 recal=0.5926 robust=0.4048  (cached) | ETA 294.0 min
+  [radioml]  41/147 TWN     lr=0.002 wd=0 init=fp32                                            val=0.5945 recal=0.5938 robust=0.4006  (cached) | ETA 291.2 min
+  [radioml]  42/147 TWN     lr=0.002 wd=0.001 init=fp32                                            val=0.5939 recal=0.5939 robust=0.4123  (cached) | ETA 288.5 min
+  [radioml]  43/147 TWN     lr=0.004 wd=0 init=fp32                                            val=0.5983 recal=0.5980 robust=0.4129  (cached) | ETA 285.7 min
+  [radioml]  44/147 TWN     lr=0.004 wd=0.001 init=fp32                                            val=0.5983 recal=0.5980 robust=0.4090  (cached) | ETA 283.0 min
+  [radioml]  45/147 TWN     lr=0.008 wd=0 init=fp32                                            val=0.6014 recal=0.6014 robust=0.4266  (cached) | ETA 280.2 min
+  [radioml]  46/147 TWN     lr=0.008 wd=0.001 init=fp32                                            val=0.6011 recal=0.6012 robust=0.4377  (cached) | ETA 277.5 min
+  [radioml]  47/147 TWN     lr=0.016 wd=0 init=fp32                                            val=0.6030 recal=0.6026 robust=0.4417  | ETA 280.3 min
+  [radioml]  48/147 TWN     lr=0.016 wd=0.001 init=fp32                                            val=0.6037 recal=0.6035 robust=0.4404  | ETA 281.9 min
+  [radioml]  49/147 TTQ     lr=0.0005 wd=0 init=scratch                                          val=0.5116 recal=0.5116 robust=0.3196  (cached) | ETA 279.0 min
+  [radioml]  50/147 TTQ     lr=0.0005 wd=0.001 init=scratch                                          val=0.5129 recal=0.5128 robust=0.3165  (cached) | ETA 276.2 min
+  [radioml]  51/147 TTQ     lr=0.001 wd=0 init=scratch                                          val=0.5305 recal=0.5301 robust=0.3321  (cached) | ETA 273.3 min
+  [radioml]  52/147 TTQ     lr=0.001 wd=0.001 init=scratch                                          val=0.5319 recal=0.5319 robust=0.3248  (cached) | ETA 270.5 min
+  [radioml]  53/147 TTQ     lr=0.002 wd=0 init=scratch                                          val=0.5513 recal=0.5513 robust=0.3227  (cached) | ETA 267.6 min
+  [radioml]  54/147 TTQ     lr=0.002 wd=0.001 init=scratch                                          val=0.5467 recal=0.5469 robust=0.3326  (cached) | ETA 264.8 min
+  [radioml]  55/147 TTQ     lr=0.004 wd=0 init=scratch                                          val=0.5689 recal=0.5696 robust=0.3541  (cached) | ETA 261.9 min
+  [radioml]  56/147 TTQ     lr=0.004 wd=0.001 init=scratch                                          val=0.5680 recal=0.5674 robust=0.3570  (cached) | ETA 259.1 min
+  [radioml]  57/147 TTQ     lr=0.008 wd=0 init=scratch                                          val=0.5793 recal=0.5796 robust=0.3735  (cached) | ETA 256.3 min
+  [radioml]  58/147 TTQ     lr=0.008 wd=0.001 init=scratch                                          val=0.5731 recal=0.5729 robust=0.3608  (cached) | ETA 253.4 min
+  [radioml]  59/147 TTQ     lr=0.016 wd=0 init=scratch                                          val=0.5866 recal=0.5864 robust=0.3654  | ETA 250.6 min
+  [radioml]  60/147 TTQ     lr=0.016 wd=0.001 init=scratch                                          val=0.5861 recal=0.5864 robust=0.3960  | ETA 247.8 min
+  [radioml]  61/147 TTQ     lr=0.0005 wd=0 init=fp32                                            val=0.5857 recal=0.5860 robust=0.3839  (cached) | ETA 244.9 min
+  [radioml]  62/147 TTQ     lr=0.0005 wd=0.001 init=fp32                                            val=0.5860 recal=0.5856 robust=0.3833  (cached) | ETA 242.1 min
+  [radioml]  63/147 TTQ     lr=0.001 wd=0 init=fp32                                            val=0.5886 recal=0.5884 robust=0.3835  (cached) | ETA 239.2 min
+  [radioml]  64/147 TTQ     lr=0.001 wd=0.001 init=fp32                                            val=0.5887 recal=0.5891 robust=0.3848  (cached) | ETA 236.4 min
+  [radioml]  65/147 TTQ     lr=0.002 wd=0 init=fp32                                            val=0.5900 recal=0.5902 robust=0.3833  (cached) | ETA 233.6 min
+  [radioml]  66/147 TTQ     lr=0.002 wd=0.001 init=fp32                                            val=0.5898 recal=0.5899 robust=0.3870  (cached) | ETA 230.7 min
+  [radioml]  67/147 TTQ     lr=0.004 wd=0 init=fp32                                            val=0.5919 recal=0.5919 robust=0.3845  (cached) | ETA 227.9 min
+  [radioml]  68/147 TTQ     lr=0.004 wd=0.001 init=fp32                                            val=0.5928 recal=0.5926 robust=0.3838  (cached) | ETA 225.0 min
+  [radioml]  69/147 TTQ     lr=0.008 wd=0 init=fp32                                            val=0.5945 recal=0.5946 robust=0.3821  (cached) | ETA 222.2 min
+  [radioml]  70/147 TTQ     lr=0.008 wd=0.001 init=fp32                                            val=0.5954 recal=0.5953 robust=0.3936  (cached) | ETA 219.3 min
+  [radioml]  71/147 TTQ     lr=0.016 wd=0 init=fp32                                            val=0.6006 recal=0.6004 robust=0.4253  | ETA 216.5 min
+  [radioml]  72/147 TTQ     lr=0.016 wd=0.001 init=fp32                                            val=0.6012 recal=0.6015 robust=0.4319  | ETA 213.6 min
+  [radioml]  73/147 LSQ     lr=0.0005 wd=0 init=scratch                                          val=0.5274 recal=0.5275 robust=0.3484  (cached) | ETA 210.8 min
+  [radioml]  74/147 LSQ     lr=0.0005 wd=0.001 init=scratch                                          val=0.5350 recal=0.5350 robust=0.3455  (cached) | ETA 207.9 min
+  [radioml]  75/147 LSQ     lr=0.001 wd=0 init=scratch                                          val=0.5597 recal=0.5603 robust=0.3546  (cached) | ETA 205.1 min
+  [radioml]  76/147 LSQ     lr=0.001 wd=0.001 init=scratch                                          val=0.5579 recal=0.5575 robust=0.3703  (cached) | ETA 202.2 min
+  [radioml]  77/147 LSQ     lr=0.002 wd=0 init=scratch                                          val=0.5720 recal=0.5716 robust=0.3910  (cached) | ETA 199.4 min
+  [radioml]  78/147 LSQ     lr=0.002 wd=0.001 init=scratch                                          val=0.5739 recal=0.5738 robust=0.3998  (cached) | ETA 196.5 min
+  [radioml]  79/147 LSQ     lr=0.004 wd=0 init=scratch                                          val=0.5866 recal=0.5862 robust=0.4155  (cached) | ETA 193.7 min
+  [radioml]  80/147 LSQ     lr=0.004 wd=0.001 init=scratch                                          val=0.5857 recal=0.5860 robust=0.3929  (cached) | ETA 190.9 min
+  [radioml]  81/147 LSQ     lr=0.008 wd=0 init=scratch                                          val=0.5914 recal=0.5911 robust=0.4076  (cached) | ETA 188.0 min
+  [radioml]  82/147 LSQ     lr=0.008 wd=0.001 init=scratch                                          val=0.5927 recal=0.5922 robust=0.4037  (cached) | ETA 185.2 min
+  [radioml]  83/147 LSQ     lr=0.016 wd=0 init=scratch                                          val=0.5932 recal=0.5936 robust=0.4126  | ETA 182.9 min
+  [radioml]  84/147 LSQ     lr=0.016 wd=0.001 init=scratch                                          val=0.5953 recal=0.5951 robust=0.3996  | ETA 180.5 min
+  [radioml]  85/147 LSQ     lr=0.0005 wd=0 init=fp32                                            val=0.5888 recal=0.5887 robust=0.3901  (cached) | ETA 177.6 min
+  [radioml]  86/147 LSQ     lr=0.0005 wd=0.001 init=fp32                                            val=0.5894 recal=0.5897 robust=0.3922  (cached) | ETA 174.8 min
+  [radioml]  87/147 LSQ     lr=0.001 wd=0 init=fp32                                            val=0.5924 recal=0.5923 robust=0.4050  (cached) | ETA 171.9 min
+  [radioml]  88/147 LSQ     lr=0.001 wd=0.001 init=fp32                                            val=0.5926 recal=0.5925 robust=0.4097  (cached) | ETA 169.0 min
+  [radioml]  89/147 LSQ     lr=0.002 wd=0 init=fp32                                            val=0.5944 recal=0.5947 robust=0.4099  (cached) | ETA 166.2 min
+  [radioml]  90/147 LSQ     lr=0.002 wd=0.001 init=fp32                                            val=0.5958 recal=0.5958 robust=0.4009  (cached) | ETA 163.3 min
+  [radioml]  91/147 LSQ     lr=0.004 wd=0 init=fp32                                            val=0.5977 recal=0.5975 robust=0.4150  (cached) | ETA 160.4 min
+  [radioml]  92/147 LSQ     lr=0.004 wd=0.001 init=fp32                                            val=0.5965 recal=0.5963 robust=0.4163  (cached) | ETA 157.6 min
+  [radioml]  93/147 LSQ     lr=0.008 wd=0 init=fp32                                            val=0.6000 recal=0.6001 robust=0.4176  (cached) | ETA 154.7 min
+  [radioml]  94/147 LSQ     lr=0.008 wd=0.001 init=fp32                                            val=0.6000 recal=0.6001 robust=0.4258  (cached) | ETA 151.8 min
+  [radioml]  95/147 LSQ     lr=0.016 wd=0 init=fp32                                            val=0.6025 recal=0.6028 robust=0.4375  | ETA 149.3 min
+  [radioml]  96/147 LSQ     lr=0.016 wd=0.001 init=fp32                                            val=0.6035 recal=0.6034 robust=0.4409  | ETA 146.7 min
+  [radioml]  97/147 TWN_GN  lr=0.0005 wd=0 init=scratch {"p_max": 0.2}                           val=0.4682 recal=0.4926 robust=0.3460  (cached) | ETA 143.8 min
+  [radioml]  98/147 TWN_GN  lr=0.0005 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.4673 recal=0.4922 robust=0.3490  (cached) | ETA 140.9 min
+  [radioml]  99/147 TWN_GN  lr=0.001 wd=0 init=scratch {"p_max": 0.2}                           val=0.5031 recal=0.5210 robust=0.3596  (cached) | ETA 138.1 min
+  [radioml] 100/147 TWN_GN  lr=0.001 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.4971 recal=0.5232 robust=0.3791  (cached) | ETA 135.2 min
+  [radioml] 101/147 TWN_GN  lr=0.002 wd=0 init=scratch {"p_max": 0.2}                           val=0.5307 recal=0.5511 robust=0.3960  (cached) | ETA 132.3 min
+  [radioml] 102/147 TWN_GN  lr=0.002 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.5282 recal=0.5477 robust=0.3915  (cached) | ETA 129.4 min
+  [radioml] 103/147 TWN_GN  lr=0.004 wd=0 init=scratch {"p_max": 0.2}                           val=0.5509 recal=0.5628 robust=0.4221  (cached) | ETA 126.5 min
+  [radioml] 104/147 TWN_GN  lr=0.004 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.5513 recal=0.5653 robust=0.4169  (cached) | ETA 123.7 min
+  [radioml] 105/147 TWN_GN  lr=0.008 wd=0 init=scratch {"p_max": 0.2}                           val=0.5547 recal=0.5737 robust=0.4337  (cached) | ETA 120.8 min
+  [radioml] 106/147 TWN_GN  lr=0.008 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.5580 recal=0.5670 robust=0.4236  (cached) | ETA 117.9 min
+  [radioml] 107/147 TWN_GN  lr=0.016 wd=0 init=scratch {"p_max": 0.2}                           val=0.5702 recal=0.5804 robust=0.4359  | ETA 115.8 min
+  [radioml] 108/147 TWN_GN  lr=0.016 wd=0.001 init=scratch {"p_max": 0.2}                           val=0.5662 recal=0.5807 robust=0.4381  | ETA 113.7 min
+  [radioml] 109/147 TWN_GN  lr=0.0005 wd=0 init=fp32   {"p_max": 0.2}                           val=0.5345 recal=0.5675 robust=0.4003  (cached) | ETA 110.7 min
+  [radioml] 110/147 TWN_GN  lr=0.0005 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.5306 recal=0.5675 robust=0.3969  (cached) | ETA 107.8 min
+  [radioml] 111/147 TWN_GN  lr=0.001 wd=0 init=fp32   {"p_max": 0.2}                           val=0.5423 recal=0.5761 robust=0.4138  (cached) | ETA 104.9 min
+  [radioml] 112/147 TWN_GN  lr=0.001 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.5447 recal=0.5752 robust=0.4170  (cached) | ETA 102.0 min
+  [radioml] 113/147 TWN_GN  lr=0.002 wd=0 init=fp32   {"p_max": 0.2}                           val=0.5619 recal=0.5820 robust=0.4314  (cached) | ETA  99.1 min
+  [radioml] 114/147 TWN_GN  lr=0.002 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.5589 recal=0.5819 robust=0.4309  (cached) | ETA  96.2 min
+  [radioml] 115/147 TWN_GN  lr=0.004 wd=0 init=fp32   {"p_max": 0.2}                           val=0.5676 recal=0.5863 robust=0.4524  (cached) | ETA  93.3 min
+  [radioml] 116/147 TWN_GN  lr=0.004 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.5670 recal=0.5850 robust=0.4375  (cached) | ETA  90.3 min
+  [radioml] 117/147 TWN_GN  lr=0.008 wd=0 init=fp32   {"p_max": 0.2}                           val=0.5738 recal=0.5889 robust=0.4519  (cached) | ETA  87.4 min
+  [radioml] 118/147 TWN_GN  lr=0.008 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.5744 recal=0.5889 robust=0.4545  (cached) | ETA  84.5 min
+  [radioml] 119/147 TWN_GN  lr=0.016 wd=0 init=fp32   {"p_max": 0.2}                           val=0.5812 recal=0.5933 robust=0.4570  | ETA  82.1 min
+  [radioml] 120/147 TWN_GN  lr=0.016 wd=0.001 init=fp32   {"p_max": 0.2}                           val=0.5811 recal=0.5935 robust=0.4445  | ETA  79.6 min
+  [radioml] 121/147 STL     lr=0.0005 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.4719 recal=0.4914 robust=0.3409  (cached) | ETA  76.7 min
+  [radioml] 122/147 STL     lr=0.0005 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.4753 recal=0.4913 robust=0.3463  (cached) | ETA  73.7 min
+  [radioml] 123/147 STL     lr=0.001 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5031 recal=0.5199 robust=0.3762  (cached) | ETA  70.8 min
+  [radioml] 124/147 STL     lr=0.001 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5078 recal=0.5187 robust=0.3771  (cached) | ETA  67.8 min
+  [radioml] 125/147 STL     lr=0.002 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5422 recal=0.5494 robust=0.4016  (cached) | ETA  64.9 min
+  [radioml] 126/147 STL     lr=0.002 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5326 recal=0.5458 robust=0.4056  (cached) | ETA  61.9 min
+  [radioml] 127/147 STL     lr=0.004 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5550 recal=0.5640 robust=0.4122  (cached) | ETA  59.0 min
+  [radioml] 128/147 STL     lr=0.004 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5524 recal=0.5656 robust=0.4134  (cached) | ETA  56.0 min
+  [radioml] 129/147 STL     lr=0.008 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5626 recal=0.5738 robust=0.4204  (cached) | ETA  53.1 min
+  [radioml] 130/147 STL     lr=0.008 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5639 recal=0.5686 robust=0.4174  (cached) | ETA  50.1 min
+  [radioml] 131/147 STL     lr=0.016 wd=0 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5724 recal=0.5815 robust=0.4254  | ETA  47.5 min
+  [radioml] 132/147 STL     lr=0.016 wd=0.001 init=scratch {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5764 recal=0.5826 robust=0.4340  | ETA  44.7 min
+  [radioml] 133/147 STL     lr=0.0005 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5362 recal=0.5670 robust=0.3979  (cached) | ETA  41.7 min
+  [radioml] 134/147 STL     lr=0.0005 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5364 recal=0.5674 robust=0.4000  (cached) | ETA  38.8 min
+  [radioml] 135/147 STL     lr=0.001 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5447 recal=0.5749 robust=0.4112  (cached) | ETA  35.8 min
+  [radioml] 136/147 STL     lr=0.001 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5465 recal=0.5752 robust=0.4146  (cached) | ETA  32.8 min
+  [radioml] 137/147 STL     lr=0.002 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5597 recal=0.5818 robust=0.4193  (cached) | ETA  29.8 min
+  [radioml] 138/147 STL     lr=0.002 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5591 recal=0.5818 robust=0.4263  (cached) | ETA  26.8 min
+  [radioml] 139/147 STL     lr=0.004 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5682 recal=0.5861 robust=0.4402  (cached) | ETA  23.9 min
+  [radioml] 140/147 STL     lr=0.004 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5654 recal=0.5861 robust=0.4366  (cached) | ETA  20.9 min
+  [radioml] 141/147 STL     lr=0.008 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5662 recal=0.5906 robust=0.4453  (cached) | ETA  17.9 min
+  [radioml] 142/147 STL     lr=0.008 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5650 recal=0.5895 robust=0.4441  (cached) | ETA  14.9 min
+  [radioml] 143/147 STL     lr=0.016 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5766 recal=0.5948 robust=0.4498  | ETA  12.0 min
+  [radioml] 144/147 STL     lr=0.016 wd=0.001 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5730 recal=0.5944 robust=0.4641  | ETA   9.0 min
+  [radioml] 144/147 STL     lr=0.016 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": false} val=0.5766 recal=0.5948 robust=0.4498  (cached) | ETA   9.0 min
+  [radioml] 145/147 STL     lr=0.016 wd=0 init=fp32   {"p_max": 0.2, "rescale": true, "masked_bwd": true} val=0.5788 recal=0.5932 robust=0.4621  | ETA   6.0 min
+  [radioml] 146/147 STL     lr=0.016 wd=0 init=fp32   {"p_max": 0.2, "rescale": false, "masked_bwd": false} val=0.0713 recal=0.5932 robust=0.0860  | ETA   3.0 min
+  [radioml] 147/147 STL     lr=0.016 wd=0 init=fp32   {"p_max": 0.2, "rescale": false, "masked_bwd": true} val=0.0765 recal=0.5917 robust=0.0890  | ETA   0.0 min
+
+==============================================================================
+BEST CONFIGURATIONS (validation, final epoch)
+==============================================================================
+
+[fashion]  epochs = 30
+  (val = no recalibration; val_rc, robust and saz columns = after clean BN recalibration)
+  arm           lr      wd    init     val  val_rc  robust   saz1%   saz5%  saz10% sparsity
+  FP32       2e-02   1e-03 scratch  0.9448  0.9438  0.9388  0.9437  0.9391  0.9287    0.000
+  FP32_DC    8e-03   0e+00 scratch  0.9474  0.9472  0.9427  0.9472  0.9440  0.9323    0.000
+  TWN        8e-03   1e-03 scratch  0.9448  0.9448  0.9389  0.9443  0.9385  0.9279    0.448
+  TTQ        8e-03   1e-03    fp32  0.9440  0.9436  0.9344  0.9413  0.9353  0.9173    0.075
+  LSQ        4e-03   0e+00 scratch  0.9440  0.9440  0.9348  0.9415  0.9367  0.9171    0.439
+  TWN_GN     8e-03   0e+00    fp32  0.9452  0.9454  0.9405  0.9447  0.9399  0.9318    0.445
+  STL        8e-03   1e-03 scratch  0.9448  0.9474  0.9409  0.9461  0.9398  0.9305    0.448
+  STL variants (tuned lr/wd/init, p_max = 0.20):
+    rescale=True  masked_bwd=False | val 0.9448 (recal 0.9474) | robust 0.9389 (recal 0.9409)
+    rescale=True  masked_bwd=True  | val 0.9424 (recal 0.9450) | robust 0.9364 (recal 0.9392)
+    rescale=False masked_bwd=False | val 0.9304 (recal 0.9454) | robust 0.9316 (recal 0.9410)
+    rescale=False masked_bwd=True  | val 0.9252 (recal 0.9464) | robust 0.9296 (recal 0.9409)
+  STL variant used (fixed): rescale=True masked_bwd=False
+  FP32 - TWN clean validation gap (recalibrated): -0.10 points
+  arms whose best lr is at a grid edge: FP32
+
+[cifar]  epochs = 60
+  (val = no recalibration; val_rc, robust and saz columns = after clean BN recalibration)
+  arm           lr      wd    init     val  val_rc  robust   saz1%   saz5%  saz10% sparsity
+  FP32       4e-03   0e+00 scratch  0.9390  0.9392  0.9278  0.9369  0.9273  0.9079    0.000
+  FP32_DC    4e-03   0e+00 scratch  0.9388  0.9392  0.9293  0.9385  0.9325  0.9069    0.000
+  TWN        1e-03   1e-03    fp32  0.9430  0.9434  0.9289  0.9401  0.9287  0.9035    0.437
+  TTQ        5e-04   1e-03    fp32  0.9418  0.9420  0.9260  0.9371  0.9261  0.8987    0.207
+  LSQ        4e-03   0e+00    fp32  0.9392  0.9392  0.9258  0.9380  0.9267  0.8993    0.622
+  TWN_GN     3e-04   0e+00    fp32  0.9396  0.9414  0.9280  0.9396  0.9270  0.9042    0.435
+  STL        8e-03   1e-03    fp32  0.9418  0.9424  0.9306  0.9400  0.9319  0.9083    0.440
+  STL variants (tuned lr/wd/init, p_max = 0.20):
+    rescale=True  masked_bwd=False | val 0.9418 (recal 0.9424) | robust 0.9289 (recal 0.9306)
+    rescale=True  masked_bwd=True  | val 0.9372 (recal 0.9384) | robust 0.9262 (recal 0.9283)
+    rescale=False masked_bwd=False | val 0.8670 (recal 0.9380) | robust 0.8850 (recal 0.9268)
+    rescale=False masked_bwd=True  | val 0.8692 (recal 0.9394) | robust 0.8883 (recal 0.9285)
+  STL variant used (fixed): rescale=True masked_bwd=False
+  FP32 - TWN clean validation gap (recalibrated): -0.42 points
+  arms whose best lr is at a grid edge: TWN_GN, STL
+
+[radioml]  epochs = 15
+  (val = no recalibration; val_rc, robust and saz columns = after clean BN recalibration)
+  arm           lr      wd    init     val  val_rc  robust   saz1%   saz5%  saz10% sparsity
+  FP32       2e-02   0e+00 scratch  0.6017  0.6020  0.4313  0.5853  0.3840  0.1537    0.000
+  FP32_DC    2e-02   1e-03 scratch  0.5878  0.5951  0.4698  0.5902  0.4751  0.2191    0.000
+  TWN        2e-02   1e-03    fp32  0.6037  0.6035  0.4400  0.5914  0.4197  0.1452    0.481
+  TTQ        2e-02   1e-03    fp32  0.6012  0.6015  0.4319  0.5852  0.3996  0.1412    0.241
+  LSQ        2e-02   1e-03    fp32  0.6035  0.6034  0.4408  0.5895  0.4157  0.1547    0.411
+  TWN_GN     2e-02   1e-03    fp32  0.5811  0.5935  0.4693  0.5847  0.4922  0.2068    0.503
+  STL        2e-02   0e+00    fp32  0.5766  0.5948  0.4754  0.5876  0.4985  0.2208    0.486
+  STL variants (tuned lr/wd/init, p_max = 0.20):
+    rescale=True  masked_bwd=False | val 0.5766 (recal 0.5948) | robust 0.4498 (recal 0.4754)
+    rescale=True  masked_bwd=True  | val 0.5788 (recal 0.5932) | robust 0.4621 (recal 0.4805)
+    rescale=False masked_bwd=False | val 0.0713 (recal 0.5932) | robust 0.0860 (recal 0.4708)
+    rescale=False masked_bwd=True  | val 0.0765 (recal 0.5917) | robust 0.0890 (recal 0.4698)
+  STL variant used (fixed): rescale=True masked_bwd=False
+  FP32 - TWN clean validation gap (recalibrated): -0.15 points
+  arms whose best lr is at a grid edge: FP32, FP32_DC, TWN, TTQ, LSQ, TWN_GN, STL
+
+Total time 2.79 h
+Saved: C:/STL_Revision\stage1\best_configs.json, summary.csv, report.txt

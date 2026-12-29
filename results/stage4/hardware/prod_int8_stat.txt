@@ -1,0 +1,80 @@
+
+5. Printing statistics.
+
+=== prod_int8 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      379 wires
+      408 wire bits
+        3 public wires
+       32 public wire bits
+        3 ports
+       32 port bits
+      392 cells
+       10   $_ANDNOT_
+       67   $_AND_
+        4   $_MUX_
+      171   $_NAND_
+        5   $_ORNOT_
+        9   $_OR_
+       17   $_XNOR_
+      109   $_XOR_
+
+6. Printing statistics.
+
+=== prod_int8 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      379 wires
+      408 wire bits
+        3 public wires
+       32 public wire bits
+        3 ports
+       32 port bits
+      392 cells
+       10   $_ANDNOT_
+       67   $_AND_
+        4   $_MUX_
+      171   $_NAND_
+        5   $_ORNOT_
+        9   $_OR_
+       17   $_XNOR_
+      109   $_XOR_
+
+   Estimated number of transistors:       2790
+
+7. Executing LTP pass (find longest path).
+
+Longest topological path in prod_int8 (length=29):
+    0: \a [3]
+    1: $abc$1027$new_n36 (via $abc$1027$blif$1027$3)
+    2: $abc$1027$new_n171 (via $abc$1027$blif$1027$138)
+    3: $abc$1027$new_n172 (via $abc$1027$blif$1027$139)
+    4: $abc$1027$new_n173 (via $abc$1027$blif$1027$140)
+    5: $abc$1027$new_n176 (via $abc$1027$blif$1027$143)
+    6: $abc$1027$new_n181 (via $abc$1027$blif$1027$148)
+    7: $abc$1027$new_n182 (via $abc$1027$blif$1027$149)
+    8: $abc$1027$new_n185 (via $abc$1027$blif$1027$152)
+    9: $abc$1027$new_n205 (via $abc$1027$blif$1027$172)
+   10: $abc$1027$new_n216 (via $abc$1027$blif$1027$183)
+   11: $abc$1027$new_n217 (via $abc$1027$blif$1027$184)
+   12: $abc$1027$new_n218 (via $abc$1027$blif$1027$185)
+   13: $abc$1027$new_n219 (via $abc$1027$blif$1027$186)
+   14: $abc$1027$new_n220 (via $abc$1027$blif$1027$187)
+   15: $abc$1027$new_n221 (via $abc$1027$blif$1027$188)
+   16: $abc$1027$new_n222 (via $abc$1027$blif$1027$189)
+   17: $abc$1027$new_n223 (via $abc$1027$blif$1027$190)
+   18: $abc$1027$new_n263 (via $abc$1027$blif$1027$230)
+   19: $abc$1027$new_n375 (via $abc$1027$blif$1027$342)
+   20: $abc$1027$new_n377 (via $abc$1027$blif$1027$344)
+   21: $abc$1027$new_n378 (via $abc$1027$blif$1027$345)
+   22: $abc$1027$new_n380 (via $abc$1027$blif$1027$347)
+   23: $abc$1027$new_n381 (via $abc$1027$blif$1027$348)
+   24: $abc$1027$new_n383 (via $abc$1027$blif$1027$350)
+   25: $abc$1027$new_n384 (via $abc$1027$blif$1027$351)
+   26: $abc$1027$new_n386 (via $abc$1027$blif$1027$353)
+   27: $abc$1027$new_n387 (via $abc$1027$blif$1027$354)
+   28: $abc$1027$new_n403 (via $abc$1027$blif$1027$370)
+   29: \p [15] (via $abc$1027$blif$1027$382)

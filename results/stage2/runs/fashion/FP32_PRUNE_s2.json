@@ -1,0 +1,72 @@
+{
+ "dataset": "fashion",
+ "tag": "FP32_PRUNE",
+ "arm": "FP32_PRUNE",
+ "seed": 2,
+ "lr": 0.0016,
+ "wd": 0.001,
+ "init": "fp32_seed_model",
+ "p_max": 0.0,
+ "layer_overrides": {},
+ "epochs": 6,
+ "diverged": false,
+ "curve": [
+  {
+   "epoch": 1,
+   "p": 0.0,
+   "train_loss": 0.00037,
+   "val_acc": 0.9372
+  },
+  {
+   "epoch": 2,
+   "p": 0.0,
+   "train_loss": 0.00059,
+   "val_acc": 0.9404
+  },
+  {
+   "epoch": 3,
+   "p": 0.0,
+   "train_loss": 9e-05,
+   "val_acc": 0.9396
+  },
+  {
+   "epoch": 4,
+   "p": 0.0,
+   "train_loss": 6e-05,
+   "val_acc": 0.9398
+  },
+  {
+   "epoch": 5,
+   "p": 0.0,
+   "train_loss": 6e-05,
+   "val_acc": 0.9402
+  },
+  {
+   "epoch": 6,
+   "p": 0.0,
+   "train_loss": 4e-05,
+   "val_acc": 0.94
+  }
+ ],
+ "target_sparsity": {
+  "conv2": 0.4538,
+  "conv3": 0.4389,
+  "conv4": 0.4405,
+  "fc1": 0.4511
+ },
+ "val_acc_after_prune_before_ft": 0.9368,
+ "all_zero_layers_any_epoch": [],
+ "val_acc_raw": 0.94,
+ "test_acc_raw": 0.9347,
+ "val_acc": 0.9402,
+ "test_acc": 0.9337,
+ "sparsity": {
+  "conv2": 0.4538,
+  "conv3": 0.4389,
+  "conv4": 0.4405,
+  "fc1": 0.4511
+ },
+ "mean_sparsity": 0.4461,
+ "all_zero_layers_final": [],
+ "seconds": 6.7
+}

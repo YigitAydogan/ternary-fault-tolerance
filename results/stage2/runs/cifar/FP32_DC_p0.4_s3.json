@@ -1,0 +1,392 @@
+{
+ "dataset": "cifar",
+ "tag": "FP32_DC_p0.4",
+ "arm": "FP32_DC",
+ "seed": 3,
+ "lr": 0.004,
+ "wd": 0.0,
+ "init": "scratch",
+ "p_max": 0.4,
+ "layer_overrides": {},
+ "epochs": 60,
+ "diverged": false,
+ "curve": [
+  {
+   "epoch": 1,
+   "p": 0.0,
+   "train_loss": 1.57068,
+   "val_acc": 0.5812
+  },
+  {
+   "epoch": 2,
+   "p": 0.0,
+   "train_loss": 0.89875,
+   "val_acc": 0.6288
+  },
+  {
+   "epoch": 3,
+   "p": 0.0,
+   "train_loss": 0.69652,
+   "val_acc": 0.7142
+  },
+  {
+   "epoch": 4,
+   "p": 0.0,
+   "train_loss": 0.55594,
+   "val_acc": 0.7906
+  },
+  {
+   "epoch": 5,
+   "p": 0.0,
+   "train_loss": 0.46213,
+   "val_acc": 0.8326
+  },
+  {
+   "epoch": 6,
+   "p": 0.0,
+   "train_loss": 0.39118,
+   "val_acc": 0.8342
+  },
+  {
+   "epoch": 7,
+   "p": 0.0103,
+   "train_loss": 0.3531,
+   "val_acc": 0.79
+  },
+  {
+   "epoch": 8,
+   "p": 0.0205,
+   "train_loss": 0.31463,
+   "val_acc": 0.7652
+  },
+  {
+   "epoch": 9,
+   "p": 0.0308,
+   "train_loss": 0.27275,
+   "val_acc": 0.8346
+  },
+  {
+   "epoch": 10,
+   "p": 0.041,
+   "train_loss": 0.25214,
+   "val_acc": 0.7718
+  },
+  {
+   "epoch": 11,
+   "p": 0.0513,
+   "train_loss": 0.22411,
+   "val_acc": 0.8206
+  },
+  {
+   "epoch": 12,
+   "p": 0.0615,
+   "train_loss": 0.20332,
+   "val_acc": 0.8738
+  },
+  {
+   "epoch": 13,
+   "p": 0.0718,
+   "train_loss": 0.1831,
+   "val_acc": 0.8694
+  },
+  {
+   "epoch": 14,
+   "p": 0.0821,
+   "train_loss": 0.16882,
+   "val_acc": 0.8698
+  },
+  {
+   "epoch": 15,
+   "p": 0.0923,
+   "train_loss": 0.15039,
+   "val_acc": 0.8888
+  },
+  {
+   "epoch": 16,
+   "p": 0.1026,
+   "train_loss": 0.14041,
+   "val_acc": 0.8974
+  },
+  {
+   "epoch": 17,
+   "p": 0.1128,
+   "train_loss": 0.13029,
+   "val_acc": 0.8972
+  },
+  {
+   "epoch": 18,
+   "p": 0.1231,
+   "train_loss": 0.11202,
+   "val_acc": 0.891
+  },
+  {
+   "epoch": 19,
+   "p": 0.1333,
+   "train_loss": 0.11361,
+   "val_acc": 0.8986
+  },
+  {
+   "epoch": 20,
+   "p": 0.1436,
+   "train_loss": 0.10359,
+   "val_acc": 0.9048
+  },
+  {
+   "epoch": 21,
+   "p": 0.1538,
+   "train_loss": 0.09462,
+   "val_acc": 0.9052
+  },
+  {
+   "epoch": 22,
+   "p": 0.1641,
+   "train_loss": 0.08585,
+   "val_acc": 0.9068
+  },
+  {
+   "epoch": 23,
+   "p": 0.1744,
+   "train_loss": 0.08,
+   "val_acc": 0.9086
+  },
+  {
+   "epoch": 24,
+   "p": 0.1846,
+   "train_loss": 0.07726,
+   "val_acc": 0.917
+  },
+  {
+   "epoch": 25,
+   "p": 0.1949,
+   "train_loss": 0.07166,
+   "val_acc": 0.9096
+  },
+  {
+   "epoch": 26,
+   "p": 0.2051,
+   "train_loss": 0.06868,
+   "val_acc": 0.9178
+  },
+  {
+   "epoch": 27,
+   "p": 0.2154,
+   "train_loss": 0.0618,
+   "val_acc": 0.913
+  },
+  {
+   "epoch": 28,
+   "p": 0.2256,
+   "train_loss": 0.06042,
+   "val_acc": 0.9204
+  },
+  {
+   "epoch": 29,
+   "p": 0.2359,
+   "train_loss": 0.05799,
+   "val_acc": 0.9156
+  },
+  {
+   "epoch": 30,
+   "p": 0.2462,
+   "train_loss": 0.0505,
+   "val_acc": 0.918
+  },
+  {
+   "epoch": 31,
+   "p": 0.2564,
+   "train_loss": 0.04679,
+   "val_acc": 0.9168
+  },
+  {
+   "epoch": 32,
+   "p": 0.2667,
+   "train_loss": 0.04813,
+   "val_acc": 0.9226
+  },
+  {
+   "epoch": 33,
+   "p": 0.2769,
+   "train_loss": 0.04617,
+   "val_acc": 0.9206
+  },
+  {
+   "epoch": 34,
+   "p": 0.2872,
+   "train_loss": 0.04273,
+   "val_acc": 0.9182
+  },
+  {
+   "epoch": 35,
+   "p": 0.2974,
+   "train_loss": 0.03999,
+   "val_acc": 0.926
+  },
+  {
+   "epoch": 36,
+   "p": 0.3077,
+   "train_loss": 0.04183,
+   "val_acc": 0.9242
+  },
+  {
+   "epoch": 37,
+   "p": 0.3179,
+   "train_loss": 0.04093,
+   "val_acc": 0.9282
+  },
+  {
+   "epoch": 38,
+   "p": 0.3282,
+   "train_loss": 0.03773,
+   "val_acc": 0.926
+  },
+  {
+   "epoch": 39,
+   "p": 0.3385,
+   "train_loss": 0.03531,
+   "val_acc": 0.9274
+  },
+  {
+   "epoch": 40,
+   "p": 0.3487,
+   "train_loss": 0.03586,
+   "val_acc": 0.9278
+  },
+  {
+   "epoch": 41,
+   "p": 0.359,
+   "train_loss": 0.03568,
+   "val_acc": 0.9298
+  },
+  {
+   "epoch": 42,
+   "p": 0.3692,
+   "train_loss": 0.03423,
+   "val_acc": 0.928
+  },
+  {
+   "epoch": 43,
+   "p": 0.3795,
+   "train_loss": 0.03319,
+   "val_acc": 0.93
+  },
+  {
+   "epoch": 44,
+   "p": 0.3897,
+   "train_loss": 0.03149,
+   "val_acc": 0.932
+  },
+  {
+   "epoch": 45,
+   "p": 0.4,
+   "train_loss": 0.03271,
+   "val_acc": 0.9314
+  },
+  {
+   "epoch": 46,
+   "p": 0.4,
+   "train_loss": 0.03271,
+   "val_acc": 0.9334
+  },
+  {
+   "epoch": 47,
+   "p": 0.4,
+   "train_loss": 0.03128,
+   "val_acc": 0.9318
+  },
+  {
+   "epoch": 48,
+   "p": 0.4,
+   "train_loss": 0.02772,
+   "val_acc": 0.9346
+  },
+  {
+   "epoch": 49,
+   "p": 0.4,
+   "train_loss": 0.02786,
+   "val_acc": 0.9354
+  },
+  {
+   "epoch": 50,
+   "p": 0.4,
+   "train_loss": 0.02457,
+   "val_acc": 0.9324
+  },
+  {
+   "epoch": 51,
+   "p": 0.4,
+   "train_loss": 0.02395,
+   "val_acc": 0.9332
+  },
+  {
+   "epoch": 52,
+   "p": 0.4,
+   "train_loss": 0.02332,
+   "val_acc": 0.9362
+  },
+  {
+   "epoch": 53,
+   "p": 0.4,
+   "train_loss": 0.02198,
+   "val_acc": 0.935
+  },
+  {
+   "epoch": 54,
+   "p": 0.4,
+   "train_loss": 0.02243,
+   "val_acc": 0.9348
+  },
+  {
+   "epoch": 55,
+   "p": 0.4,
+   "train_loss": 0.02069,
+   "val_acc": 0.9368
+  },
+  {
+   "epoch": 56,
+   "p": 0.4,
+   "train_loss": 0.02155,
+   "val_acc": 0.9372
+  },
+  {
+   "epoch": 57,
+   "p": 0.4,
+   "train_loss": 0.02061,
+   "val_acc": 0.935
+  },
+  {
+   "epoch": 58,
+   "p": 0.4,
+   "train_loss": 0.02126,
+   "val_acc": 0.9352
+  },
+  {
+   "epoch": 59,
+   "p": 0.4,
+   "train_loss": 0.02045,
+   "val_acc": 0.937
+  },
+  {
+   "epoch": 60,
+   "p": 0.4,
+   "train_loss": 0.02015,
+   "val_acc": 0.9362
+  }
+ ],
+ "all_zero_layers_any_epoch": [],
+ "val_acc_raw": 0.9362,
+ "test_acc_raw": 0.9334,
+ "val_acc": 0.9376,
+ "test_acc": 0.9355,
+ "sparsity": {
+  "layer1.0.0": 0.0,
+  "res1.0.0": 0.0,
+  "res1.1.0": 0.0,
+  "layer2.0.0": 0.0,
+  "layer3.0.0": 0.0,
+  "res3.0.0": 0.0,
+  "res3.1.0": 0.0
+ },
+ "mean_sparsity": 0.0,
+ "all_zero_layers_final": [],
+ "seconds": 166.1
+}

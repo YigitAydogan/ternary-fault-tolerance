@@ -1,0 +1,64 @@
+dataset,BER,model,contrast,diff,p,n,p_holm
+Fashion-MNIST,0.0001,FP32,INT8 minus IEEE-754 FP32,0.8365 +/- 0.0016,<0.001,5,<0.001
+Fashion-MNIST,0.0001,FP32,range-clipped FP32 minus IEEE-754 FP32,0.8365 +/- 0.0019,<0.001,5,<0.001
+Fashion-MNIST,0.0001,FP32,INT8 minus range-clipped FP32,0.0000 +/- 0.0004,0.930,5,1.000
+Fashion-MNIST,0.0001,"FP32 DropConnect, p = 0.2",INT8 minus IEEE-754 FP32,0.8388 +/- 0.0018,<0.001,5,<0.001
+Fashion-MNIST,0.0001,TWN,2-bit sign-magnitude minus 2-bit two's complement,-0.0001 +/- 0.0003,0.412,5,1.000
+Fashion-MNIST,0.0001,"STL, p = 0.2",2-bit sign-magnitude minus 2-bit two's complement,0.0001 +/- 0.0001,0.249,5,0.996
+Fashion-MNIST,0.0001,LSQ,2-bit sign-magnitude minus 2-bit two's complement,0.0000 +/- 0.0002,0.960,5,1.000
+Fashion-MNIST,0.001,FP32,INT8 minus IEEE-754 FP32,0.8361 +/- 0.0017,<0.001,5,<0.001
+Fashion-MNIST,0.001,FP32,range-clipped FP32 minus IEEE-754 FP32,0.8352 +/- 0.0018,<0.001,5,<0.001
+Fashion-MNIST,0.001,FP32,INT8 minus range-clipped FP32,0.0010 +/- 0.0005,0.005,5,0.043
+Fashion-MNIST,0.001,"FP32 DropConnect, p = 0.2",INT8 minus IEEE-754 FP32,0.8385 +/- 0.0019,<0.001,5,<0.001
+Fashion-MNIST,0.001,TWN,2-bit sign-magnitude minus 2-bit two's complement,0.0003 +/- 0.0005,0.190,5,0.949
+Fashion-MNIST,0.001,"STL, p = 0.2",2-bit sign-magnitude minus 2-bit two's complement,0.0004 +/- 0.0005,0.123,5,0.738
+Fashion-MNIST,0.001,LSQ,2-bit sign-magnitude minus 2-bit two's complement,0.0004 +/- 0.0006,0.101,5,0.710
+Fashion-MNIST,0.01,FP32,INT8 minus IEEE-754 FP32,0.8319 +/- 0.0019,<0.001,5,<0.001
+Fashion-MNIST,0.01,FP32,range-clipped FP32 minus IEEE-754 FP32,0.8207 +/- 0.0036,<0.001,5,<0.001
+Fashion-MNIST,0.01,FP32,INT8 minus range-clipped FP32,0.0111 +/- 0.0024,<0.001,5,0.002
+Fashion-MNIST,0.01,"FP32 DropConnect, p = 0.2",INT8 minus IEEE-754 FP32,0.8353 +/- 0.0014,<0.001,5,<0.001
+Fashion-MNIST,0.01,TWN,2-bit sign-magnitude minus 2-bit two's complement,0.0060 +/- 0.0023,0.002,5,0.018
+Fashion-MNIST,0.01,"STL, p = 0.2",2-bit sign-magnitude minus 2-bit two's complement,0.0054 +/- 0.0012,<0.001,5,0.002
+Fashion-MNIST,0.01,LSQ,2-bit sign-magnitude minus 2-bit two's complement,0.0086 +/- 0.0038,0.003,5,0.030
+CIFAR-10,0.0001,FP32,INT8 minus IEEE-754 FP32,0.8323 +/- 0.0007,<0.001,5,<0.001
+CIFAR-10,0.0001,FP32,range-clipped FP32 minus IEEE-754 FP32,0.8322 +/- 0.0005,<0.001,5,<0.001
+CIFAR-10,0.0001,FP32,INT8 minus range-clipped FP32,0.0001 +/- 0.0005,0.633,5,1.000
+CIFAR-10,0.0001,"FP32 DropConnect, p = 0.2",INT8 minus IEEE-754 FP32,0.8338 +/- 0.0013,<0.001,5,<0.001
+CIFAR-10,0.0001,TWN,2-bit sign-magnitude minus 2-bit two's complement,0.0000 +/- 0.0002,0.831,5,1.000
+CIFAR-10,0.0001,"STL, p = 0.2",2-bit sign-magnitude minus 2-bit two's complement,0.0000 +/- 0.0003,0.818,5,1.000
+CIFAR-10,0.0001,LSQ,2-bit sign-magnitude minus 2-bit two's complement,-0.0001 +/- 0.0002,0.222,5,1.000
+CIFAR-10,0.001,FP32,INT8 minus IEEE-754 FP32,0.8316 +/- 0.0006,<0.001,5,<0.001
+CIFAR-10,0.001,FP32,range-clipped FP32 minus IEEE-754 FP32,0.8286 +/- 0.0014,<0.001,5,<0.001
+CIFAR-10,0.001,FP32,INT8 minus range-clipped FP32,0.0029 +/- 0.0010,0.001,5,0.009
+CIFAR-10,0.001,"FP32 DropConnect, p = 0.2",INT8 minus IEEE-754 FP32,0.8333 +/- 0.0012,<0.001,5,<0.001
+CIFAR-10,0.001,TWN,2-bit sign-magnitude minus 2-bit two's complement,0.0004 +/- 0.0005,0.077,5,0.463
+CIFAR-10,0.001,"STL, p = 0.2",2-bit sign-magnitude minus 2-bit two's complement,0.0005 +/- 0.0004,0.021,5,0.149
+CIFAR-10,0.001,LSQ,2-bit sign-magnitude minus 2-bit two's complement,0.0002 +/- 0.0005,0.241,5,1.000
+CIFAR-10,0.01,FP32,INT8 minus IEEE-754 FP32,0.8244 +/- 0.0022,<0.001,5,<0.001
+CIFAR-10,0.01,FP32,range-clipped FP32 minus IEEE-754 FP32,0.7755 +/- 0.0080,<0.001,5,<0.001
+CIFAR-10,0.01,FP32,INT8 minus range-clipped FP32,0.0489 +/- 0.0081,<0.001,5,<0.001
+CIFAR-10,0.01,"FP32 DropConnect, p = 0.2",INT8 minus IEEE-754 FP32,0.8266 +/- 0.0011,<0.001,5,<0.001
+CIFAR-10,0.01,TWN,2-bit sign-magnitude minus 2-bit two's complement,0.0143 +/- 0.0026,<0.001,5,0.001
+CIFAR-10,0.01,"STL, p = 0.2",2-bit sign-magnitude minus 2-bit two's complement,0.0124 +/- 0.0015,<0.001,5,<0.001
+CIFAR-10,0.01,LSQ,2-bit sign-magnitude minus 2-bit two's complement,0.0206 +/- 0.0047,<0.001,5,0.002
+RadioML 2018.01A,0.0001,FP32,INT8 minus IEEE-754 FP32,0.5584 +/- 0.0030,<0.001,5,<0.001
+RadioML 2018.01A,0.0001,FP32,range-clipped FP32 minus IEEE-754 FP32,0.5574 +/- 0.0028,<0.001,5,<0.001
+RadioML 2018.01A,0.0001,FP32,INT8 minus range-clipped FP32,0.0010 +/- 0.0007,0.015,5,0.062
+RadioML 2018.01A,0.0001,"FP32 DropConnect, p = 0.2",INT8 minus IEEE-754 FP32,0.5524 +/- 0.0016,<0.001,5,<0.001
+RadioML 2018.01A,0.0001,TWN,2-bit sign-magnitude minus 2-bit two's complement,0.0003 +/- 0.0003,0.086,5,0.146
+RadioML 2018.01A,0.0001,"STL, p = 0.2",2-bit sign-magnitude minus 2-bit two's complement,0.0002 +/- 0.0002,0.073,5,0.146
+RadioML 2018.01A,0.0001,LSQ,2-bit sign-magnitude minus 2-bit two's complement,0.0003 +/- 0.0002,0.018,5,0.062
+RadioML 2018.01A,0.001,FP32,INT8 minus IEEE-754 FP32,0.5536 +/- 0.0037,<0.001,5,<0.001
+RadioML 2018.01A,0.001,FP32,range-clipped FP32 minus IEEE-754 FP32,0.5354 +/- 0.0085,<0.001,5,<0.001
+RadioML 2018.01A,0.001,FP32,INT8 minus range-clipped FP32,0.0182 +/- 0.0079,0.003,5,0.022
+RadioML 2018.01A,0.001,"FP32 DropConnect, p = 0.2",INT8 minus IEEE-754 FP32,0.5499 +/- 0.0015,<0.001,5,<0.001
+RadioML 2018.01A,0.001,TWN,2-bit sign-magnitude minus 2-bit two's complement,0.0026 +/- 0.0011,0.002,5,0.020
+RadioML 2018.01A,0.001,"STL, p = 0.2",2-bit sign-magnitude minus 2-bit two's complement,0.0015 +/- 0.0007,0.005,5,0.029
+RadioML 2018.01A,0.001,LSQ,2-bit sign-magnitude minus 2-bit two's complement,0.0026 +/- 0.0017,0.012,5,0.062
+RadioML 2018.01A,0.01,FP32,INT8 minus IEEE-754 FP32,0.4164 +/- 0.0146,<0.001,5,<0.001
+RadioML 2018.01A,0.01,FP32,range-clipped FP32 minus IEEE-754 FP32,0.1923 +/- 0.0452,<0.001,5,0.003
+RadioML 2018.01A,0.01,FP32,INT8 minus range-clipped FP32,0.2242 +/- 0.0560,<0.001,5,0.004
+RadioML 2018.01A,0.01,"FP32 DropConnect, p = 0.2",INT8 minus IEEE-754 FP32,0.5100 +/- 0.0124,<0.001,5,<0.001
+RadioML 2018.01A,0.01,TWN,2-bit sign-magnitude minus 2-bit two's complement,0.1177 +/- 0.0213,<0.001,5,0.001
+RadioML 2018.01A,0.01,"STL, p = 0.2",2-bit sign-magnitude minus 2-bit two's complement,0.0605 +/- 0.0158,<0.001,5,0.004
+RadioML 2018.01A,0.01,LSQ,2-bit sign-magnitude minus 2-bit two's complement,0.1054 +/- 0.0222,<0.001,5,0.002

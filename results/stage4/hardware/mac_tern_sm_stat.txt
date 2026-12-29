@@ -1,0 +1,85 @@
+
+5. Printing statistics.
+
+=== mac_tern_sm ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      136 wires
+      206 wire bits
+        7 public wires
+       77 public wire bits
+        4 ports
+       58 port bits
+      153 cells
+       30   $_AND_
+       40   $_NAND_
+        3   $_ORNOT_
+       27   $_OR_
+       33   $_XNOR_
+       20   $_XOR_
+
+6. Printing statistics.
+
+=== mac_tern_sm ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      136 wires
+      206 wire bits
+        7 public wires
+       77 public wire bits
+        4 ports
+       58 port bits
+      153 cells
+       30   $_AND_
+       40   $_NAND_
+        3   $_ORNOT_
+       27   $_OR_
+       33   $_XNOR_
+       20   $_XOR_
+
+   Estimated number of transistors:       1156
+
+7. Executing LTP pass (find longest path).
+
+Longest topological path in mac_tern_sm (length=38):
+    0: \w [1]
+    1: $abc$510$new_n110 (via $abc$510$blif$510$51)
+    2: $abc$510$new_n111 (via $abc$510$blif$510$52)
+    3: $abc$510$new_n113 (via $abc$510$blif$510$54)
+    4: $abc$510$new_n114 (via $abc$510$blif$510$55)
+    5: $abc$510$new_n115 (via $abc$510$blif$510$56)
+    6: $abc$510$new_n117 (via $abc$510$blif$510$58)
+    7: $abc$510$new_n118 (via $abc$510$blif$510$59)
+    8: $abc$510$new_n120 (via $abc$510$blif$510$61)
+    9: $abc$510$new_n121 (via $abc$510$blif$510$62)
+   10: $abc$510$new_n123 (via $abc$510$blif$510$64)
+   11: $abc$510$new_n124 (via $abc$510$blif$510$65)
+   12: $abc$510$new_n126 (via $abc$510$blif$510$67)
+   13: $abc$510$new_n127 (via $abc$510$blif$510$68)
+   14: $abc$510$new_n129 (via $abc$510$blif$510$70)
+   15: $abc$510$new_n130 (via $abc$510$blif$510$71)
+   16: $abc$510$new_n132 (via $abc$510$blif$510$73)
+   17: $abc$510$new_n133 (via $abc$510$blif$510$74)
+   18: $abc$510$new_n134 (via $abc$510$blif$510$75)
+   19: $abc$510$new_n135 (via $abc$510$blif$510$76)
+   20: $abc$510$new_n136 (via $abc$510$blif$510$77)
+   21: $abc$510$new_n139 (via $abc$510$blif$510$80)
+   22: $abc$510$new_n140 (via $abc$510$blif$510$81)
+   23: $abc$510$new_n145 (via $abc$510$blif$510$86)
+   24: $abc$510$new_n146 (via $abc$510$blif$510$87)
+   25: $abc$510$new_n149 (via $abc$510$blif$510$90)
+   26: $abc$510$new_n150 (via $abc$510$blif$510$91)
+   27: $abc$510$new_n155 (via $abc$510$blif$510$96)
+   28: $abc$510$new_n156 (via $abc$510$blif$510$97)
+   29: $abc$510$new_n159 (via $abc$510$blif$510$100)
+   30: $abc$510$new_n160 (via $abc$510$blif$510$101)
+   31: $abc$510$new_n165 (via $abc$510$blif$510$106)
+   32: $abc$510$new_n167 (via $abc$510$blif$510$108)
+   33: $abc$510$new_n168 (via $abc$510$blif$510$109)
+   34: $abc$510$new_n169 (via $abc$510$blif$510$110)
+   35: $abc$510$new_n170 (via $abc$510$blif$510$111)
+   36: $abc$510$new_n171 (via $abc$510$blif$510$112)
+   37: $abc$510$new_n172 (via $abc$510$blif$510$113)
+   38: \y [23] (via $abc$510$blif$510$115)

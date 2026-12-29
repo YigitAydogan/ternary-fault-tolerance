@@ -1,0 +1,23 @@
+
+5. Printing statistics.
+
+=== mac8 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      628 wires
+      680 wire bits
+        4 public wires
+       56 public wire bits
+        4 ports
+       56 port bits
+      644 cells
+       94   $_AND_
+        5   $_MUX_
+      270   $_NAND_
+        6   $_NOR_
+       12   $_NOT_
+       32   $_OR_
+       64   $_XNOR_
+      161   $_XOR_
+

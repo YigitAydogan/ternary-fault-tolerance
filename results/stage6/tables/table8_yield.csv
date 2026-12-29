@@ -1,0 +1,88 @@
+dataset,condition,model,expected_acc,p5_chip,yield_1pt,yield_5pt
+Fashion-MNIST,"stuck-at-zero, median 1%, without recalibration",FP32,0.933 +/- 0.002,0.928 +/- 0.002,0.96 +/- 0.01,0.99 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, without recalibration",TWN,0.932 +/- 0.001,0.927 +/- 0.001,0.95 +/- 0.01,0.99 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, without recalibration",LSQ,0.930 +/- 0.001,0.922 +/- 0.003,0.92 +/- 0.03,0.98 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.05",0.933 +/- 0.001,0.929 +/- 0.002,0.96 +/- 0.01,0.99 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.1",0.935 +/- 0.002,0.931 +/- 0.002,0.97 +/- 0.01,0.99 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.2",0.935 +/- 0.002,0.931 +/- 0.002,0.97 +/- 0.01,0.99 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.4",0.937 +/- 0.001,0.934 +/- 0.002,0.98 +/- 0.00,0.99 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.05",0.932 +/- 0.001,0.927 +/- 0.001,0.96 +/- 0.01,0.99 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.1",0.934 +/- 0.001,0.930 +/- 0.002,0.97 +/- 0.01,0.99 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.2",0.935 +/- 0.001,0.930 +/- 0.002,0.97 +/- 0.01,0.99 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.4",0.938 +/- 0.001,0.934 +/- 0.002,0.98 +/- 0.00,0.99 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, with recalibration",FP32,0.936 +/- 0.002,0.934 +/- 0.002,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, with recalibration",TWN,0.935 +/- 0.002,0.934 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, with recalibration",LSQ,0.935 +/- 0.002,0.932 +/- 0.002,0.99 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.05",0.937 +/- 0.002,0.935 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.1",0.938 +/- 0.002,0.937 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.2",0.938 +/- 0.002,0.937 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.4",0.940 +/- 0.001,0.940 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.05",0.936 +/- 0.001,0.934 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.1",0.937 +/- 0.001,0.936 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.2",0.938 +/- 0.001,0.936 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.4",0.941 +/- 0.002,0.940 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-1 bits, median BER 1e-3",FP32 stored as IEEE-754 FP32,0.100 +/- 0.001,0.100 +/- 0.000,0.00 +/- 0.00,0.00 +/- 0.00
+Fashion-MNIST,"stuck-at-1 bits, median BER 1e-3",FP32 stored as range-clipped FP32,0.933 +/- 0.002,0.923 +/- 0.003,0.88 +/- 0.07,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-1 bits, median BER 1e-3",FP32 stored as INT8,0.935 +/- 0.002,0.933 +/- 0.002,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-1 bits, median BER 1e-3",TWN stored as 2-bit sign-magnitude,0.935 +/- 0.002,0.934 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-1 bits, median BER 1e-3",TWN stored as 2-bit two's complement,0.934 +/- 0.001,0.929 +/- 0.001,0.99 +/- 0.02,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-1 bits, median BER 1e-3","STL, p = 0.2 stored as 2-bit sign-magnitude",0.938 +/- 0.001,0.937 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+Fashion-MNIST,"stuck-at-1 bits, median BER 1e-3","FP32 DropConnect, p = 0.2 stored as INT8",0.938 +/- 0.002,0.936 +/- 0.002,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, without recalibration",FP32,0.926 +/- 0.000,0.917 +/- 0.001,0.92 +/- 0.01,0.98 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, without recalibration",TWN,0.925 +/- 0.001,0.913 +/- 0.002,0.91 +/- 0.01,0.98 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, without recalibration",LSQ,0.925 +/- 0.002,0.915 +/- 0.002,0.92 +/- 0.01,0.98 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.05",0.927 +/- 0.002,0.917 +/- 0.002,0.93 +/- 0.01,0.98 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.1",0.928 +/- 0.002,0.918 +/- 0.001,0.94 +/- 0.00,0.98 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.2",0.928 +/- 0.001,0.919 +/- 0.001,0.94 +/- 0.00,0.98 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.4",0.929 +/- 0.002,0.923 +/- 0.002,0.95 +/- 0.01,0.98 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.05",0.926 +/- 0.002,0.917 +/- 0.002,0.93 +/- 0.01,0.98 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.1",0.928 +/- 0.001,0.919 +/- 0.002,0.94 +/- 0.00,0.98 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.2",0.929 +/- 0.001,0.919 +/- 0.002,0.94 +/- 0.01,0.98 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.4",0.930 +/- 0.002,0.924 +/- 0.001,0.95 +/- 0.00,0.98 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, with recalibration",FP32,0.932 +/- 0.000,0.930 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, with recalibration",TWN,0.930 +/- 0.001,0.928 +/- 0.001,0.99 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, with recalibration",LSQ,0.930 +/- 0.002,0.929 +/- 0.002,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.05",0.932 +/- 0.002,0.930 +/- 0.002,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.1",0.933 +/- 0.002,0.932 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.2",0.933 +/- 0.001,0.932 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.4",0.934 +/- 0.002,0.933 +/- 0.002,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.05",0.932 +/- 0.002,0.930 +/- 0.002,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.1",0.933 +/- 0.001,0.932 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.2",0.934 +/- 0.002,0.933 +/- 0.002,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.4",0.935 +/- 0.002,0.934 +/- 0.002,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-1 bits, median BER 1e-3",FP32 stored as IEEE-754 FP32,0.100 +/- 0.000,0.100 +/- 0.000,0.00 +/- 0.00,0.00 +/- 0.00
+CIFAR-10,"stuck-at-1 bits, median BER 1e-3",FP32 stored as range-clipped FP32,0.919 +/- 0.002,0.884 +/- 0.007,0.59 +/- 0.02,0.96 +/- 0.03
+CIFAR-10,"stuck-at-1 bits, median BER 1e-3",FP32 stored as INT8,0.930 +/- 0.001,0.926 +/- 0.002,0.99 +/- 0.02,1.00 +/- 0.00
+CIFAR-10,"stuck-at-1 bits, median BER 1e-3",TWN stored as 2-bit sign-magnitude,0.930 +/- 0.001,0.928 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-1 bits, median BER 1e-3",TWN stored as 2-bit two's complement,0.927 +/- 0.001,0.916 +/- 0.002,0.83 +/- 0.04,1.00 +/- 0.00
+CIFAR-10,"stuck-at-1 bits, median BER 1e-3","STL, p = 0.2 stored as 2-bit sign-magnitude",0.935 +/- 0.001,0.933 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+CIFAR-10,"stuck-at-1 bits, median BER 1e-3","FP32 DropConnect, p = 0.2 stored as INT8",0.932 +/- 0.001,0.928 +/- 0.001,1.00 +/- 0.00,1.00 +/- 0.00
+RadioML 2018.01A,"stuck-at-zero, median 1%, without recalibration",FP32,0.533 +/- 0.010,0.268 +/- 0.052,0.33 +/- 0.06,0.72 +/- 0.04
+RadioML 2018.01A,"stuck-at-zero, median 1%, without recalibration",TWN,0.542 +/- 0.007,0.280 +/- 0.036,0.46 +/- 0.06,0.75 +/- 0.02
+RadioML 2018.01A,"stuck-at-zero, median 1%, without recalibration",LSQ,0.539 +/- 0.010,0.272 +/- 0.041,0.43 +/- 0.06,0.74 +/- 0.04
+RadioML 2018.01A,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.05",0.549 +/- 0.004,0.314 +/- 0.033,0.50 +/- 0.09,0.77 +/- 0.01
+RadioML 2018.01A,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.1",0.552 +/- 0.005,0.331 +/- 0.038,0.50 +/- 0.10,0.78 +/- 0.01
+RadioML 2018.01A,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.2",0.554 +/- 0.005,0.370 +/- 0.020,0.33 +/- 0.13,0.79 +/- 0.02
+RadioML 2018.01A,"stuck-at-zero, median 1%, without recalibration","FP32 DropConnect, p = 0.4",0.543 +/- 0.003,0.403 +/- 0.022,0.00 +/- 0.00,0.74 +/- 0.03
+RadioML 2018.01A,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.05",0.549 +/- 0.006,0.311 +/- 0.043,0.51 +/- 0.06,0.77 +/- 0.02
+RadioML 2018.01A,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.1",0.553 +/- 0.007,0.338 +/- 0.043,0.49 +/- 0.04,0.78 +/- 0.02
+RadioML 2018.01A,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.2",0.552 +/- 0.004,0.363 +/- 0.028,0.18 +/- 0.13,0.78 +/- 0.02
+RadioML 2018.01A,"stuck-at-zero, median 1%, without recalibration","STL, p = 0.4",0.536 +/- 0.004,0.387 +/- 0.019,0.00 +/- 0.00,0.71 +/- 0.04
+RadioML 2018.01A,"stuck-at-zero, median 1%, with recalibration",FP32,0.593 +/- 0.002,0.570 +/- 0.004,0.79 +/- 0.07,0.98 +/- 0.01
+RadioML 2018.01A,"stuck-at-zero, median 1%, with recalibration",TWN,0.597 +/- 0.003,0.582 +/- 0.005,0.90 +/- 0.03,0.99 +/- 0.00
+RadioML 2018.01A,"stuck-at-zero, median 1%, with recalibration",LSQ,0.597 +/- 0.002,0.582 +/- 0.004,0.90 +/- 0.03,0.98 +/- 0.00
+RadioML 2018.01A,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.05",0.599 +/- 0.002,0.591 +/- 0.002,0.95 +/- 0.01,1.00 +/- 0.00
+RadioML 2018.01A,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.1",0.598 +/- 0.002,0.593 +/- 0.002,0.96 +/- 0.01,1.00 +/- 0.00
+RadioML 2018.01A,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.2",0.594 +/- 0.001,0.591 +/- 0.002,0.93 +/- 0.05,1.00 +/- 0.00
+RadioML 2018.01A,"stuck-at-zero, median 1%, with recalibration","FP32 DropConnect, p = 0.4",0.575 +/- 0.004,0.573 +/- 0.004,0.00 +/- 0.00,1.00 +/- 0.00
+RadioML 2018.01A,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.05",0.598 +/- 0.003,0.591 +/- 0.003,0.95 +/- 0.02,1.00 +/- 0.00
+RadioML 2018.01A,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.1",0.598 +/- 0.003,0.592 +/- 0.002,0.96 +/- 0.02,1.00 +/- 0.00
+RadioML 2018.01A,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.2",0.592 +/- 0.002,0.589 +/- 0.002,0.81 +/- 0.14,1.00 +/- 0.00
+RadioML 2018.01A,"stuck-at-zero, median 1%, with recalibration","STL, p = 0.4",0.570 +/- 0.002,0.568 +/- 0.003,0.00 +/- 0.00,1.00 +/- 0.00
+RadioML 2018.01A,"stuck-at-1 bits, median BER 1e-3",FP32 stored as IEEE-754 FP32,0.043 +/- 0.000,0.042 +/- 0.000,0.00 +/- 0.00,0.00 +/- 0.00
+RadioML 2018.01A,"stuck-at-1 bits, median BER 1e-3",FP32 stored as range-clipped FP32,0.513 +/- 0.013,0.293 +/- 0.039,0.15 +/- 0.10,0.55 +/- 0.05
+RadioML 2018.01A,"stuck-at-1 bits, median BER 1e-3",FP32 stored as INT8,0.570 +/- 0.003,0.480 +/- 0.013,0.51 +/- 0.05,0.77 +/- 0.04
+RadioML 2018.01A,"stuck-at-1 bits, median BER 1e-3",TWN stored as 2-bit sign-magnitude,0.593 +/- 0.003,0.568 +/- 0.006,0.69 +/- 0.07,0.99 +/- 0.02
+RadioML 2018.01A,"stuck-at-1 bits, median BER 1e-3",TWN stored as 2-bit two's complement,0.569 +/- 0.005,0.472 +/- 0.019,0.53 +/- 0.04,0.74 +/- 0.03
+RadioML 2018.01A,"stuck-at-1 bits, median BER 1e-3","STL, p = 0.2 stored as 2-bit sign-magnitude",0.589 +/- 0.002,0.575 +/- 0.002,0.49 +/- 0.14,1.00 +/- 0.00
+RadioML 2018.01A,"stuck-at-1 bits, median BER 1e-3","FP32 DropConnect, p = 0.2 stored as INT8",0.585 +/- 0.003,0.559 +/- 0.011,0.46 +/- 0.10,0.97 +/- 0.03

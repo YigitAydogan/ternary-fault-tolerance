@@ -1,0 +1,117 @@
+
+5. Printing statistics.
+
+=== dot16_tern_sm ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1480 wires
+     1723 wire bits
+        7 public wires
+      250 public wire bits
+        4 ports
+      208 port bits
+     1497 cells
+        1   $_ANDNOT_
+      174   $_AND_
+        6   $_MUX_
+      657   $_NAND_
+        1   $_NOR_
+        1   $_NOT_
+       21   $_ORNOT_
+       35   $_OR_
+       70   $_XNOR_
+      531   $_XOR_
+
+6. Printing statistics.
+
+=== dot16_tern_sm ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1480 wires
+     1723 wire bits
+        7 public wires
+      250 public wire bits
+        4 ports
+      208 port bits
+     1497 cells
+        1   $_ANDNOT_
+      174   $_AND_
+        6   $_MUX_
+      657   $_NAND_
+        1   $_NOR_
+        1   $_NOT_
+       21   $_ORNOT_
+       35   $_OR_
+       70   $_XNOR_
+      531   $_XOR_
+
+   Estimated number of transistors:      11304
+
+7. Executing LTP pass (find longest path).
+
+Longest topological path in dot16_tern_sm (length=62):
+    0: \A [120]
+    1: $abc$2667$new_n1255 (via $abc$2667$blif$2667$1046)
+    2: $abc$2667$new_n1256 (via $abc$2667$blif$2667$1047)
+    3: $abc$2667$new_n1259 (via $abc$2667$blif$2667$1050)
+    4: $abc$2667$new_n1364 (via $abc$2667$blif$2667$1155)
+    5: $abc$2667$new_n1366 (via $abc$2667$blif$2667$1157)
+    6: $abc$2667$new_n1457 (via $abc$2667$blif$2667$1248)
+    7: $abc$2667$new_n1459 (via $abc$2667$blif$2667$1250)
+    8: $abc$2667$new_n1527 (via $abc$2667$blif$2667$1318)
+    9: $abc$2667$new_n1529 (via $abc$2667$blif$2667$1320)
+   10: $abc$2667$new_n1571 (via $abc$2667$blif$2667$1362)
+   11: $abc$2667$new_n1573 (via $abc$2667$blif$2667$1364)
+   12: $abc$2667$new_n1595 (via $abc$2667$blif$2667$1386)
+   13: $abc$2667$new_n1599 (via $abc$2667$blif$2667$1390)
+   14: $abc$2667$new_n1606 (via $abc$2667$blif$2667$1397)
+   15: $abc$2667$new_n1608 (via $abc$2667$blif$2667$1399)
+   16: $abc$2667$new_n1609 (via $abc$2667$blif$2667$1400)
+   17: $abc$2667$new_n1610 (via $abc$2667$blif$2667$1401)
+   18: $abc$2667$new_n1612 (via $abc$2667$blif$2667$1403)
+   19: $abc$2667$new_n1613 (via $abc$2667$blif$2667$1404)
+   20: $abc$2667$new_n1615 (via $abc$2667$blif$2667$1406)
+   21: $abc$2667$new_n1616 (via $abc$2667$blif$2667$1407)
+   22: $abc$2667$new_n1617 (via $abc$2667$blif$2667$1408)
+   23: $abc$2667$new_n1618 (via $abc$2667$blif$2667$1409)
+   24: $abc$2667$new_n1619 (via $abc$2667$blif$2667$1410)
+   25: $abc$2667$new_n1620 (via $abc$2667$blif$2667$1411)
+   26: $abc$2667$new_n1622 (via $abc$2667$blif$2667$1413)
+   27: $abc$2667$new_n1623 (via $abc$2667$blif$2667$1414)
+   28: $abc$2667$new_n1625 (via $abc$2667$blif$2667$1416)
+   29: $abc$2667$new_n1626 (via $abc$2667$blif$2667$1417)
+   30: $abc$2667$new_n1627 (via $abc$2667$blif$2667$1418)
+   31: $abc$2667$new_n1628 (via $abc$2667$blif$2667$1419)
+   32: $abc$2667$new_n1629 (via $abc$2667$blif$2667$1420)
+   33: $abc$2667$new_n1630 (via $abc$2667$blif$2667$1421)
+   34: $abc$2667$new_n1631 (via $abc$2667$blif$2667$1422)
+   35: $abc$2667$new_n1632 (via $abc$2667$blif$2667$1423)
+   36: $abc$2667$new_n1633 (via $abc$2667$blif$2667$1424)
+   37: $abc$2667$new_n1634 (via $abc$2667$blif$2667$1425)
+   38: $abc$2667$new_n1635 (via $abc$2667$blif$2667$1426)
+   39: $abc$2667$new_n1636 (via $abc$2667$blif$2667$1427)
+   40: $abc$2667$new_n1637 (via $abc$2667$blif$2667$1428)
+   41: $abc$2667$new_n1638 (via $abc$2667$blif$2667$1429)
+   42: $abc$2667$new_n1639 (via $abc$2667$blif$2667$1430)
+   43: $abc$2667$new_n1640 (via $abc$2667$blif$2667$1431)
+   44: $abc$2667$new_n1641 (via $abc$2667$blif$2667$1432)
+   45: $abc$2667$new_n1642 (via $abc$2667$blif$2667$1433)
+   46: $abc$2667$new_n1643 (via $abc$2667$blif$2667$1434)
+   47: $abc$2667$new_n1644 (via $abc$2667$blif$2667$1435)
+   48: $abc$2667$new_n1645 (via $abc$2667$blif$2667$1436)
+   49: $abc$2667$new_n1646 (via $abc$2667$blif$2667$1437)
+   50: $abc$2667$new_n1647 (via $abc$2667$blif$2667$1438)
+   51: $abc$2667$new_n1648 (via $abc$2667$blif$2667$1439)
+   52: $abc$2667$new_n1649 (via $abc$2667$blif$2667$1440)
+   53: $abc$2667$new_n1650 (via $abc$2667$blif$2667$1441)
+   54: $abc$2667$new_n1651 (via $abc$2667$blif$2667$1442)
+   55: $abc$2667$new_n1652 (via $abc$2667$blif$2667$1443)
+   56: $abc$2667$new_n1653 (via $abc$2667$blif$2667$1444)
+   57: $abc$2667$new_n1654 (via $abc$2667$blif$2667$1445)
+   58: $abc$2667$new_n1656 (via $abc$2667$blif$2667$1447)
+   59: $abc$2667$new_n1657 (via $abc$2667$blif$2667$1448)
+   60: $abc$2667$new_n1659 (via $abc$2667$blif$2667$1450)
+   61: $abc$2667$new_n1660 (via $abc$2667$blif$2667$1451)
+   62: \y [23] (via $abc$2667$blif$2667$1465)

@@ -1,0 +1,10 @@
+dataset,statistic,rho_all_ternary,p,n,mean_rho_within_p
+Fashion-MNIST,near_thr,+0.15,0.234,67,-0.05
+Fashion-MNIST,polar,+0.22,0.071,67,+0.18
+Fashion-MNIST,sparsity,+0.01,0.957,67,-0.06
+CIFAR-10,near_thr,+0.35,0.003,67,-0.17
+CIFAR-10,polar,-0.36,0.003,67,-0.23
+CIFAR-10,sparsity,+0.06,0.610,67,+0.02
+RadioML 2018.01A,near_thr,+0.23,0.061,67,+0.17
+RadioML 2018.01A,polar,+0.32,0.008,67,-0.10
+RadioML 2018.01A,sparsity,+0.52,<0.001,67,+0.07

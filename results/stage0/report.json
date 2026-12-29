@@ -1,0 +1,581 @@
+{
+  "env": {
+    "python": "3.10.11",
+    "torch": "2.5.1+cu118",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "gpu_mem_gb": 17.2,
+    "amp_dtype": "torch.bfloat16",
+    "cpu_count": 16
+  },
+  "data": {
+    "fashion": {
+      "x_train": [
+        55000,
+        28,
+        28
+      ],
+      "y_train": [
+        55000
+      ],
+      "x_val": [
+        5000,
+        28,
+        28
+      ],
+      "y_val": [
+        5000
+      ],
+      "x_test": [
+        10000,
+        28,
+        28
+      ],
+      "y_test": [
+        10000
+      ]
+    },
+    "cifar": {
+      "x_train": [
+        45000,
+        32,
+        32,
+        3
+      ],
+      "y_train": [
+        45000
+      ],
+      "x_val": [
+        5000,
+        32,
+        32,
+        3
+      ],
+      "y_val": [
+        5000
+      ],
+      "x_test": [
+        10000,
+        32,
+        32,
+        3
+      ],
+      "y_test": [
+        10000
+      ]
+    },
+    "radioml": {
+      "reused_hdc_splits": false,
+      "sizes": {
+        "train": 447293,
+        "val": 76680,
+        "test": 191706
+      },
+      "fracs": {
+        "train": 0.25,
+        "val": 0.2,
+        "test": 0.5
+      },
+      "seconds": 19.4
+    }
+  },
+  "unit_tests": {
+    "legacy_TWN_has_no_gradient (reproduces submitted defect)": {
+      "pass": true,
+      "detail": "grad is None: latent weights of the submitted TWN baseline were never updated"
+    },
+    "gradient_reaches_latent_weights[FP32]": {
+      "pass": true,
+      "detail": ""
+    },
+    "gradient_reaches_latent_weights[FP32_DC]": {
+      "pass": true,
+      "detail": ""
+    },
+    "gradient_reaches_latent_weights[TWN]": {
+      "pass": true,
+      "detail": ""
+    },
+    "gradient_reaches_latent_weights[TTQ]": {
+      "pass": true,
+      "detail": ""
+    },
+    "gradient_reaches_latent_weights[LSQ]": {
+      "pass": true,
+      "detail": ""
+    },
+    "gradient_reaches_latent_weights[TWN_GN]": {
+      "pass": true,
+      "detail": ""
+    },
+    "gradient_reaches_latent_weights[STL]": {
+      "pass": true,
+      "detail": ""
+    },
+    "ternary_states_change[TWN]": {
+      "pass": true,
+      "detail": "mean fraction of codes changed = 0.3114"
+    },
+    "ternary_states_change[TTQ]": {
+      "pass": true,
+      "detail": "mean fraction of codes changed = 0.2621"
+    },
+    "ternary_states_change[LSQ]": {
+      "pass": true,
+      "detail": "mean fraction of codes changed = 0.3274"
+    },
+    "ternary_states_change[TWN_GN]": {
+      "pass": true,
+      "detail": "mean fraction of codes changed = 0.3025"
+    },
+    "ternary_states_change[STL]": {
+      "pass": true,
+      "detail": "mean fraction of codes changed = 0.2999"
+    },
+    "lesion_rate_matches_p": {
+      "pass": true,
+      "detail": "observed 0.3009 for p = 0.3"
+    },
+    "no_lesion_in_eval_mode": {
+      "pass": true,
+      "detail": ""
+    },
+    "backward_semantics[masked_bwd=False]": {
+      "pass": true,
+      "detail": "mean |grad| at lesioned weights = 0.7610"
+    },
+    "backward_semantics[masked_bwd=True]": {
+      "pass": true,
+      "detail": "mean |grad| at lesioned weights = 0.0000"
+    },
+    "expected_weight_ratio[rescale=True]": {
+      "pass": true,
+      "detail": "E[w_eff]/w_q = 1.000 (target 1.0)"
+    },
+    "expected_weight_ratio[rescale=False]": {
+      "pass": true,
+      "detail": "E[w_eff]/w_q = 0.600 (target 0.6)"
+    },
+    "deploy_round_trip[FP32]": {
+      "pass": true,
+      "detail": "max abs error 0.00e+00"
+    },
+    "deploy_round_trip[FP32_DC]": {
+      "pass": true,
+      "detail": "max abs error 0.00e+00"
+    },
+    "deploy_round_trip[TWN]": {
+      "pass": true,
+      "detail": "max abs error 1.49e-08"
+    },
+    "deploy_round_trip[TTQ]": {
+      "pass": true,
+      "detail": "max abs error 0.00e+00"
+    },
+    "deploy_round_trip[LSQ]": {
+      "pass": true,
+      "detail": "max abs error 1.49e-08"
+    },
+    "deploy_round_trip[TWN_GN]": {
+      "pass": true,
+      "detail": "max abs error 1.49e-08"
+    },
+    "deploy_round_trip[STL]": {
+      "pass": true,
+      "detail": "max abs error 1.49e-08"
+    },
+    "override_changes_output_and_clears": {
+      "pass": true,
+      "detail": ""
+    },
+    "pruning_sparsity_and_persistence": {
+      "pass": true,
+      "detail": "per-layer zero fraction conv2=0.400, conv3=0.400, conv4=0.400, fc1=0.400"
+    },
+    "deterministic_initialisation": {
+      "pass": true,
+      "detail": ""
+    },
+    "cifar_gpu_augmentation": {
+      "pass": true,
+      "detail": "batch (64, 3, 32, 32), mean -0.073, std 0.980"
+    }
+  },
+  "timing": [
+    {
+      "dataset": "fashion",
+      "arm": "FP32",
+      "n_train": 55000,
+      "params": 538602,
+      "sec_per_epoch": 1.29,
+      "sec_val": 0.21,
+      "sec_test_pass": 0.12,
+      "train_loss": 0.3754,
+      "val_acc": 0.9058,
+      "frac_codes_changed": null,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "fashion",
+      "arm": "FP32_DC",
+      "n_train": 55000,
+      "params": 538602,
+      "sec_per_epoch": 0.96,
+      "sec_val": 0.03,
+      "sec_test_pass": 0.04,
+      "train_loss": 0.4861,
+      "val_acc": 0.8854,
+      "frac_codes_changed": null,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "fashion",
+      "arm": "TWN",
+      "n_train": 55000,
+      "params": 538602,
+      "sec_per_epoch": 1.13,
+      "sec_val": 0.03,
+      "sec_test_pass": 0.04,
+      "train_loss": 0.3952,
+      "val_acc": 0.9054,
+      "frac_codes_changed": 0.1539,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "fashion",
+      "arm": "TTQ",
+      "n_train": 55000,
+      "params": 538610,
+      "sec_per_epoch": 1.32,
+      "sec_val": 0.02,
+      "sec_test_pass": 0.04,
+      "train_loss": 0.3892,
+      "val_acc": 0.9012,
+      "frac_codes_changed": 0.1631,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "fashion",
+      "arm": "LSQ",
+      "n_train": 55000,
+      "params": 538606,
+      "sec_per_epoch": 1.3,
+      "sec_val": 0.03,
+      "sec_test_pass": 0.03,
+      "train_loss": 0.3961,
+      "val_acc": 0.9028,
+      "frac_codes_changed": 0.1496,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "fashion",
+      "arm": "TWN_GN",
+      "n_train": 55000,
+      "params": 538602,
+      "sec_per_epoch": 1.21,
+      "sec_val": 0.03,
+      "sec_test_pass": 0.05,
+      "train_loss": 0.5048,
+      "val_acc": 0.8714,
+      "frac_codes_changed": 0.1648,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "fashion",
+      "arm": "STL",
+      "n_train": 55000,
+      "params": 538602,
+      "sec_per_epoch": 1.17,
+      "sec_val": 0.03,
+      "sec_test_pass": 0.05,
+      "train_loss": 0.497,
+      "val_acc": 0.8874,
+      "frac_codes_changed": 0.1619,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "cifar",
+      "arm": "FP32",
+      "n_train": 45000,
+      "params": 6573120,
+      "sec_per_epoch": 3.61,
+      "sec_val": 0.72,
+      "sec_test_pass": 0.45,
+      "train_loss": 1.3149,
+      "val_acc": 0.6066,
+      "frac_codes_changed": null,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "cifar",
+      "arm": "FP32_DC",
+      "n_train": 45000,
+      "params": 6573120,
+      "sec_per_epoch": 2.63,
+      "sec_val": 0.1,
+      "sec_test_pass": 0.18,
+      "train_loss": 1.5076,
+      "val_acc": 0.5118,
+      "frac_codes_changed": null,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "cifar",
+      "arm": "TWN",
+      "n_train": 45000,
+      "params": 6573120,
+      "sec_per_epoch": 2.83,
+      "sec_val": 0.11,
+      "sec_test_pass": 0.2,
+      "train_loss": 1.3503,
+      "val_acc": 0.6374,
+      "frac_codes_changed": 0.1634,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "cifar",
+      "arm": "TTQ",
+      "n_train": 45000,
+      "params": 6573134,
+      "sec_per_epoch": 2.72,
+      "sec_val": 0.11,
+      "sec_test_pass": 0.19,
+      "train_loss": 1.3614,
+      "val_acc": 0.632,
+      "frac_codes_changed": 0.1671,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "cifar",
+      "arm": "LSQ",
+      "n_train": 45000,
+      "params": 6573127,
+      "sec_per_epoch": 2.73,
+      "sec_val": 0.11,
+      "sec_test_pass": 0.19,
+      "train_loss": 1.3418,
+      "val_acc": 0.6232,
+      "frac_codes_changed": 0.1621,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "cifar",
+      "arm": "TWN_GN",
+      "n_train": 45000,
+      "params": 6573120,
+      "sec_per_epoch": 2.82,
+      "sec_val": 0.11,
+      "sec_test_pass": 0.2,
+      "train_loss": 1.5385,
+      "val_acc": 0.5538,
+      "frac_codes_changed": 0.1743,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "cifar",
+      "arm": "STL",
+      "n_train": 45000,
+      "params": 6573120,
+      "sec_per_epoch": 2.84,
+      "sec_val": 0.12,
+      "sec_test_pass": 0.2,
+      "train_loss": 1.5223,
+      "val_acc": 0.5374,
+      "frac_codes_changed": 0.1715,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "radioml",
+      "arm": "FP32",
+      "n_train": 447293,
+      "params": 275672,
+      "sec_per_epoch": 9.82,
+      "sec_val": 1.48,
+      "sec_test_pass": 1.6,
+      "train_loss": 1.8242,
+      "val_acc": 0.4348,
+      "frac_codes_changed": null,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "radioml",
+      "arm": "FP32_DC",
+      "n_train": 447293,
+      "params": 275672,
+      "sec_per_epoch": 8.91,
+      "sec_val": 0.45,
+      "sec_test_pass": 1.1,
+      "train_loss": 2.1915,
+      "val_acc": 0.2896,
+      "frac_codes_changed": null,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "radioml",
+      "arm": "TWN",
+      "n_train": 447293,
+      "params": 275672,
+      "sec_per_epoch": 10.92,
+      "sec_val": 0.53,
+      "sec_test_pass": 1.26,
+      "train_loss": 1.8469,
+      "val_acc": 0.4101,
+      "frac_codes_changed": 0.1357,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "radioml",
+      "arm": "TTQ",
+      "n_train": 447293,
+      "params": 275704,
+      "sec_per_epoch": 9.64,
+      "sec_val": 0.47,
+      "sec_test_pass": 1.14,
+      "train_loss": 1.8661,
+      "val_acc": 0.3956,
+      "frac_codes_changed": 0.1492,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "radioml",
+      "arm": "LSQ",
+      "n_train": 447293,
+      "params": 275688,
+      "sec_per_epoch": 10.22,
+      "sec_val": 0.47,
+      "sec_test_pass": 1.13,
+      "train_loss": 1.8639,
+      "val_acc": 0.3978,
+      "frac_codes_changed": 0.1623,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "radioml",
+      "arm": "TWN_GN",
+      "n_train": 447293,
+      "params": 275672,
+      "sec_per_epoch": 11.76,
+      "sec_val": 0.54,
+      "sec_test_pass": 1.27,
+      "train_loss": 2.2158,
+      "val_acc": 0.237,
+      "frac_codes_changed": 0.1397,
+      "learns": true,
+      "codes_move": true
+    },
+    {
+      "dataset": "radioml",
+      "arm": "STL",
+      "n_train": 447293,
+      "params": 275672,
+      "sec_per_epoch": 11.53,
+      "sec_val": 0.53,
+      "sec_test_pass": 1.28,
+      "train_loss": 2.203,
+      "val_acc": 0.3198,
+      "frac_codes_changed": 0.1426,
+      "learns": true,
+      "codes_move": true
+    }
+  ],
+  "rl": {
+    "gymnasium": "1.4.0",
+    "LunarLander-v3": {
+      "ok": true,
+      "env_steps_per_sec_8envs": 27371.9,
+      "obs_dim": 8,
+      "n_out": 4
+    },
+    "Hopper-v5": {
+      "ok": true,
+      "env_steps_per_sec_8envs": 9400.8,
+      "obs_dim": 11,
+      "n_out": 3
+    }
+  },
+  "yosys": {
+    "version": "Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+    "ok": true,
+    "mac8_cells_generic_gates": 644
+  },
+  "projection": {
+    "fashion": {
+      "tuning_h": 0.6,
+      "main_h": 0.4,
+      "ablation_h": 0.0,
+      "faults_h": 0.27,
+      "sec_per_epoch_mean": 1.2,
+      "sec_test_pass_mean": 0.05
+    },
+    "cifar": {
+      "tuning_h": 2.88,
+      "main_h": 1.92,
+      "ablation_h": 0.86,
+      "faults_h": 1.16,
+      "sec_per_epoch_mean": 2.88,
+      "sec_test_pass_mean": 0.23
+    },
+    "radioml": {
+      "tuning_h": 3.47,
+      "main_h": 3.47,
+      "ablation_h": 0.0,
+      "faults_h": 6.34,
+      "sec_per_epoch_mean": 10.4,
+      "sec_test_pass_mean": 1.25
+    },
+    "rl_wall_h": 0.4,
+    "gpu_total_h_excluding_rl": 21.37
+  },
+  "config": {
+    "root": "C:/STL_Revision",
+    "radioml_h5": "C:/STL_Revision/raw/GOLD_XYZ_OSC.0001_1024.hdf5",
+    "radioml_idx_dir": "C:/STL_Revision/raw/hdc_amc_indices",
+    "radioml_train_frac": 0.25,
+    "radioml_val_frac": 0.2,
+    "radioml_test_frac": 0.5,
+    "split_seed": 2026,
+    "vision_val_size": 5000,
+    "bs_fashion": 256,
+    "bs_cifar": 512,
+    "bs_radioml": 1024,
+    "timing_lr": 0.001,
+    "timing_p": 0.2,
+    "plan_epochs": {
+      "fashion": 30,
+      "cifar": 60,
+      "radioml": 30
+    },
+    "plan_seeds": 5,
+    "plan_tuning_runs": {
+      "fashion": 60,
+      "cifar": 60,
+      "radioml": 40
+    },
+    "plan_ablation_runs_cifar": 18,
+    "plan_fault_conditions": 35,
+    "plan_fault_masks": 5,
+    "plan_bn_modes": 2,
+    "plan_rl_runs": 80,
+    "plan_rl_steps": 1000000,
+    "plan_rl_parallel": 6
+  }
+}

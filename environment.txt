@@ -1,0 +1,8 @@
+Recorded: 2026-12-30T01:16:14
+Python: 3.10.11
+Platform: Windows-10-10.0.26200-SP0
+PyTorch: 2.5.1+cu118
+CUDA (PyTorch build): 11.8
+cuDNN: 90100
+GPU: NVIDIA GeForce RTX 4080 SUPER
+Key packages: torch==2.5.1+cu118, torchvision==0.20.1+cu118, numpy==2.2.6, scipy==1.15.2, pandas==2.2.3, matplotlib==3.9.2, h5py==3.11.0, gymnasium==1.4.0, mujoco==3.17.0, box2d==2.3.10, yowasp-yosys==0.71.0.0.post1285, tqdm==4.66.5

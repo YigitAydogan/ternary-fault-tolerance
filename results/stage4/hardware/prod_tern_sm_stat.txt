@@ -1,0 +1,53 @@
+
+5. Printing statistics.
+
+=== prod_tern_sm ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       39 wires
+       63 wire bits
+        4 public wires
+       28 public wire bits
+        3 ports
+       19 port bits
+       44 cells
+       21   $_AND_
+       10   $_NAND_
+        2   $_ORNOT_
+       11   $_OR_
+
+6. Printing statistics.
+
+=== prod_tern_sm ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       39 wires
+       63 wire bits
+        4 public wires
+       28 public wire bits
+        3 ports
+       19 port bits
+       44 cells
+       21   $_AND_
+       10   $_NAND_
+        2   $_ORNOT_
+       11   $_OR_
+
+   Estimated number of transistors:        244
+
+7. Executing LTP pass (find longest path).
+
+Longest topological path in prod_tern_sm (length=10):
+    0: \a [1]
+    1: $abc$225$new_n20 (via $abc$225$blif$225$0)
+    2: $abc$225$new_n21 (via $abc$225$blif$225$1)
+    3: $abc$225$new_n22 (via $abc$225$blif$225$2)
+    4: $abc$225$new_n23 (via $abc$225$blif$225$3)
+    5: $abc$225$new_n24 (via $abc$225$blif$225$4)
+    6: $abc$225$new_n25 (via $abc$225$blif$225$5)
+    7: $abc$225$new_n27 (via $abc$225$blif$225$7)
+    8: $abc$225$new_n28 (via $abc$225$blif$225$8)
+    9: $abc$225$new_n29 (via $abc$225$blif$225$9)
+   10: \p [8] (via $abc$225$blif$225$43)

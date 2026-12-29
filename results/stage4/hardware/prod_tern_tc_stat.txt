@@ -1,0 +1,57 @@
+
+5. Printing statistics.
+
+=== prod_tern_tc ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       51 wires
+       77 wire bits
+        4 public wires
+       30 public wire bits
+        3 ports
+       20 port bits
+       57 cells
+        8   $_ANDNOT_
+       11   $_AND_
+       28   $_NAND_
+        2   $_NOR_
+        2   $_OR_
+        6   $_XNOR_
+
+6. Printing statistics.
+
+=== prod_tern_tc ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       51 wires
+       77 wire bits
+        4 public wires
+       30 public wire bits
+        3 ports
+       20 port bits
+       57 cells
+        8   $_ANDNOT_
+       11   $_AND_
+       28   $_NAND_
+        2   $_NOR_
+        2   $_OR_
+        6   $_XNOR_
+
+   Estimated number of transistors:        318
+
+7. Executing LTP pass (find longest path).
+
+Longest topological path in prod_tern_tc (length=10):
+    0: \a [1]
+    1: $abc$477$new_n23 (via $abc$477$blif$477$2)
+    2: $abc$477$new_n24 (via $abc$477$blif$477$3)
+    3: $abc$477$new_n25 (via $abc$477$blif$477$4)
+    4: $abc$477$new_n26 (via $abc$477$blif$477$5)
+    5: $abc$477$new_n27 (via $abc$477$blif$477$6)
+    6: $abc$477$new_n28 (via $abc$477$blif$477$7)
+    7: $abc$477$new_n33 (via $abc$477$blif$477$12)
+    8: $abc$477$new_n36 (via $abc$477$blif$477$15)
+    9: $abc$477$new_n38 (via $abc$477$blif$477$17)
+   10: \p [7] (via $abc$477$blif$477$21)

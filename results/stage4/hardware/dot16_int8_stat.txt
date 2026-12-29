@@ -1,0 +1,120 @@
+
+5. Printing statistics.
+
+=== dot16_int8 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     9065 wires
+     9396 wire bits
+        5 public wires
+      336 public wire bits
+        4 ports
+      304 port bits
+     9084 cells
+      170   $_ANDNOT_
+     1108   $_AND_
+       67   $_MUX_
+     4255   $_NAND_
+       32   $_NOR_
+       12   $_NOT_
+      143   $_ORNOT_
+      160   $_OR_
+      439   $_XNOR_
+     2698   $_XOR_
+
+6. Printing statistics.
+
+=== dot16_int8 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     9065 wires
+     9396 wire bits
+        5 public wires
+      336 public wire bits
+        4 ports
+      304 port bits
+     9084 cells
+      170   $_ANDNOT_
+     1108   $_AND_
+       67   $_MUX_
+     4255   $_NAND_
+       32   $_NOR_
+       12   $_NOT_
+      143   $_ORNOT_
+      160   $_OR_
+      439   $_XNOR_
+     2698   $_XOR_
+
+   Estimated number of transistors:      65106
+
+7. Executing LTP pass (find longest path).
+
+Longest topological path in dot16_int8 (length=65):
+    0: \A [2]
+    1: $abc$20681$new_n648 (via $abc$20681$blif$20681$343)
+    2: $abc$20681$new_n650 (via $abc$20681$blif$20681$345)
+    3: $abc$20681$new_n651 (via $abc$20681$blif$20681$346)
+    4: $abc$20681$new_n989 (via $abc$20681$blif$20681$684)
+    5: $abc$20681$new_n997 (via $abc$20681$blif$20681$692)
+    6: $abc$20681$new_n1003 (via $abc$20681$blif$20681$698)
+    7: $abc$20681$new_n1085 (via $abc$20681$blif$20681$780)
+    8: $abc$20681$new_n1105 (via $abc$20681$blif$20681$800)
+    9: $abc$20681$new_n1107 (via $abc$20681$blif$20681$802)
+   10: $abc$20681$new_n1109 (via $abc$20681$blif$20681$804)
+   11: $abc$20681$new_n1131 (via $abc$20681$blif$20681$826)
+   12: $abc$20681$new_n1133 (via $abc$20681$blif$20681$828)
+   13: $abc$20681$new_n1155 (via $abc$20681$blif$20681$850)
+   14: $abc$20681$new_n1157 (via $abc$20681$blif$20681$852)
+   15: $abc$20681$new_n1198 (via $abc$20681$blif$20681$893)
+   16: $abc$20681$new_n1200 (via $abc$20681$blif$20681$895)
+   17: $abc$20681$new_n1264 (via $abc$20681$blif$20681$959)
+   18: $abc$20681$new_n1266 (via $abc$20681$blif$20681$961)
+   19: $abc$20681$new_n1352 (via $abc$20681$blif$20681$1047)
+   20: $abc$20681$new_n1354 (via $abc$20681$blif$20681$1049)
+   21: $abc$20681$new_n1506 (via $abc$20681$blif$20681$1201)
+   22: $abc$20681$new_n1508 (via $abc$20681$blif$20681$1203)
+   23: $abc$20681$new_n1542 (via $abc$20681$blif$20681$1237)
+   24: $abc$20681$new_n1544 (via $abc$20681$blif$20681$1239)
+   25: $abc$20681$new_n1545 (via $abc$20681$blif$20681$1240)
+   26: $abc$20681$new_n1550 (via $abc$20681$blif$20681$1245)
+   27: $abc$20681$new_n2118 (via $abc$20681$blif$20681$1813)
+   28: $abc$20681$new_n2120 (via $abc$20681$blif$20681$1815)
+   29: $abc$20681$new_n2121 (via $abc$20681$blif$20681$1816)
+   30: $abc$20681$new_n2123 (via $abc$20681$blif$20681$1818)
+   31: $abc$20681$new_n2797 (via $abc$20681$blif$20681$2492)
+   32: $abc$20681$new_n2799 (via $abc$20681$blif$20681$2494)
+   33: $abc$20681$new_n3582 (via $abc$20681$blif$20681$3277)
+   34: $abc$20681$new_n3584 (via $abc$20681$blif$20681$3279)
+   35: $abc$20681$new_n4368 (via $abc$20681$blif$20681$4063)
+   36: $abc$20681$new_n4370 (via $abc$20681$blif$20681$4065)
+   37: $abc$20681$new_n5106 (via $abc$20681$blif$20681$4801)
+   38: $abc$20681$new_n5108 (via $abc$20681$blif$20681$4803)
+   39: $abc$20681$new_n5811 (via $abc$20681$blif$20681$5506)
+   40: $abc$20681$new_n5813 (via $abc$20681$blif$20681$5508)
+   41: $abc$20681$new_n6453 (via $abc$20681$blif$20681$6148)
+   42: $abc$20681$new_n6455 (via $abc$20681$blif$20681$6150)
+   43: $abc$20681$new_n7052 (via $abc$20681$blif$20681$6747)
+   44: $abc$20681$new_n7054 (via $abc$20681$blif$20681$6749)
+   45: $abc$20681$new_n8073 (via $abc$20681$blif$20681$7768)
+   46: $abc$20681$new_n8074 (via $abc$20681$blif$20681$7769)
+   47: $abc$20681$new_n8075 (via $abc$20681$blif$20681$7770)
+   48: $abc$20681$new_n8077 (via $abc$20681$blif$20681$7772)
+   49: $abc$20681$new_n8432 (via $abc$20681$blif$20681$8127)
+   50: $abc$20681$new_n8434 (via $abc$20681$blif$20681$8129)
+   51: $abc$20681$new_n8709 (via $abc$20681$blif$20681$8404)
+   52: $abc$20681$new_n8711 (via $abc$20681$blif$20681$8406)
+   53: $abc$20681$new_n8892 (via $abc$20681$blif$20681$8587)
+   54: $abc$20681$new_n8894 (via $abc$20681$blif$20681$8589)
+   55: $abc$20681$new_n9027 (via $abc$20681$blif$20681$8722)
+   56: $abc$20681$new_n9029 (via $abc$20681$blif$20681$8724)
+   57: $abc$20681$new_n9223 (via $abc$20681$blif$20681$8918)
+   58: $abc$20681$new_n9224 (via $abc$20681$blif$20681$8919)
+   59: $abc$20681$new_n9225 (via $abc$20681$blif$20681$8920)
+   60: $abc$20681$new_n9227 (via $abc$20681$blif$20681$8922)
+   61: $abc$20681$new_n9292 (via $abc$20681$blif$20681$8987)
+   62: $abc$20681$new_n9294 (via $abc$20681$blif$20681$8989)
+   63: $abc$20681$new_n9359 (via $abc$20681$blif$20681$9054)
+   64: $abc$20681$new_n9361 (via $abc$20681$blif$20681$9056)
+   65: \y [23] (via $abc$20681$blif$20681$9082)

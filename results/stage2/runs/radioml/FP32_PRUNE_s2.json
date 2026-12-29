@@ -1,0 +1,78 @@
+{
+ "dataset": "radioml",
+ "tag": "FP32_PRUNE",
+ "arm": "FP32_PRUNE",
+ "seed": 2,
+ "lr": 0.0016,
+ "wd": 0.0,
+ "init": "fp32_seed_model",
+ "p_max": 0.0,
+ "layer_overrides": {},
+ "epochs": 3,
+ "diverged": false,
+ "curve": [
+  {
+   "epoch": 1,
+   "p": 0.0,
+   "train_loss": 1.10903,
+   "val_acc": 0.60128
+  },
+  {
+   "epoch": 2,
+   "p": 0.0,
+   "train_loss": 1.09531,
+   "val_acc": 0.60329
+  },
+  {
+   "epoch": 3,
+   "p": 0.0,
+   "train_loss": 1.08606,
+   "val_acc": 0.60186
+  }
+ ],
+ "target_sparsity": {
+  "blocks.0.c1": 0.472,
+  "blocks.0.c2": 0.4684,
+  "blocks.0.short.0": 0.4219,
+  "blocks.1.c1": 0.4753,
+  "blocks.1.c2": 0.4757,
+  "blocks.1.short.0": 0.4585,
+  "blocks.2.c1": 0.4958,
+  "blocks.2.c2": 0.5,
+  "blocks.2.short.0": 0.4871,
+  "blocks.3.c1": 0.4941,
+  "blocks.3.c2": 0.4662,
+  "blocks.3.short.0": 0.4839,
+  "blocks.4.c1": 0.4622,
+  "blocks.4.c2": 0.4551,
+  "blocks.4.short.0": 0.463,
+  "fc1": 0.4888
+ },
+ "val_acc_after_prune_before_ft": 0.32475221700573814,
+ "all_zero_layers_any_epoch": [],
+ "val_acc_raw": 0.6018648930620761,
+ "test_acc_raw": 0.6038621639385309,
+ "val_acc": 0.6021517996870109,
+ "test_acc": 0.6038830292218292,
+ "sparsity": {
+  "blocks.0.c1": 0.472,
+  "blocks.0.c2": 0.4684,
+  "blocks.0.short.0": 0.4219,
+  "blocks.1.c1": 0.4753,
+  "blocks.1.c2": 0.4757,
+  "blocks.1.short.0": 0.4585,
+  "blocks.2.c1": 0.4958,
+  "blocks.2.c2": 0.5,
+  "blocks.2.short.0": 0.4871,
+  "blocks.3.c1": 0.4941,
+  "blocks.3.c2": 0.4662,
+  "blocks.3.short.0": 0.4839,
+  "blocks.4.c1": 0.4622,
+  "blocks.4.c2": 0.4551,
+  "blocks.4.short.0": 0.463,
+  "fc1": 0.4888
+ },
+ "mean_sparsity": 0.473,
+ "all_zero_layers_final": [],
+ "seconds": 32.6
+}

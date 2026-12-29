@@ -1,0 +1,228 @@
+==============================================================================
+STAGE 2b | reinforcement learning (PPO, CPU workers)
+==============================================================================
+gymnasium 1.4.0, torch 2.5.1+cu118, workers 6
+120 runs: ('LunarLander-v3', 'Hopper-v5') x ['FP32', 'FP32_DC', 'TWN', 'STL', 'FP32_DC_p0.05', 'STL_p0.05'] x 10 seeds
+    1/120 Hopper-v5       FP32           s1  clean return   1520.6 (cached) | elapsed    0.0 min
+    2/120 Hopper-v5       TWN            s1  clean return    975.5 (cached) | elapsed    0.0 min
+    3/120 Hopper-v5       FP32_DC        s1  clean return    695.6 (cached) | elapsed    0.0 min
+    4/120 Hopper-v5       STL            s1  clean return    917.4 (cached) | elapsed    0.0 min
+    5/120 Hopper-v5       FP32           s2  clean return   1997.5 (cached) | elapsed    0.0 min
+    6/120 Hopper-v5       FP32_DC        s2  clean return    518.0 (cached) | elapsed    0.0 min
+    7/120 Hopper-v5       TWN            s2  clean return   3165.0 (cached) | elapsed    0.0 min
+    8/120 Hopper-v5       STL            s2  clean return    790.8 (cached) | elapsed    0.0 min
+    9/120 Hopper-v5       FP32           s3  clean return   2266.2 (cached) | elapsed    0.0 min
+   10/120 Hopper-v5       TWN            s3  clean return   3069.7 (cached) | elapsed    0.0 min
+   11/120 Hopper-v5       FP32_DC        s3  clean return    525.1 (cached) | elapsed    0.0 min
+   12/120 Hopper-v5       STL            s3  clean return    460.4 (cached) | elapsed    0.0 min
+   13/120 Hopper-v5       FP32_DC_p0.05  s1  clean return   1905.7 | elapsed   17.1 min
+   14/120 Hopper-v5       FP32           s4  clean return   2246.9 (cached) | elapsed   17.1 min
+   15/120 Hopper-v5       FP32_DC        s4  clean return    412.6 (cached) | elapsed   17.1 min
+   16/120 Hopper-v5       TWN            s4  clean return   2886.7 (cached) | elapsed   17.1 min
+   17/120 Hopper-v5       STL            s4  clean return    747.7 (cached) | elapsed   17.1 min
+   18/120 Hopper-v5       FP32_DC_p0.05  s2  clean return   2790.3 | elapsed   17.9 min
+   19/120 Hopper-v5       FP32_DC_p0.05  s3  clean return   2679.3 | elapsed   18.0 min
+   20/120 Hopper-v5       FP32           s5  clean return    993.9 (cached) | elapsed   18.0 min
+   21/120 Hopper-v5       FP32_DC        s5  clean return    871.1 (cached) | elapsed   18.0 min
+   22/120 Hopper-v5       TWN            s5  clean return   3293.9 (cached) | elapsed   18.0 min
+   23/120 Hopper-v5       STL            s5  clean return    510.7 (cached) | elapsed   18.0 min
+   24/120 Hopper-v5       FP32_DC_p0.05  s4  clean return   2003.7 | elapsed   34.3 min
+   25/120 Hopper-v5       FP32_DC_p0.05  s5  clean return   1708.9 | elapsed   35.1 min
+   26/120 Hopper-v5       FP32           s6  clean return    891.0 (cached) | elapsed   35.1 min
+   27/120 Hopper-v5       FP32_DC        s6  clean return   1051.4 (cached) | elapsed   35.1 min
+   28/120 Hopper-v5       TWN            s6  clean return   2949.4 (cached) | elapsed   35.1 min
+   29/120 Hopper-v5       STL            s6  clean return    701.2 (cached) | elapsed   35.1 min
+   30/120 Hopper-v5       FP32_DC_p0.05  s6  clean return   2496.3 | elapsed   52.7 min
+   31/120 Hopper-v5       STL_p0.05      s3  clean return   2143.1 | elapsed   62.8 min
+   32/120 Hopper-v5       FP32           s7  clean return   2043.7 (cached) | elapsed   62.8 min
+   33/120 Hopper-v5       FP32_DC        s7  clean return    274.7 (cached) | elapsed   62.8 min
+   34/120 Hopper-v5       TWN            s7  clean return   1967.2 (cached) | elapsed   62.8 min
+   35/120 Hopper-v5       STL            s7  clean return    304.0 (cached) | elapsed   62.8 min
+   36/120 Hopper-v5       STL_p0.05      s2  clean return   2398.1 | elapsed   62.9 min
+   37/120 Hopper-v5       STL_p0.05      s1  clean return   2172.9 | elapsed   63.0 min
+   38/120 Hopper-v5       FP32           s8  clean return    874.8 (cached) | elapsed   63.0 min
+   39/120 Hopper-v5       FP32_DC        s8  clean return    550.6 (cached) | elapsed   63.0 min
+   40/120 Hopper-v5       TWN            s8  clean return   2140.4 (cached) | elapsed   63.0 min
+   41/120 Hopper-v5       STL            s8  clean return    406.1 (cached) | elapsed   63.0 min
+   42/120 Hopper-v5       STL_p0.05      s4  clean return   2421.7 | elapsed   78.7 min
+   43/120 Hopper-v5       FP32_DC_p0.05  s7  clean return   1454.1 | elapsed   79.7 min
+   44/120 Hopper-v5       FP32           s9  clean return    939.5 (cached) | elapsed   79.7 min
+   45/120 Hopper-v5       FP32_DC        s9  clean return   1137.8 (cached) | elapsed   79.7 min
+   46/120 Hopper-v5       TWN            s9  clean return   2259.5 (cached) | elapsed   79.7 min
+   47/120 Hopper-v5       STL            s9  clean return    627.4 (cached) | elapsed   79.7 min
+   48/120 Hopper-v5       FP32_DC_p0.05  s8  clean return   1568.0 | elapsed   80.1 min
+   49/120 Hopper-v5       STL_p0.05      s5  clean return   2206.7 | elapsed   94.6 min
+   50/120 Hopper-v5       FP32           s10 clean return    987.8 (cached) | elapsed   94.6 min
+   51/120 Hopper-v5       FP32_DC        s10 clean return    798.9 (cached) | elapsed   94.6 min
+   52/120 Hopper-v5       TWN            s10 clean return   3148.4 (cached) | elapsed   94.6 min
+   53/120 Hopper-v5       STL            s10 clean return   1123.7 (cached) | elapsed   94.6 min
+   54/120 Hopper-v5       FP32_DC_p0.05  s9  clean return   2960.1 | elapsed   97.9 min
+   55/120 Hopper-v5       FP32_DC_p0.05  s10 clean return   1194.1 | elapsed  110.9 min
+   56/120 Hopper-v5       STL_p0.05      s6  clean return   1992.4 | elapsed  112.6 min
+   57/120 LunarLander-v3  FP32           s1  clean return     94.2 | elapsed  115.2 min
+   58/120 LunarLander-v3  FP32_DC        s1  clean return     67.4 | elapsed  117.3 min
+   59/120 Hopper-v5       STL_p0.05      s7  clean return   1655.1 | elapsed  122.4 min
+   60/120 LunarLander-v3  TWN            s1  clean return     63.3 | elapsed  124.6 min
+   61/120 LunarLander-v3  FP32_DC_p0.05  s1  clean return     79.8 | elapsed  127.1 min
+   62/120 LunarLander-v3  STL            s1  clean return    154.6 | elapsed  127.3 min
+   63/120 LunarLander-v3  FP32           s2  clean return    117.5 | elapsed  131.5 min
+   64/120 LunarLander-v3  FP32_DC        s2  clean return     93.0 | elapsed  132.3 min
+   65/120 LunarLander-v3  STL_p0.05      s1  clean return    173.4 | elapsed  134.7 min
+   66/120 Hopper-v5       STL_p0.05      s8  clean return   1322.4 | elapsed  137.8 min
+   67/120 LunarLander-v3  FP32_DC_p0.05  s2  clean return    156.4 | elapsed  139.6 min
+   68/120 Hopper-v5       STL_p0.05      s9  clean return   2190.5 | elapsed  140.3 min
+   69/120 LunarLander-v3  TWN            s2  clean return    149.3 | elapsed  140.9 min
+   70/120 LunarLander-v3  STL            s2  clean return     17.3 | elapsed  142.5 min
+   71/120 LunarLander-v3  FP32           s3  clean return    130.3 | elapsed  143.9 min
+   72/120 LunarLander-v3  FP32_DC        s3  clean return     20.2 | elapsed  145.3 min
+   73/120 LunarLander-v3  STL_p0.05      s2  clean return    -21.9 | elapsed  147.9 min
+   74/120 LunarLander-v3  FP32_DC_p0.05  s3  clean return    182.5 | elapsed  148.7 min
+   75/120 LunarLander-v3  TWN            s3  clean return    121.9 | elapsed  150.5 min
+   76/120 LunarLander-v3  FP32           s4  clean return    227.3 | elapsed  151.7 min
+   77/120 LunarLander-v3  STL            s3  clean return    148.8 | elapsed  152.5 min
+   78/120 LunarLander-v3  FP32_DC        s4  clean return     14.2 | elapsed  153.4 min
+   79/120 LunarLander-v3  STL_p0.05      s3  clean return     64.3 | elapsed  155.5 min
+   80/120 LunarLander-v3  FP32_DC_p0.05  s4  clean return     85.6 | elapsed  157.3 min
+   81/120 Hopper-v5       STL_p0.05      s10 clean return   1949.0 | elapsed  158.1 min
+   82/120 LunarLander-v3  FP32           s5  clean return     64.5 | elapsed  159.6 min
+   83/120 LunarLander-v3  TWN            s4  clean return    174.8 | elapsed  159.8 min
+   84/120 LunarLander-v3  STL            s4  clean return     93.3 | elapsed  161.8 min
+   85/120 LunarLander-v3  FP32_DC        s5  clean return    -93.6 | elapsed  161.9 min
+   86/120 LunarLander-v3  STL_p0.05      s4  clean return    130.1 | elapsed  163.0 min
+   87/120 LunarLander-v3  FP32_DC_p0.05  s5  clean return    146.3 | elapsed  164.7 min
+   88/120 LunarLander-v3  FP32           s6  clean return     89.7 | elapsed  166.3 min
+   89/120 LunarLander-v3  TWN            s5  clean return    132.1 | elapsed  167.4 min
+   90/120 LunarLander-v3  FP32_DC        s6  clean return     71.5 | elapsed  168.0 min
+   91/120 LunarLander-v3  STL            s5  clean return     73.2 | elapsed  169.6 min
+   92/120 LunarLander-v3  STL_p0.05      s5  clean return    135.4 | elapsed  171.8 min
+   93/120 LunarLander-v3  FP32_DC_p0.05  s6  clean return    -57.1 | elapsed  172.1 min
+   94/120 LunarLander-v3  FP32           s7  clean return    -27.4 | elapsed  173.8 min
+   95/120 LunarLander-v3  TWN            s6  clean return    184.9 | elapsed  174.0 min
+   96/120 LunarLander-v3  STL            s6  clean return     52.1 | elapsed  176.5 min
+   97/120 LunarLander-v3  FP32_DC        s7  clean return    102.6 | elapsed  176.7 min
+   98/120 LunarLander-v3  STL_p0.05      s6  clean return    149.4 | elapsed  178.0 min
+   99/120 LunarLander-v3  FP32_DC_p0.05  s7  clean return     62.5 | elapsed  178.9 min
+  100/120 LunarLander-v3  FP32           s8  clean return   -131.1 | elapsed  180.8 min
+  101/120 LunarLander-v3  TWN            s7  clean return     42.5 | elapsed  181.1 min
+  102/120 LunarLander-v3  FP32_DC        s8  clean return    157.4 | elapsed  182.7 min
+  103/120 LunarLander-v3  STL            s7  clean return    140.2 | elapsed  183.6 min
+  104/120 LunarLander-v3  FP32_DC_p0.05  s8  clean return    160.9 | elapsed  185.8 min
+  105/120 LunarLander-v3  STL_p0.05      s7  clean return     78.1 | elapsed  186.6 min
+  106/120 LunarLander-v3  FP32           s9  clean return    170.7 | elapsed  187.8 min
+  107/120 LunarLander-v3  TWN            s8  clean return    151.9 | elapsed  188.4 min
+  108/120 LunarLander-v3  FP32_DC        s9  clean return    134.1 | elapsed  190.8 min
+  109/120 LunarLander-v3  STL            s8  clean return     35.8 | elapsed  191.0 min
+  110/120 LunarLander-v3  STL_p0.05      s8  clean return    134.9 | elapsed  192.8 min
+  111/120 LunarLander-v3  FP32_DC_p0.05  s9  clean return    104.8 | elapsed  193.2 min
+  112/120 LunarLander-v3  FP32           s10 clean return    104.3 | elapsed  195.2 min
+  113/120 LunarLander-v3  TWN            s9  clean return    128.8 | elapsed  196.0 min
+  114/120 LunarLander-v3  FP32_DC        s10 clean return   -143.7 | elapsed  197.1 min
+  115/120 LunarLander-v3  STL            s9  clean return    139.3 | elapsed  197.8 min
+  116/120 LunarLander-v3  STL_p0.05      s9  clean return    191.0 | elapsed  200.4 min
+  117/120 LunarLander-v3  FP32_DC_p0.05  s10 clean return    126.9 | elapsed  200.9 min
+  118/120 LunarLander-v3  TWN            s10 clean return     35.8 | elapsed  202.7 min
+  119/120 LunarLander-v3  STL            s10 clean return    137.5 | elapsed  205.1 min
+  120/120 LunarLander-v3  STL_p0.05      s10 clean return    141.9 | elapsed  207.0 min
+
+==============================================================================
+CLEAN PERFORMANCE (final policy, 100 deterministic episodes per seed)
+==============================================================================
+
+[LunarLander-v3]
+  FP32           n=10 return     84.0 +/-   71.9 (median     99.2) | seeds solved (mean >= 200): 1/10
+  FP32_DC        n=10 return     42.3 +/-   69.0 (median     69.4) | seeds solved (mean >= 200): 0/10
+  TWN            n=10 return    118.5 +/-   38.1 (median    130.4) | seeds solved (mean >= 200): 0/10
+  STL            n=10 return     99.2 +/-   36.9 (median    115.4) | seeds solved (mean >= 200): 0/10
+  FP32_DC_p0.05  n=10 return    104.9 +/-   49.5 (median    115.8) | seeds solved (mean >= 200): 0/10
+  STL_p0.05      n=10 return    117.6 +/-   44.4 (median    135.1) | seeds solved (mean >= 200): 0/10
+
+[Hopper-v5]
+  FP32           n=10 return   1476.2 +/-  431.7 (median   1257.3)
+  FP32_DC        n=10 return    683.6 +/-  199.6 (median    623.1)
+  TWN            n=10 return   2585.6 +/-  527.3 (median   2918.1)
+  STL            n=10 return    658.9 +/-  178.8 (median    664.3)
+  FP32_DC_p0.05  n=10 return   2076.0 +/-  441.2 (median   1954.7)
+  STL_p0.05      n=10 return   2045.2 +/-  241.5 (median   2158.0)
+
+==============================================================================
+FAULT TOLERANCE: mean return over chips (mean +/- 95% CI over seeds); in brackets the fraction of
+chips that still solve the task (LunarLander: return >= 200; Hopper: >= 90% of the same policy's clean return)
+==============================================================================
+
+[LunarLander-v3]
+  saz 1%                     FP32    85.9+/- 74.5 (0.13) | FP32_DC    47.8+/- 72.7 (0.01) | TWN   109.0+/- 37.6 (0.02) | STL    90.9+/- 41.3 (0.01) | FP32_DC_p0.05   113.4+/- 46.9 (0.09) | STL_p0.05   128.4+/- 38.9 (0.08)
+  saz 5%                     FP32    98.2+/- 63.4 (0.11) | FP32_DC    53.5+/- 71.1 (0.02) | TWN   115.6+/- 35.1 (0.03) | STL    97.3+/- 39.7 (0.02) | FP32_DC_p0.05   120.0+/- 38.1 (0.07) | STL_p0.05   129.5+/- 36.1 (0.07)
+  saz 10%                    FP32   109.7+/- 61.0 (0.13) | FP32_DC    68.9+/- 56.5 (0.00) | TWN   123.0+/- 31.8 (0.03) | STL    98.9+/- 41.4 (0.03) | FP32_DC_p0.05   116.8+/- 34.8 (0.05) | STL_p0.05   136.8+/- 28.0 (0.07)
+  saz 20%                    FP32   120.3+/- 57.2 (0.17) | FP32_DC    87.7+/- 45.7 (0.01) | TWN   123.5+/- 26.5 (0.01) | STL   100.1+/- 39.2 (0.02) | FP32_DC_p0.05   125.8+/- 32.0 (0.08) | STL_p0.05   134.8+/- 24.9 (0.08)
+  SA1 BER 1e-05 ieee754      FP32    92.0+/- 70.5 (0.09) | FP32_DC    43.9+/- 65.4 (0.01) | FP32_DC_p0.05    99.7+/- 52.7 (0.04)
+  SA1 BER 1e-05 int8         FP32    89.3+/- 72.0 (0.10) | FP32_DC    47.1+/- 73.3 (0.01) | FP32_DC_p0.05    99.3+/- 53.9 (0.04)
+  SA1 BER 1e-05 signmag      TWN   111.8+/- 37.9 (0.03) | STL    93.6+/- 40.4 (0.00) | STL_p0.05   122.5+/- 44.7 (0.08)
+  SA1 BER 1e-05 twos         TWN   111.1+/- 38.6 (0.04) | STL    92.6+/- 40.7 (0.00) | STL_p0.05   121.4+/- 45.5 (0.08)
+  SA0 BER 1e-05 ieee754      FP32    93.8+/- 73.5 (0.12) | FP32_DC    41.9+/- 74.9 (0.01) | FP32_DC_p0.05   104.1+/- 49.7 (0.06)
+  SA0 BER 1e-05 int8         FP32    89.4+/- 69.4 (0.10) | FP32_DC    42.2+/- 74.0 (0.01) | FP32_DC_p0.05   109.4+/- 48.5 (0.07)
+  SA0 BER 1e-05 signmag      TWN   116.2+/- 37.4 (0.04) | STL    93.3+/- 40.4 (0.00) | STL_p0.05   119.6+/- 41.4 (0.06)
+  SA0 BER 1e-05 twos         TWN   115.4+/- 38.6 (0.04) | STL    93.6+/- 40.7 (0.00) | STL_p0.05   121.4+/- 41.4 (0.06)
+  SA1 BER 1e-04 ieee754      FP32    76.7+/- 69.1 (0.09) | FP32_DC    38.0+/- 72.2 (0.02) | FP32_DC_p0.05    94.2+/- 48.8 (0.07)
+  SA1 BER 1e-04 int8         FP32    96.9+/- 65.5 (0.11) | FP32_DC    47.3+/- 67.3 (0.01) | FP32_DC_p0.05   103.2+/- 53.8 (0.06)
+  SA1 BER 1e-04 signmag      TWN   114.3+/- 36.5 (0.02) | STL    93.1+/- 41.5 (0.00) | STL_p0.05   118.6+/- 47.0 (0.09)
+  SA1 BER 1e-04 twos         TWN   114.3+/- 34.8 (0.02) | STL    94.2+/- 40.6 (0.00) | STL_p0.05   120.9+/- 43.3 (0.05)
+  SA0 BER 1e-04 ieee754      FP32    91.3+/- 78.8 (0.12) | FP32_DC    48.3+/- 72.6 (0.01) | FP32_DC_p0.05   108.7+/- 41.0 (0.03)
+  SA0 BER 1e-04 int8         FP32    96.3+/- 70.1 (0.12) | FP32_DC    44.0+/- 69.8 (0.01) | FP32_DC_p0.05   103.6+/- 51.6 (0.08)
+  SA0 BER 1e-04 signmag      TWN   111.6+/- 36.8 (0.01) | STL    90.7+/- 39.4 (0.02) | STL_p0.05   124.2+/- 44.6 (0.08)
+  SA0 BER 1e-04 twos         TWN   110.3+/- 34.0 (0.01) | STL    92.3+/- 38.6 (0.00) | STL_p0.05   122.7+/- 46.2 (0.11)
+  SA1 BER 1e-03 ieee754      FP32   -51.5+/- 77.4 (0.02) | FP32_DC   -44.6+/- 57.5 (0.02) | FP32_DC_p0.05   -42.1+/- 51.7 (0.00)
+  SA1 BER 1e-03 int8         FP32    89.4+/- 76.3 (0.12) | FP32_DC    39.8+/- 70.3 (0.00) | FP32_DC_p0.05   109.4+/- 50.7 (0.08)
+  SA1 BER 1e-03 signmag      TWN   108.9+/- 35.4 (0.00) | STL    94.9+/- 38.2 (0.00) | STL_p0.05   122.2+/- 44.3 (0.07)
+  SA1 BER 1e-03 twos         TWN   112.1+/- 35.5 (0.01) | STL    91.7+/- 37.3 (0.02) | STL_p0.05   122.5+/- 43.8 (0.07)
+  SA0 BER 1e-03 ieee754      FP32    84.6+/- 77.0 (0.11) | FP32_DC    54.5+/- 61.2 (0.01) | FP32_DC_p0.05   110.1+/- 48.1 (0.06)
+  SA0 BER 1e-03 int8         FP32    85.3+/- 80.2 (0.13) | FP32_DC    44.3+/- 69.3 (0.01) | FP32_DC_p0.05   110.1+/- 43.8 (0.04)
+  SA0 BER 1e-03 signmag      TWN   105.6+/- 35.9 (0.00) | STL    95.4+/- 40.7 (0.01) | STL_p0.05   123.1+/- 39.7 (0.08)
+  SA0 BER 1e-03 twos         TWN   107.9+/- 36.7 (0.00) | STL    90.3+/- 38.4 (0.01) | STL_p0.05   122.1+/- 45.7 (0.09)
+  SA1 BER 1e-02 ieee754      FP32  -130.2+/-  8.7 (0.00) | FP32_DC  -126.3+/-  0.0 (0.00) | FP32_DC_p0.05  -126.3+/-  0.0 (0.00)
+  SA1 BER 1e-02 int8         FP32    90.5+/- 72.8 (0.11) | FP32_DC    46.1+/- 63.4 (0.01) | FP32_DC_p0.05   104.4+/- 48.1 (0.07)
+  SA1 BER 1e-02 signmag      TWN   110.5+/- 36.6 (0.01) | STL    93.2+/- 38.2 (0.01) | STL_p0.05   121.5+/- 34.2 (0.02)
+  SA1 BER 1e-02 twos         TWN   108.9+/- 33.4 (0.01) | STL   102.9+/- 41.1 (0.02) | STL_p0.05   124.0+/- 32.4 (0.10)
+  SA0 BER 1e-02 ieee754      FP32   104.6+/- 59.7 (0.12) | FP32_DC    64.4+/- 56.9 (0.00) | FP32_DC_p0.05   113.0+/- 39.6 (0.04)
+  SA0 BER 1e-02 int8         FP32    87.0+/- 72.3 (0.12) | FP32_DC    53.0+/- 66.1 (0.02) | FP32_DC_p0.05   107.7+/- 52.8 (0.07)
+  SA0 BER 1e-02 signmag      TWN   114.7+/- 36.8 (0.02) | STL    96.2+/- 36.6 (0.00) | STL_p0.05   125.5+/- 35.1 (0.06)
+  SA0 BER 1e-02 twos         TWN   111.7+/- 35.7 (0.00) | STL    95.6+/- 38.6 (0.00) | STL_p0.05   124.3+/- 37.5 (0.07)
+
+[Hopper-v5]
+  saz 1%                     FP32  1452.2+/-425.7 (0.80) | FP32_DC   699.3+/-217.7 (0.81) | TWN  2490.1+/-509.0 (0.74) | STL   662.8+/-194.6 (0.84) | FP32_DC_p0.05  2024.0+/-430.8 (0.75) | STL_p0.05  2077.6+/-273.2 (0.79)
+  saz 5%                     FP32  1408.3+/-405.8 (0.74) | FP32_DC   695.4+/-220.3 (0.77) | TWN  2226.4+/-473.9 (0.50) | STL   667.4+/-186.9 (0.81) | FP32_DC_p0.05  2016.9+/-411.0 (0.68) | STL_p0.05  2031.2+/-288.2 (0.70)
+  saz 10%                    FP32  1360.9+/-358.2 (0.66) | FP32_DC   707.7+/-235.0 (0.82) | TWN  2116.2+/-419.6 (0.45) | STL   677.6+/-166.1 (0.84) | FP32_DC_p0.05  2042.0+/-403.0 (0.63) | STL_p0.05  1968.8+/-289.3 (0.58)
+  saz 20%                    FP32  1200.6+/-290.4 (0.46) | FP32_DC   723.3+/-229.1 (0.79) | TWN  1713.1+/-329.9 (0.28) | STL   656.7+/-164.4 (0.77) | FP32_DC_p0.05  1869.6+/-455.9 (0.48) | STL_p0.05  1820.4+/-286.9 (0.47)
+  SA1 BER 1e-05 ieee754      FP32  1490.6+/-441.2 (0.87) | FP32_DC   677.0+/-213.6 (0.70) | FP32_DC_p0.05  2054.4+/-419.1 (0.73)
+  SA1 BER 1e-05 int8         FP32  1484.3+/-438.2 (0.89) | FP32_DC   703.9+/-226.0 (0.78) | FP32_DC_p0.05  2081.5+/-444.1 (0.81)
+  SA1 BER 1e-05 signmag      TWN  2541.3+/-534.1 (0.88) | STL   653.7+/-170.9 (0.78) | STL_p0.05  2038.8+/-257.8 (0.78)
+  SA1 BER 1e-05 twos         TWN  2575.1+/-527.0 (0.87) | STL   655.7+/-179.5 (0.74) | STL_p0.05  2061.9+/-253.0 (0.80)
+  SA0 BER 1e-05 ieee754      FP32  1505.6+/-458.6 (0.87) | FP32_DC   691.6+/-215.2 (0.81) | FP32_DC_p0.05  2092.7+/-426.6 (0.80)
+  SA0 BER 1e-05 int8         FP32  1475.9+/-435.9 (0.85) | FP32_DC   716.6+/-230.5 (0.85) | FP32_DC_p0.05  2046.1+/-435.7 (0.80)
+  SA0 BER 1e-05 signmag      TWN  2590.2+/-524.7 (0.90) | STL   664.3+/-172.5 (0.80) | STL_p0.05  2041.1+/-271.5 (0.80)
+  SA0 BER 1e-05 twos         TWN  2582.0+/-520.2 (0.89) | STL   661.8+/-178.6 (0.80) | STL_p0.05  2037.8+/-270.4 (0.80)
+  SA1 BER 1e-04 ieee754      FP32  1255.6+/-342.0 (0.51) | FP32_DC   682.7+/-201.3 (0.71) | FP32_DC_p0.05  1822.1+/-409.0 (0.46)
+  SA1 BER 1e-04 int8         FP32  1481.6+/-441.3 (0.92) | FP32_DC   705.1+/-219.8 (0.81) | FP32_DC_p0.05  2101.1+/-447.0 (0.82)
+  SA1 BER 1e-04 signmag      TWN  2567.8+/-520.2 (0.85) | STL   670.0+/-190.5 (0.79) | STL_p0.05  2053.9+/-273.4 (0.79)
+  SA1 BER 1e-04 twos         TWN  2499.8+/-524.6 (0.74) | STL   675.9+/-207.4 (0.84) | STL_p0.05  2085.9+/-273.5 (0.82)
+  SA0 BER 1e-04 ieee754      FP32  1493.6+/-446.3 (0.86) | FP32_DC   698.3+/-214.9 (0.82) | FP32_DC_p0.05  2061.8+/-392.6 (0.80)
+  SA0 BER 1e-04 int8         FP32  1499.5+/-450.4 (0.88) | FP32_DC   699.5+/-211.2 (0.80) | FP32_DC_p0.05  2107.4+/-459.2 (0.80)
+  SA0 BER 1e-04 signmag      TWN  2554.5+/-521.7 (0.88) | STL   650.8+/-177.6 (0.76) | STL_p0.05  2017.5+/-248.3 (0.74)
+  SA0 BER 1e-04 twos         TWN  2509.9+/-530.6 (0.82) | STL   663.8+/-189.5 (0.81) | STL_p0.05  2063.1+/-259.6 (0.81)
+  SA1 BER 1e-03 ieee754      FP32   502.1+/- 88.4 (0.03) | FP32_DC   537.4+/-147.4 (0.46) | FP32_DC_p0.05   964.6+/-355.3 (0.11)
+  SA1 BER 1e-03 int8         FP32  1481.3+/-434.8 (0.87) | FP32_DC   697.7+/-232.0 (0.80) | FP32_DC_p0.05  2069.4+/-422.9 (0.76)
+  SA1 BER 1e-03 signmag      TWN  2562.7+/-538.9 (0.86) | STL   664.5+/-178.8 (0.84) | STL_p0.05  2048.3+/-270.6 (0.79)
+  SA1 BER 1e-03 twos         TWN  2544.6+/-522.3 (0.82) | STL   650.2+/-174.5 (0.76) | STL_p0.05  2073.0+/-317.0 (0.73)
+  SA0 BER 1e-03 ieee754      FP32  1476.3+/-431.7 (0.87) | FP32_DC   683.7+/-206.9 (0.78) | FP32_DC_p0.05  2047.5+/-435.3 (0.73)
+  SA0 BER 1e-03 int8         FP32  1499.0+/-450.0 (0.89) | FP32_DC   690.0+/-216.2 (0.76) | FP32_DC_p0.05  2094.8+/-394.0 (0.88)
+  SA0 BER 1e-03 signmag      TWN  2544.8+/-505.3 (0.85) | STL   669.5+/-178.5 (0.85) | STL_p0.05  2019.8+/-252.9 (0.79)
+  SA0 BER 1e-03 twos         TWN  2509.7+/-511.2 (0.79) | STL   657.3+/-170.8 (0.75) | STL_p0.05  2058.3+/-270.7 (0.84)
+  SA1 BER 1e-02 ieee754      FP32   144.6+/-  0.0 (0.00) | FP32_DC   147.1+/-  5.5 (0.01) | FP32_DC_p0.05   144.6+/-  0.0 (0.00)
+  SA1 BER 1e-02 int8         FP32  1405.6+/-382.9 (0.74) | FP32_DC   702.9+/-220.2 (0.81) | FP32_DC_p0.05  2006.0+/-416.4 (0.65)
+  SA1 BER 1e-02 signmag      TWN  2435.9+/-484.0 (0.69) | STL   662.5+/-178.4 (0.75) | STL_p0.05  2005.4+/-254.6 (0.72)
+  SA1 BER 1e-02 twos         TWN  2314.1+/-424.0 (0.65) | STL   649.2+/-171.3 (0.77) | STL_p0.05  2004.9+/-265.1 (0.73)
+  SA0 BER 1e-02 ieee754      FP32  1428.4+/-423.8 (0.68) | FP32_DC   712.5+/-227.6 (0.80) | FP32_DC_p0.05  1976.0+/-397.0 (0.65)
+  SA0 BER 1e-02 int8         FP32  1383.2+/-390.7 (0.67) | FP32_DC   715.0+/-231.6 (0.81) | FP32_DC_p0.05  2019.6+/-422.8 (0.67)
+  SA0 BER 1e-02 signmag      TWN  2434.7+/-456.3 (0.65) | STL   662.3+/-173.3 (0.85) | STL_p0.05  2013.1+/-245.9 (0.76)
+  SA0 BER 1e-02 twos         TWN  2415.3+/-501.2 (0.67) | STL   663.9+/-188.9 (0.77) | STL_p0.05  2016.3+/-272.1 (0.72)
+
+Total time 3.45 h
